@@ -1,0 +1,325 @@
+{
+  "disciplina": {
+    "id": "informatica",
+    "nome": "Informática",
+    "icone": "💻"
+  },
+  "topicos": [
+    {
+      "id": "informatica-1",
+      "numero": 1,
+      "titulo": "Conceitos e Fundamentos Básicos",
+      "descricao": "Componentes de um computador, funcionamento básico, periféricos e arquitetura de computadores.",
+      "subtopicos": [],
+      "passoAPasso": [
+        {
+          "id": "informatica-1-passo-1",
+          "ordem": 1,
+          "titulo": "Entender os componentes básicos de hardware",
+          "descricao": "Um computador é composto por: CPU (processador), memória RAM, disco rígido (HD/SSD), placa-mãe, fonte de alimentação, e periféricos (teclado, mouse, monitor). Cada componente tem uma função específica no funcionamento do sistema.",
+          "situacao": "Fundamental para entender como um computador funciona e para resolver problemas de hardware."
+        },
+        {
+          "id": "informatica-1-passo-2",
+          "ordem": 2,
+          "titulo": "Compreender a diferença entre hardware e software",
+          "descricao": "Hardware são os componentes físicos do computador (CPU, memória, disco). Software são os programas e sistemas operacionais que fazem o hardware funcionar. O sistema operacional é a interface entre hardware e software.",
+          "situacao": "Essencial para distinguir problemas de hardware de problemas de software."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "informatica-1-exemplo-1",
+          "titulo": "Exemplo de Arquitetura Básica",
+          "descricao": "Como os componentes se comunicam em um computador.",
+          "codigo": "CPU (Processador)\n    ↓\nMemória RAM (armazenamento temporário)\n    ↓\nDisco Rígido (armazenamento permanente)\n    ↓\nPlaca-mãe (conecta todos os componentes)\n    ↓\nPeriféricos (entrada e saída)",
+          "explicacao": "A CPU processa dados que vêm da memória RAM. A RAM armazena dados temporariamente enquanto o computador está ligado. O disco rígido armazena dados permanentemente. A placa-mãe conecta todos os componentes."
+        }
+      ]
+    },
+    {
+      "id": "informatica-6",
+      "numero": 6,
+      "titulo": "Pacote Microsoft Office",
+      "descricao": "Word, Excel e PowerPoint - versões 2013, 2016 e 365. Ferramentas de texto, planilha e apresentação.",
+      "subtopicos": [],
+      "passoAPasso": [
+        {
+          "id": "informatica-6-passo-1",
+          "ordem": 1,
+          "titulo": "Dominar funções básicas do Word",
+          "descricao": "Aprenda a usar: formatação de texto (negrito, itálico, sublinhado), criação de listas, inserção de imagens, tabelas, cabeçalhos e rodapés, numeração de páginas, e ferramentas de revisão (correção ortográfica, comentários).",
+          "situacao": "Necessário para criar documentos profissionais e bem formatados."
+        },
+        {
+          "id": "informatica-6-passo-2",
+          "ordem": 2,
+          "titulo": "Aprender fórmulas básicas do Excel",
+          "descricao": "Domine fórmulas essenciais: SOMA, MÉDIA, MÁXIMO, MÍNIMO, SE, PROCV, CONT.SE, SOMASE. Aprenda a criar gráficos, formatar células, usar filtros e tabelas dinâmicas.",
+          "situacao": "Fundamental para análise de dados e criação de planilhas profissionais."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "informatica-6-exemplo-1",
+          "titulo": "Exemplo de Fórmula SOMA no Excel",
+          "descricao": "Como somar valores em uma planilha Excel.",
+          "codigo": "=SOMA(A1:A10)\n\nEsta fórmula soma todos os valores da célula A1 até A10.\n\nExemplo:\nA1: 10\nA2: 20\nA3: 30\n...\nA10: 100\n\nResultado: 550",
+          "explicacao": "A função SOMA permite somar um intervalo de células. Use dois pontos (:) para indicar um intervalo. Você também pode somar células específicas: =SOMA(A1, A3, A5)."
+        },
+        {
+          "id": "informatica-6-exemplo-2",
+          "titulo": "Exemplo de Fórmula SE no Excel",
+          "descricao": "Como usar a função condicional SE no Excel.",
+          "codigo": "=SE(A1>10; \"Aprovado\"; \"Reprovado\")\n\nSe o valor em A1 for maior que 10, retorna \"Aprovado\".\nCaso contrário, retorna \"Reprovado\".\n\nExemplo:\nA1 = 15 → Resultado: \"Aprovado\"\nA1 = 5 → Resultado: \"Reprovado\"",
+          "explicacao": "A função SE permite criar condições lógicas. Sintaxe: =SE(condição; valor_se_verdadeiro; valor_se_falso). Use ponto e vírgula (;) como separador no Excel brasileiro."
+        }
+      ]
+    },
+    {
+      "id": "informatica-2",
+      "numero": 2,
+      "titulo": "Principais Softwares Utilitários",
+      "descricao": "Compactadores de arquivos, clientes de e-mail, reprodutores de vídeo, visualizadores de imagem, antivírus.",
+      "subtopicos": [],
+      "passoAPasso": [
+        {
+          "id": "informatica-2-passo-1",
+          "ordem": 1,
+          "titulo": "Usar compactadores de arquivos",
+          "descricao": "Compactadores reduzem tamanho de arquivos: WinRAR, 7-Zip, WinZip. Formatos comuns: ZIP, RAR, 7Z. Use para: economizar espaço, enviar múltiplos arquivos, proteger com senha. Extraia arquivos compactados antes de usar.",
+          "situacao": "Essencial para gerenciar arquivos grandes e enviar múltiplos arquivos."
+        },
+        {
+          "id": "informatica-2-passo-2",
+          "ordem": 2,
+          "titulo": "Configurar cliente de e-mail",
+          "descricao": "Clientes de e-mail: Outlook, Thunderbird, Gmail. Configure: servidor SMTP (envio), servidor POP3/IMAP (recebimento), porta, autenticação. IMAP sincroniza entre dispositivos, POP3 baixa e-mails.",
+          "situacao": "Necessário para gerenciar e-mails profissionalmente."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "informatica-2-exemplo-1",
+          "titulo": "Exemplo de Compactação",
+          "descricao": "Como compactar e descompactar arquivos.",
+          "codigo": "COMPACTAR:\n1. Selecione arquivos/pastas\n2. Clique direito → Adicionar ao arquivo...\n3. Escolha formato (ZIP, RAR)\n4. Defina senha (opcional)\n5. Clique em OK\n\nDESCOMPACTAR:\n1. Clique direito no arquivo\n2. Escolha 'Extrair aqui' ou 'Extrair para...'\n3. Aguarde extração\n\nFORMATOS:\n- ZIP: mais compatível\n- RAR: melhor compressão\n- 7Z: open source",
+          "explicacao": "Compactação reduz tamanho de arquivos, facilitando armazenamento e envio. ZIP é o formato mais universal."
+        }
+      ]
+    },
+    {
+      "id": "informatica-3",
+      "numero": 3,
+      "titulo": "Inteligência Artificial e LLMs",
+      "descricao": "Aspectos legais, éticos e técnicos do uso de IA, modelos de linguagem, ferramentas de IA.",
+      "subtopicos": [],
+      "passoAPasso": [
+        {
+          "id": "informatica-3-passo-1",
+          "ordem": 1,
+          "titulo": "Compreender o que são LLMs",
+          "descricao": "LLM (Large Language Model) são modelos de IA que processam e geram texto: ChatGPT, Gemini, Claude. Funcionam com base em treinamento em grandes volumes de texto. Podem gerar textos, responder perguntas, traduzir, resumir.",
+          "situacao": "Base para entender ferramentas modernas de IA."
+        },
+        {
+          "id": "informatica-3-passo-2",
+          "ordem": 2,
+          "titulo": "Usar IA de forma ética e legal",
+          "descricao": "Aspectos importantes: não usar para plágio, verificar informações geradas, respeitar direitos autorais, não compartilhar dados sensíveis, usar como ferramenta auxiliar, não substituir pensamento crítico. Em concursos, verifique regras sobre uso de IA.",
+          "situacao": "Crítico para uso responsável de ferramentas de IA."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "informatica-3-exemplo-1",
+          "titulo": "Exemplos de Uso de IA",
+          "descricao": "Aplicações práticas de ferramentas de IA.",
+          "codigo": "USOS ÉTICOS:\n✓ Gerar ideias para redação\n✓ Explicar conceitos complexos\n✓ Traduzir textos\n✓ Revisar gramática\n✓ Resumir documentos longos\n\nUSOS INADEQUADOS:\n✗ Copiar texto gerado sem revisar\n✗ Usar em provas sem autorização\n✗ Compartilhar informações confidenciais\n✗ Confiar cegamente nas respostas",
+          "explicacao": "IA é uma ferramenta auxiliar poderosa, mas deve ser usada com responsabilidade e pensamento crítico. Sempre revise e verifique informações geradas."
+        }
+      ]
+    },
+    {
+      "id": "informatica-4",
+      "numero": 4,
+      "titulo": "Periféricos de Computadores",
+      "descricao": "Entrada (teclado, mouse), saída (monitor, impressora), armazenamento (HD, SSD, pendrive).",
+      "subtopicos": [],
+      "passoAPasso": [
+        {
+          "id": "informatica-4-passo-1",
+          "ordem": 1,
+          "titulo": "Identificar periféricos de entrada",
+          "descricao": "Periféricos de entrada enviam dados ao computador: teclado (digitação), mouse (ponteiro), scanner (digitalização), webcam (vídeo), microfone (áudio). Eles permitem interação com o computador.",
+          "situacao": "Base para entender como dados entram no computador."
+        },
+        {
+          "id": "informatica-4-passo-2",
+          "ordem": 2,
+          "titulo": "Reconhecer periféricos de saída",
+          "descricao": "Periféricos de saída exibem ou produzem dados: monitor (visualização), impressora (documentos), caixas de som (áudio), projetor (apresentações). Eles mostram resultados do processamento.",
+          "situacao": "Essencial para entender como o computador apresenta informações."
+        },
+        {
+          "id": "informatica-4-passo-3",
+          "ordem": 3,
+          "titulo": "Compreender dispositivos de armazenamento",
+          "descricao": "HD (Hard Disk): armazenamento magnético, maior capacidade, mais lento. SSD (Solid State Drive): armazenamento flash, mais rápido, mais caro. Pendrive: portátil, USB. Cada tipo tem vantagens específicas.",
+          "situacao": "Importante para escolher o melhor tipo de armazenamento."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "informatica-4-exemplo-1",
+          "titulo": "Comparação HD vs SSD",
+          "descricao": "Diferenças entre HD e SSD.",
+          "codigo": "HD (Hard Disk):\n✓ Maior capacidade (TB)\n✓ Mais barato\n✗ Mais lento\n✗ Mais frágil (mecânico)\n\nSSD (Solid State):\n✓ Muito mais rápido\n✓ Mais resistente\n✓ Menor consumo\n✗ Mais caro\n✗ Capacidade menor\n\nRECOMENDAÇÃO:\n- SSD para sistema operacional\n- HD para armazenamento de arquivos",
+          "explicacao": "SSD é ideal para sistema operacional e programas (velocidade). HD é melhor para armazenar muitos arquivos (capacidade e preço)."
+        }
+      ]
+    },
+    {
+      "id": "informatica-5",
+      "numero": 5,
+      "titulo": "Sistemas Operacionais Windows",
+      "descricao": "Utilização básica do Windows 10 e 11, gerenciamento de arquivos, configurações, programas.",
+      "subtopicos": [],
+      "passoAPasso": [
+        {
+          "id": "informatica-5-passo-1",
+          "ordem": 1,
+          "titulo": "Navegar pelo sistema de arquivos",
+          "descricao": "Use o Explorador de Arquivos (Windows + E) para navegar. Entenda a estrutura: Unidades (C:, D:), Pastas (diretórios), Arquivos. Use a barra de endereço para navegar rapidamente. Use Ctrl + F para buscar arquivos.",
+          "situacao": "Fundamental para organizar e encontrar arquivos no Windows."
+        },
+        {
+          "id": "informatica-5-passo-2",
+          "ordem": 2,
+          "titulo": "Gerenciar arquivos e pastas",
+          "descricao": "Operações básicas: Copiar (Ctrl + C), Colar (Ctrl + V), Recortar (Ctrl + X), Renomear (F2), Deletar (Delete ou Shift + Delete para excluir permanentemente). Use Ctrl + A para selecionar tudo.",
+          "situacao": "Essencial para organizar documentos e arquivos."
+        },
+        {
+          "id": "informatica-5-passo-3",
+          "ordem": 3,
+          "titulo": "Configurar o sistema",
+          "descricao": "Acesse Configurações (Windows + I) para: personalizar aparência, gerenciar contas, configurar privacidade, atualizar sistema, gerenciar aplicativos. Use o Painel de Controle para configurações avançadas.",
+          "situacao": "Necessário para personalizar e manter o sistema funcionando bem."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "informatica-5-exemplo-1",
+          "titulo": "Atalhos de Teclado Úteis",
+          "descricao": "Atalhos essenciais do Windows para produtividade.",
+          "codigo": "Navegação:\nWindows + E = Explorador de Arquivos\nWindows + D = Mostrar/ocultar desktop\nAlt + Tab = Alternar entre janelas\n\nArquivos:\nCtrl + C = Copiar\nCtrl + V = Colar\nCtrl + X = Recortar\nCtrl + Z = Desfazer\nCtrl + A = Selecionar tudo\n\nSistema:\nWindows + I = Configurações\nWindows + R = Executar\nCtrl + Shift + Esc = Gerenciador de Tarefas",
+          "explicacao": "Esses atalhos aceleram muito o trabalho no Windows. Memorize os mais usados para aumentar sua produtividade."
+        }
+      ]
+    },
+    {
+      "id": "informatica-7",
+      "numero": 7,
+      "titulo": "Internet e Tecnologias Web",
+      "descricao": "Conceitos de Internet, busca e pesquisa na Web, funcionamento de servidores e protocolos.",
+      "subtopicos": [],
+      "passoAPasso": [
+        {
+          "id": "informatica-7-passo-1",
+          "ordem": 1,
+          "titulo": "Entender conceitos básicos de Internet",
+          "descricao": "Internet é rede mundial de computadores conectados. Protocolos principais: HTTP/HTTPS (navegação web), SMTP (e-mail envio), POP3/IMAP (e-mail recebimento), FTP (transferência de arquivos). URL identifica recursos na web.",
+          "situacao": "Base para entender como a Internet funciona."
+        },
+        {
+          "id": "informatica-7-passo-2",
+          "ordem": 2,
+          "titulo": "Fazer buscas eficientes na web",
+          "descricao": "Use palavras-chave específicas, use aspas para frases exatas ('exato assim'), use operadores (site:, filetype:), use menos palavras para resultados mais amplos. Avalie fontes: verifique autor, data, credibilidade.",
+          "situacao": "Essencial para encontrar informações confiáveis rapidamente."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "informatica-7-exemplo-1",
+          "titulo": "Exemplos de Busca Eficiente",
+          "descricao": "Como fazer buscas melhores no Google.",
+          "codigo": "BUSCA SIMPLES:\n'concursos públicos 2026'\n\nBUSCA COM ASPAS (frase exata):\n\"lei 8.112 de 1990\"\n\nBUSCA EM SITE ESPECÍFICO:\nsite:gov.br concursos\n\nBUSCA POR TIPO DE ARQUIVO:\nfiletype:pdf legislação\n\nEXCLUIR TERMOS:\nconcursos -federais\n\nCOMBINAR:\nsite:gov.br filetype:pdf \"lei 8.112\"",
+          "explicacao": "Operadores de busca ajudam a refinar resultados. Aspas para frases exatas, site: para buscar em site específico, filetype: para tipo de arquivo."
+        }
+      ]
+    },
+    {
+      "id": "informatica-8",
+      "numero": 8,
+      "titulo": "Navegadores de Internet",
+      "descricao": "Microsoft Edge, Mozilla Firefox, Google Chrome e navegadores similares, funcionalidades.",
+      "subtopicos": [],
+      "passoAPasso": [
+        {
+          "id": "informatica-8-passo-1",
+          "ordem": 1,
+          "titulo": "Usar funcionalidades básicas",
+          "descricao": "Barra de endereço: digite URL ou busque. Abas: abra múltiplas páginas (Ctrl+T nova aba, Ctrl+W fechar). Favoritos: salve sites importantes (Ctrl+D). Histórico: veja páginas visitadas (Ctrl+H).",
+          "situacao": "Fundamental para navegação eficiente."
+        },
+        {
+          "id": "informatica-8-passo-2",
+          "ordem": 2,
+          "titulo": "Gerenciar privacidade e segurança",
+          "descricao": "Modo anônimo/privado: não salva histórico. Limpar dados: cookies, cache, histórico. Extensões: adicione funcionalidades, mas cuidado com segurança. Verifique sempre se o site usa HTTPS (cadeado verde).",
+          "situacao": "Essencial para proteger sua privacidade online."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "informatica-8-exemplo-1",
+          "titulo": "Atalhos de Navegador",
+          "descricao": "Atalhos úteis para navegação.",
+          "codigo": "NAVEGAÇÃO:\nCtrl + T = Nova aba\nCtrl + W = Fechar aba\nCtrl + Shift + T = Reabrir aba fechada\nCtrl + Tab = Alternar abas\n\nPÁGINA:\nF5 = Recarregar\nCtrl + F = Buscar na página\nCtrl + + = Zoom in\nCtrl + - = Zoom out\nCtrl + 0 = Zoom normal\n\nHISTÓRICO:\nCtrl + H = Abrir histórico\nCtrl + Shift + Delete = Limpar dados",
+          "explicacao": "Esses atalhos aceleram muito a navegação. Memorize os mais usados para aumentar produtividade."
+        }
+      ]
+    },
+    {
+      "id": "informatica-9",
+      "numero": 9,
+      "titulo": "Segurança na Internet",
+      "descricao": "Conceitos de segurança, vírus de computadores, malwares, phishing, proteção de dados.",
+      "subtopicos": [],
+      "passoAPasso": [
+        {
+          "id": "informatica-9-passo-1",
+          "ordem": 1,
+          "titulo": "Reconhecer tipos de ameaças",
+          "descricao": "Vírus: programa que se replica e infecta arquivos. Malware: software malicioso (inclui vírus, trojans, worms, ransomware). Phishing: tentativa de obter dados pessoais através de sites/e-mails falsos. Spyware: coleta informações sem consentimento.",
+          "situacao": "Primeiro passo para se proteger é conhecer as ameaças."
+        },
+        {
+          "id": "informatica-9-passo-2",
+          "ordem": 2,
+          "titulo": "Adotar medidas de proteção",
+          "descricao": "Use antivírus atualizado, mantenha o sistema operacional atualizado, use senhas fortes e diferentes para cada conta, desconfie de e-mails suspeitos, não clique em links desconhecidos, use HTTPS em sites, faça backup regular dos dados.",
+          "situacao": "Essencial para manter seus dados e computador seguros."
+        },
+        {
+          "id": "informatica-9-passo-3",
+          "ordem": 3,
+          "titulo": "Identificar tentativas de phishing",
+          "descricao": "Sinais de phishing: e-mails com erros de português, solicitação urgente de dados pessoais, links suspeitos, remetente desconhecido, ofertas boas demais para ser verdade. Sempre verifique a URL antes de clicar e nunca forneça senhas por e-mail.",
+          "situacao": "Crítico para evitar ser vítima de golpes online."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "informatica-9-exemplo-1",
+          "titulo": "Exemplo de E-mail de Phishing",
+          "descricao": "Como identificar um e-mail suspeito.",
+          "codigo": "E-MAIL SUSPEITO (Phishing):\n\nAssunto: URGENTE! Sua conta será bloqueada\nDe: banco@bancosuspito.com\n\nOlá cliente,\n\nSua conta será bloqueada em 24 horas se não confirmar seus dados.\nClique AQUI para confirmar.\n\n⚠️ SINAIS DE PHISHING:\n- Erros de português\n- Urgência exagerada\n- Link suspeito\n- Remetente desconhecido\n- Solicitação de dados pessoais\n\nE-MAIL LEGÍTIMO:\n- Sem erros de português\n- Remetente conhecido\n- Link para site oficial\n- Sem solicitação de senha",
+          "explicacao": "E-mails de phishing tentam criar urgência e medo para que você clique sem pensar. Sempre verifique o remetente e nunca clique em links suspeitos."
+        }
+      ]
+    }
+  ]
+}

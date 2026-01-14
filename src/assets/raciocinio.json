@@ -1,0 +1,676 @@
+{
+  "disciplina": {
+    "id": "raciocinio",
+    "nome": "Raciocínio Lógico e Matemático",
+    "icone": "🧠"
+  },
+  "topicos": [
+    {
+      "id": "raciocinio-3",
+      "numero": 3,
+      "titulo": "Porcentagens",
+      "descricao": "Cálculo de porcentagem, variação percentual, descontos, acréscimos, aplicações práticas.",
+      "subtopicos": [],
+      "passoAPasso": [
+        {
+          "id": "raciocinio-3-passo-1",
+          "ordem": 1,
+          "titulo": "Entender o conceito de porcentagem",
+          "descricao": "Porcentagem é uma forma de expressar uma proporção em relação a 100. O símbolo % significa 'por cento', ou seja, dividido por 100. Por exemplo, 25% significa 25/100 = 0,25 = 1/4.",
+          "situacao": "Base fundamental para todos os cálculos envolvendo porcentagem."
+        },
+        {
+          "id": "raciocinio-3-passo-2",
+          "ordem": 2,
+          "titulo": "Calcular porcentagem de um valor",
+          "descricao": "Para calcular X% de um valor, multiplique o valor por X/100. Exemplo: 20% de 500 = 500 × 20/100 = 500 × 0,20 = 100. Ou simplesmente: 500 × 0,20 = 100.",
+          "situacao": "Use quando precisar calcular descontos, acréscimos, ou parte de um valor total."
+        },
+        {
+          "id": "raciocinio-3-passo-3",
+          "ordem": 3,
+          "titulo": "Calcular variação percentual",
+          "descricao": "Para calcular a variação percentual entre dois valores: Variação % = ((Valor Final - Valor Inicial) / Valor Inicial) × 100. Se o resultado for positivo, é um aumento. Se for negativo, é uma diminuição.",
+          "situacao": "Útil para calcular aumentos ou reduções percentuais, como inflação, crescimento, descontos."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "raciocinio-3-exemplo-1",
+          "titulo": "Exemplo de Cálculo de Desconto",
+          "descricao": "Como calcular o valor com desconto percentual.",
+          "codigo": "Produto: R$ 200,00\nDesconto: 15%\n\nCálculo:\nDesconto = 200 × 15/100 = 200 × 0,15 = R$ 30,00\nValor com desconto = 200 - 30 = R$ 170,00\n\nOu diretamente:\nValor com desconto = 200 × (1 - 0,15) = 200 × 0,85 = R$ 170,00",
+          "explicacao": "Para calcular desconto, você pode: 1) Calcular o valor do desconto e subtrair, ou 2) Multiplicar pelo complemento (1 - taxa). O segundo método é mais rápido."
+        },
+        {
+          "id": "raciocinio-3-exemplo-2",
+          "titulo": "Exemplo de Variação Percentual",
+          "descricao": "Como calcular o aumento ou redução percentual.",
+          "codigo": "Salário inicial: R$ 1.000,00\nSalário final: R$ 1.200,00\n\nVariação % = ((1.200 - 1.000) / 1.000) × 100\nVariação % = (200 / 1.000) × 100\nVariação % = 0,20 × 100 = 20%\n\nResultado: Aumento de 20%",
+          "explicacao": "A fórmula de variação percentual mostra quanto um valor mudou em relação ao valor original. Um resultado positivo indica aumento, negativo indica redução."
+        }
+      ]
+    },
+    {
+      "id": "raciocinio-10",
+      "numero": 10,
+      "titulo": "Regra de Três Simples",
+      "descricao": "Regra de três simples direta, regra de três simples inversa, aplicações práticas.",
+      "subtopicos": [],
+      "passoAPasso": [
+        {
+          "id": "raciocinio-10-passo-1",
+          "ordem": 1,
+          "titulo": "Identificar se é proporção direta ou inversa",
+          "descricao": "Proporção direta: quando uma grandeza aumenta, a outra também aumenta (ex: mais horas trabalhadas = mais salário). Proporção inversa: quando uma grandeza aumenta, a outra diminui (ex: mais trabalhadores = menos tempo para concluir).",
+          "situacao": "Primeiro passo essencial para aplicar corretamente a regra de três."
+        },
+        {
+          "id": "raciocinio-10-passo-2",
+          "ordem": 2,
+          "titulo": "Montar a proporção corretamente",
+          "descricao": "Para proporção direta: organize as grandezas na mesma ordem. Para proporção inversa: inverta uma das grandezas antes de calcular. Exemplo direto: 2 horas → 100 km, 5 horas → X km. Exemplo inverso: 3 trabalhadores → 6 dias, 5 trabalhadores → X dias (inverter trabalhadores).",
+          "situacao": "A montagem correta é fundamental para obter o resultado certo."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "raciocinio-10-exemplo-1",
+          "titulo": "Exemplo de Regra de Três Direta",
+          "descricao": "Problema de proporção direta.",
+          "codigo": "Problema: Se 3 kg de açúcar custam R$ 12,00, quanto custam 7 kg?\n\nMontagem:\n3 kg → R$ 12,00\n7 kg → X\n\nCálculo:\n3/7 = 12/X\n3X = 7 × 12\n3X = 84\nX = 84/3 = R$ 28,00\n\nResposta: 7 kg custam R$ 28,00",
+          "explicacao": "Como é proporção direta (mais kg = mais custo), mantemos a ordem. Multiplicamos em cruz e resolvemos a equação."
+        },
+        {
+          "id": "raciocinio-10-exemplo-2",
+          "titulo": "Exemplo de Regra de Três Inversa",
+          "descricao": "Problema de proporção inversa.",
+          "codigo": "Problema: Se 4 trabalhadores fazem um muro em 6 dias, em quantos dias 8 trabalhadores fazem o mesmo muro?\n\nMontagem (invertendo trabalhadores):\n4 trabalhadores → 6 dias\n8 trabalhadores → X dias\n\nCálculo:\n8/4 = 6/X  (invertido porque é inversa)\n8X = 4 × 6\n8X = 24\nX = 24/8 = 3 dias\n\nResposta: 8 trabalhadores fazem em 3 dias",
+          "explicacao": "Como é proporção inversa (mais trabalhadores = menos dias), invertemos uma das grandezas antes de calcular."
+        }
+      ]
+    },
+    {
+      "id": "raciocinio-1",
+      "numero": 1,
+      "titulo": "Resolução de Problemas com Frações",
+      "descricao": "Operações com frações, simplificação, comparação, operações combinadas.",
+      "subtopicos": [],
+      "passoAPasso": [
+        {
+          "id": "raciocinio-1-passo-1",
+          "ordem": 1,
+          "titulo": "Simplificar frações",
+          "descricao": "Para simplificar, encontre o MDC (Máximo Divisor Comum) do numerador e denominador, depois divida ambos pelo MDC. Exemplo: 12/18, MDC(12,18)=6, então 12÷6/18÷6 = 2/3. Fração irredutível não pode mais ser simplificada.",
+          "situacao": "Primeiro passo para trabalhar com frações."
+        },
+        {
+          "id": "raciocinio-1-passo-2",
+          "ordem": 2,
+          "titulo": "Somar e subtrair frações",
+          "descricao": "Com mesmo denominador: some/subtraia numeradores, mantenha denominador (2/5 + 1/5 = 3/5). Com denominadores diferentes: encontre MMC, transforme em frações equivalentes, depois some/subtraia (1/2 + 1/3 = 3/6 + 2/6 = 5/6).",
+          "situacao": "Essencial para operações com frações."
+        },
+        {
+          "id": "raciocinio-1-passo-3",
+          "ordem": 3,
+          "titulo": "Multiplicar e dividir frações",
+          "descricao": "Multiplicação: multiplique numeradores e denominadores (2/3 × 4/5 = 8/15). Divisão: inverta a segunda fração e multiplique (2/3 ÷ 4/5 = 2/3 × 5/4 = 10/12 = 5/6). Sempre simplifique o resultado.",
+          "situacao": "Necessário para cálculos mais complexos."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "raciocinio-1-exemplo-1",
+          "titulo": "Exemplo de Operações com Frações",
+          "descricao": "Como fazer operações básicas.",
+          "codigo": "SOMA (mesmo denominador):\n2/5 + 1/5 = 3/5\n\nSOMA (denominadores diferentes):\n1/2 + 1/3\nMMC(2,3) = 6\n3/6 + 2/6 = 5/6\n\nMULTIPLICAÇÃO:\n2/3 × 4/5 = 8/15\n\nDIVISÃO:\n2/3 ÷ 4/5 = 2/3 × 5/4 = 10/12 = 5/6",
+          "explicacao": "Para somar frações com denominadores diferentes, encontre o MMC. Para dividir, inverta a segunda fração e multiplique."
+        }
+      ]
+    },
+    {
+      "id": "raciocinio-2",
+      "numero": 2,
+      "titulo": "Conjuntos",
+      "descricao": "Operações com conjuntos, diagrama de Venn, união, intersecção, complemento, diferença.",
+      "subtopicos": [],
+      "passoAPasso": [
+        {
+          "id": "raciocinio-2-passo-1",
+          "ordem": 1,
+          "titulo": "Representar conjuntos",
+          "descricao": "Conjuntos podem ser representados por: listagem {1, 2, 3}, propriedade {x | x é par}, diagrama de Venn (círculos). Use chaves {} para conjuntos. Conjunto vazio: {} ou ∅.",
+          "situacao": "Base para trabalhar com conjuntos."
+        },
+        {
+          "id": "raciocinio-2-passo-2",
+          "ordem": 2,
+          "titulo": "Realizar operações com conjuntos",
+          "descricao": "União (A ∪ B): elementos de A ou B ou ambos. Intersecção (A ∩ B): elementos em A e B simultaneamente. Diferença (A - B): elementos de A que não estão em B. Complemento: elementos que não estão no conjunto.",
+          "situacao": "Essencial para resolver problemas com conjuntos."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "raciocinio-2-exemplo-1",
+          "titulo": "Exemplo de Operações com Conjuntos",
+          "descricao": "Como fazer operações básicas.",
+          "codigo": "A = {1, 2, 3, 4}\nB = {3, 4, 5, 6}\n\nUNIÃO (A ∪ B):\n{1, 2, 3, 4, 5, 6}\n(elementos de A ou B)\n\nINTERSECÇÃO (A ∩ B):\n{3, 4}\n(elementos em A e B)\n\nDIFERENÇA (A - B):\n{1, 2}\n(elementos de A que não estão em B)\n\nDIFERENÇA (B - A):\n{5, 6}\n(elementos de B que não estão em A)",
+          "explicacao": "União junta todos os elementos. Intersecção pega apenas os comuns. Diferença remove elementos de um conjunto do outro."
+        }
+      ]
+    },
+    {
+      "id": "raciocinio-4",
+      "numero": 4,
+      "titulo": "Raciocínio Sequencial",
+      "descricao": "Sequências numéricas, sequências com figuras, sequências de palavras, padrões lógicos.",
+      "subtopicos": [],
+      "passoAPasso": [
+        {
+          "id": "raciocinio-4-passo-1",
+          "ordem": 1,
+          "titulo": "Identificar o padrão da sequência",
+          "descricao": "Analise os primeiros termos para encontrar o padrão: aritmética (soma constante: 2, 5, 8, 11... +3), geométrica (multiplicação constante: 2, 4, 8, 16... ×2), quadrados (1, 4, 9, 16...), Fibonacci (soma dos dois anteriores).",
+          "situacao": "Primeiro passo para resolver sequências."
+        },
+        {
+          "id": "raciocinio-4-passo-2",
+          "ordem": 2,
+          "titulo": "Aplicar o padrão para encontrar termos",
+          "descricao": "Após identificar o padrão, aplique para encontrar termos seguintes ou anteriores. Verifique se o padrão se mantém em todos os termos. Algumas sequências podem ter padrões alternados ou mais complexos.",
+          "situacao": "Necessário para completar sequências."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "raciocinio-4-exemplo-1",
+          "titulo": "Exemplos de Sequências",
+          "descricao": "Diferentes tipos de padrões.",
+          "codigo": "ARITMÉTICA (+3):\n2, 5, 8, 11, 14, ?\nResposta: 17\n\nGEOMÉTRICA (×2):\n3, 6, 12, 24, 48, ?\nResposta: 96\n\nQUADRADOS:\n1, 4, 9, 16, 25, ?\nResposta: 36 (6²)\n\nFIBONACCI:\n1, 1, 2, 3, 5, 8, ?\nResposta: 13 (5+8)\n\nALTERNADA:\n2, 4, 1, 3, 0, 2, ?\nPadrão: +2, -3, +2, -3...\nResposta: -1",
+          "explicacao": "Cada tipo de sequência tem um padrão específico. Identifique o padrão analisando a relação entre termos consecutivos."
+        }
+      ]
+    },
+    {
+      "id": "raciocinio-5",
+      "numero": 5,
+      "titulo": "Conjuntos Numéricos",
+      "descricao": "Naturais, inteiros, racionais, irracionais, reais, operações e propriedades.",
+      "subtopicos": [],
+      "passoAPasso": [
+        {
+          "id": "raciocinio-5-passo-1",
+          "ordem": 1,
+          "titulo": "Identificar conjuntos numéricos",
+          "descricao": "Naturais (N): 0, 1, 2, 3... Inteiros (Z): ..., -2, -1, 0, 1, 2... Racionais (Q): frações e decimais finitos/periódicos. Irracionais (I): decimais infinitos não periódicos (π, √2). Reais (R): racionais + irracionais.",
+          "situacao": "Base para entender classificação de números."
+        },
+        {
+          "id": "raciocinio-5-passo-2",
+          "ordem": 2,
+          "titulo": "Compreender relações entre conjuntos",
+          "descricao": "N ⊂ Z ⊂ Q ⊂ R. Todo natural é inteiro, todo inteiro é racional, todo racional é real. Irracionais estão em R mas não em Q. Reais incluem todos os outros conjuntos.",
+          "situacao": "Importante para classificar números corretamente."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "raciocinio-5-exemplo-1",
+          "titulo": "Exemplos de Classificação",
+          "descricao": "Como classificar números.",
+          "codigo": "NATURAIS (N):\n0, 1, 2, 3, 100\n\nINTEIROS (Z):\n-5, -1, 0, 1, 5\n\nRACIONAIS (Q):\n1/2, 0,5, 3, -4, 0,333...\n(decimais finitos ou periódicos)\n\nIRRACIONAIS (I):\nπ (3,14159...)\n√2 (1,41421...)\ne (2,71828...)\n(decimais infinitos não periódicos)\n\nREAIS (R):\nTodos os números acima",
+          "explicacao": "Racionais podem ser escritos como fração. Irracionais não podem. Reais incluem todos os números que podem ser representados na reta numérica."
+        }
+      ]
+    },
+    {
+      "id": "raciocinio-6",
+      "numero": 6,
+      "titulo": "Relações entre Conjuntos",
+      "descricao": "Subconjuntos, inclusão, igualdade, cardinalidade, produto cartesiano.",
+      "subtopicos": [],
+      "passoAPasso": [
+        {
+          "id": "raciocinio-6-passo-1",
+          "ordem": 1,
+          "titulo": "Identificar subconjuntos",
+          "descricao": "A é subconjunto de B (A ⊆ B) se todos elementos de A estão em B. Exemplo: {1, 2} ⊆ {1, 2, 3}. Todo conjunto é subconjunto de si mesmo. Conjunto vazio é subconjunto de qualquer conjunto.",
+          "situacao": "Base para entender relações entre conjuntos."
+        },
+        {
+          "id": "raciocinio-6-passo-2",
+          "ordem": 2,
+          "titulo": "Calcular cardinalidade",
+          "descricao": "Cardinalidade é o número de elementos: |A|. Exemplo: |{1, 2, 3}| = 3. Para união: |A ∪ B| = |A| + |B| - |A ∩ B|. Para intersecção, conte elementos comuns.",
+          "situacao": "Essencial para resolver problemas de contagem."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "raciocinio-6-exemplo-1",
+          "titulo": "Exemplo de Subconjuntos",
+          "descricao": "Como identificar subconjuntos.",
+          "codigo": "A = {1, 2, 3}\nB = {1, 2}\nC = {4, 5}\n\nB ⊆ A (B é subconjunto de A)\n✓ Todos elementos de B estão em A\n\nC ⊄ A (C não é subconjunto de A)\n✗ 4 e 5 não estão em A\n\nSUBCONJUNTOS DE A:\n{}, {1}, {2}, {3}, {1,2}, {1,3}, {2,3}, {1,2,3}\nTotal: 8 subconjuntos (2³)",
+          "explicacao": "Um conjunto com n elementos tem 2ⁿ subconjuntos. Isso inclui o conjunto vazio e o próprio conjunto."
+        }
+      ]
+    },
+    {
+      "id": "raciocinio-7",
+      "numero": 7,
+      "titulo": "Equações de 1º Grau",
+      "descricao": "Resolução de equações, problemas com equações, sistemas de equações lineares.",
+      "subtopicos": [],
+      "passoAPasso": [
+        {
+          "id": "raciocinio-7-passo-1",
+          "ordem": 1,
+          "titulo": "Identificar uma equação de 1º grau",
+          "descricao": "Equação de 1º grau tem a forma ax + b = 0, onde 'a' e 'b' são números reais e 'a' ≠ 0. O objetivo é encontrar o valor de 'x' que torna a equação verdadeira. Exemplo: 2x + 6 = 0.",
+          "situacao": "Primeiro passo para resolver qualquer equação de 1º grau."
+        },
+        {
+          "id": "raciocinio-7-passo-2",
+          "ordem": 2,
+          "titulo": "Isolar a incógnita",
+          "descricao": "Para resolver, isole 'x' usando operações inversas: se há adição, subtraia; se há subtração, some; se há multiplicação, divida; se há divisão, multiplique. Faça a mesma operação nos dois lados da igualdade para manter o equilíbrio.",
+          "situacao": "Método fundamental para resolver equações."
+        },
+        {
+          "id": "raciocinio-7-passo-3",
+          "ordem": 3,
+          "titulo": "Verificar a solução",
+          "descricao": "Após encontrar o valor de 'x', substitua na equação original para verificar se está correto. Se ambos os lados ficarem iguais, a solução está correta.",
+          "situacao": "Importante para garantir que a solução encontrada está correta."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "raciocinio-7-exemplo-1",
+          "titulo": "Exemplo de Resolução de Equação",
+          "descricao": "Passo a passo para resolver uma equação de 1º grau.",
+          "codigo": "Resolver: 3x + 5 = 14\n\nPasso 1: Subtrair 5 dos dois lados\n3x + 5 - 5 = 14 - 5\n3x = 9\n\nPasso 2: Dividir por 3\n3x ÷ 3 = 9 ÷ 3\nx = 3\n\nVerificação:\n3(3) + 5 = 14\n9 + 5 = 14\n14 = 14 ✓",
+          "explicacao": "Isolamos 'x' fazendo operações inversas. Primeiro subtraímos 5, depois dividimos por 3. Sempre verificamos substituindo o valor encontrado na equação original."
+        },
+        {
+          "id": "raciocinio-7-exemplo-2",
+          "titulo": "Exemplo de Problema com Equação",
+          "descricao": "Como transformar um problema em equação e resolver.",
+          "codigo": "Problema: O dobro de um número mais 10 é igual a 30. Qual é o número?\n\nTradução:\n2x + 10 = 30\n\nResolução:\n2x = 30 - 10\n2x = 20\nx = 20 ÷ 2\nx = 10\n\nResposta: O número é 10.\n\nVerificação:\n2(10) + 10 = 30\n20 + 10 = 30 ✓",
+          "explicacao": "Primeiro traduzimos o problema em linguagem matemática, depois resolvemos a equação. Sempre verificamos se a resposta faz sentido no contexto do problema."
+        }
+      ]
+    },
+    {
+      "id": "raciocinio-8",
+      "numero": 8,
+      "titulo": "Razão",
+      "descricao": "Conceito de razão, comparação de razões, razões especiais (escala, densidade).",
+      "subtopicos": [],
+      "passoAPasso": [
+        {
+          "id": "raciocinio-8-passo-1",
+          "ordem": 1,
+          "titulo": "Entender o conceito de razão",
+          "descricao": "Razão é a comparação entre duas grandezas: a/b ou a:b. Exemplo: 3/5 (3 para 5) ou 3:5. A razão mostra quantas vezes uma grandeza contém a outra. Simplifique sempre que possível.",
+          "situacao": "Base para proporções e regra de três."
+        },
+        {
+          "id": "raciocinio-8-passo-2",
+          "ordem": 2,
+          "titulo": "Aplicar razões especiais",
+          "descricao": "Escala: razão entre medida no desenho e medida real (1:100 = 1cm no desenho = 100cm real). Densidade: massa/volume. Velocidade: distância/tempo. Cada razão tem aplicação específica.",
+          "situacao": "Útil para problemas práticos do dia a dia."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "raciocinio-8-exemplo-1",
+          "titulo": "Exemplos de Razão",
+          "descricao": "Aplicações práticas de razão.",
+          "codigo": "RAZÃO SIMPLES:\n3:5 = 3/5 = 0,6\n\nESCALA:\n1:1000 significa:\n1cm no mapa = 1000cm (10m) real\n\nDENSIDADE:\nDensidade = Massa / Volume\nEx: 50g / 25cm³ = 2 g/cm³\n\nVELOCIDADE:\nVelocidade = Distância / Tempo\nEx: 100km / 2h = 50 km/h",
+          "explicacao": "Razão compara duas grandezas. Escala compara medidas, densidade compara massa e volume, velocidade compara distância e tempo."
+        }
+      ]
+    },
+    {
+      "id": "raciocinio-9",
+      "numero": 9,
+      "titulo": "Proporção",
+      "descricao": "Propriedades da proporção, proporções diretas e inversas, grandezas proporcionais.",
+      "subtopicos": [],
+      "passoAPasso": [
+        {
+          "id": "raciocinio-9-passo-1",
+          "ordem": 1,
+          "titulo": "Identificar proporção",
+          "descricao": "Proporção é igualdade entre duas razões: a/b = c/d ou a:b = c:d. Exemplo: 2/4 = 3/6. Em proporção, produto dos meios = produto dos extremos: a×d = b×c.",
+          "situacao": "Base para regra de três."
+        },
+        {
+          "id": "raciocinio-9-passo-2",
+          "ordem": 2,
+          "titulo": "Distinguir proporção direta e inversa",
+          "descricao": "Direta: quando uma aumenta, outra aumenta (mais horas = mais produção). Inversa: quando uma aumenta, outra diminui (mais trabalhadores = menos tempo). Identifique o tipo antes de resolver.",
+          "situacao": "Crítico para aplicar regra de três corretamente."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "raciocinio-9-exemplo-1",
+          "titulo": "Exemplos de Proporção",
+          "descricao": "Como verificar e usar proporções.",
+          "codigo": "VERIFICAR SE É PROPORÇÃO:\n2/4 = 3/6?\n2 × 6 = 12\n4 × 3 = 12\n12 = 12 ✓ (é proporção)\n\nPROPORÇÃO DIRETA:\nMais horas trabalhadas = mais salário\n2h → R$ 100\n4h → R$ 200\n(ambas aumentam)\n\nPROPORÇÃO INVERSA:\nMais trabalhadores = menos dias\n2 pessoas → 6 dias\n4 pessoas → 3 dias\n(uma aumenta, outra diminui)",
+          "explicacao": "Em proporção, produto dos meios iguala produto dos extremos. Direta: ambas aumentam. Inversa: uma aumenta, outra diminui."
+        }
+      ]
+    },
+    {
+      "id": "raciocinio-11",
+      "numero": 11,
+      "titulo": "Análise Combinatória",
+      "descricao": "Permutação, arranjo, combinação, princípio fundamental da contagem.",
+      "subtopicos": [],
+      "passoAPasso": [
+        {
+          "id": "raciocinio-11-passo-1",
+          "ordem": 1,
+          "titulo": "Aplicar princípio fundamental da contagem",
+          "descricao": "Se há m maneiras de fazer A e n maneiras de fazer B, há m×n maneiras de fazer A e B. Exemplo: 3 camisas × 2 calças = 6 combinações. Multiplique as opções de cada etapa.",
+          "situacao": "Base para todos os problemas de contagem."
+        },
+        {
+          "id": "raciocinio-11-passo-2",
+          "ordem": 2,
+          "titulo": "Distinguir permutação, arranjo e combinação",
+          "descricao": "Permutação: usa todos elementos, ordem importa (P(n) = n!). Arranjo: usa parte, ordem importa (A(n,p) = n!/(n-p)!). Combinação: usa parte, ordem não importa (C(n,p) = n!/(p!(n-p)!)).",
+          "situacao": "Essencial para resolver problemas de contagem corretamente."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "raciocinio-11-exemplo-1",
+          "titulo": "Exemplos de Análise Combinatória",
+          "descricao": "Como aplicar cada conceito.",
+          "codigo": "PRINCÍPIO FUNDAMENTAL:\n3 camisas × 2 calças × 2 sapatos = 12 combinações\n\nPERMUTAÇÃO (ordem importa, usa todos):\nQuantas formas de ordenar A, B, C?\nP(3) = 3! = 6\nABC, ACB, BAC, BCA, CAB, CBA\n\nARRANJO (ordem importa, usa parte):\nA(5,3) = 5!/(5-3)! = 60\n\nCOMBINAÇÃO (ordem não importa):\nC(5,3) = 5!/(3!×2!) = 10",
+          "explicacao": "Permutação: todos elementos, ordem importa. Arranjo: parte dos elementos, ordem importa. Combinação: parte dos elementos, ordem não importa."
+        }
+      ]
+    },
+    {
+      "id": "raciocinio-12",
+      "numero": 12,
+      "titulo": "Probabilidade",
+      "descricao": "Espaço amostral, eventos, probabilidade simples, probabilidade composta.",
+      "subtopicos": [],
+      "passoAPasso": [
+        {
+          "id": "raciocinio-12-passo-1",
+          "ordem": 1,
+          "titulo": "Identificar espaço amostral e eventos",
+          "descricao": "Espaço amostral (Ω): conjunto de todos resultados possíveis. Evento: subconjunto do espaço amostral. Exemplo: lançar dado, Ω = {1,2,3,4,5,6}, evento 'par' = {2,4,6}.",
+          "situacao": "Base para cálculos de probabilidade."
+        },
+        {
+          "id": "raciocinio-12-passo-2",
+          "ordem": 2,
+          "titulo": "Calcular probabilidade simples",
+          "descricao": "P(A) = número de casos favoráveis / número de casos possíveis. Exemplo: P(sair 3 no dado) = 1/6. Probabilidade varia de 0 (impossível) a 1 (certo). Em porcentagem: 0 a 100%.",
+          "situacao": "Essencial para resolver problemas de probabilidade."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "raciocinio-12-exemplo-1",
+          "titulo": "Exemplo de Probabilidade",
+          "descricao": "Como calcular probabilidades.",
+          "codigo": "LANÇAR DADO:\nEspaço amostral: {1,2,3,4,5,6}\n\nP(sair 3) = 1/6\nP(sair par) = 3/6 = 1/2\nP(sair maior que 4) = 2/6 = 1/3\n\nSACAR CARTA DE BARALHO (52 cartas):\nP(ás) = 4/52 = 1/13\nP(copas) = 13/52 = 1/4\nP(ás de copas) = 1/52",
+          "explicacao": "Probabilidade = casos favoráveis / casos possíveis. Sempre simplifique a fração quando possível."
+        }
+      ]
+    },
+    {
+      "id": "raciocinio-13",
+      "numero": 13,
+      "titulo": "Juros Simples",
+      "descricao": "Cálculo de juros simples, capital, taxa, tempo, aplicações práticas.",
+      "subtopicos": [],
+      "passoAPasso": [
+        {
+          "id": "raciocinio-13-passo-1",
+          "ordem": 1,
+          "titulo": "Entender a fórmula de juros simples",
+          "descricao": "A fórmula é: J = C × i × t, onde J = juros, C = capital (valor inicial), i = taxa de juros (em decimal), t = tempo (mesmo período da taxa). O montante (M) é: M = C + J ou M = C(1 + i×t).",
+          "situacao": "Base para todos os cálculos de juros simples."
+        },
+        {
+          "id": "raciocinio-13-passo-2",
+          "ordem": 2,
+          "titulo": "Converter taxa percentual para decimal",
+          "descricao": "Para usar na fórmula, a taxa deve estar em decimal. Divida a taxa percentual por 100. Exemplo: 5% = 5/100 = 0,05. 12% ao mês = 0,12 ao mês.",
+          "situacao": "Essencial para aplicar corretamente a fórmula."
+        },
+        {
+          "id": "raciocinio-13-passo-3",
+          "ordem": 3,
+          "titulo": "Garantir que tempo e taxa estão no mesmo período",
+          "descricao": "Se a taxa é ao mês, o tempo deve estar em meses. Se a taxa é ao ano, o tempo deve estar em anos. Se necessário, converta: 1 ano = 12 meses, 1 mês = 30 dias (comercial).",
+          "situacao": "Crítico para obter o resultado correto."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "raciocinio-13-exemplo-1",
+          "titulo": "Exemplo de Cálculo de Juros Simples",
+          "descricao": "Como calcular juros simples passo a passo.",
+          "codigo": "Problema: Apliquei R$ 1.000,00 a juros simples de 2% ao mês por 6 meses. Quanto receberei de juros?\n\nDados:\nC = R$ 1.000,00\ni = 2% ao mês = 0,02\nt = 6 meses\n\nCálculo:\nJ = C × i × t\nJ = 1.000 × 0,02 × 6\nJ = 1.000 × 0,12\nJ = R$ 120,00\n\nMontante:\nM = C + J\nM = 1.000 + 120\nM = R$ 1.120,00",
+          "explicacao": "Primeiro convertemos a taxa para decimal (2% = 0,02). Depois aplicamos a fórmula. Os juros são R$ 120,00 e o montante final é R$ 1.120,00."
+        },
+        {
+          "id": "raciocinio-13-exemplo-2",
+          "titulo": "Exemplo com Conversão de Período",
+          "descricao": "Como resolver quando taxa e tempo estão em períodos diferentes.",
+          "codigo": "Problema: R$ 500,00 aplicados a 12% ao ano por 6 meses. Calcule os juros.\n\nDados:\nC = R$ 500,00\ni = 12% ao ano = 0,12 ao ano\nt = 6 meses = 0,5 ano (6/12)\n\nCálculo:\nJ = C × i × t\nJ = 500 × 0,12 × 0,5\nJ = 500 × 0,06\nJ = R$ 30,00\n\nOu convertendo a taxa:\ni = 12% ao ano = 1% ao mês = 0,01\nJ = 500 × 0,01 × 6 = R$ 30,00",
+          "explicacao": "Podemos converter o tempo (6 meses = 0,5 ano) ou a taxa (12% ao ano = 1% ao mês). O importante é que ambos estejam no mesmo período."
+        }
+      ]
+    },
+    {
+      "id": "raciocinio-14",
+      "numero": 14,
+      "titulo": "Juros Compostos",
+      "descricao": "Cálculo de juros compostos, montante, taxa equivalente, períodos de capitalização.",
+      "subtopicos": [],
+      "passoAPasso": [
+        {
+          "id": "raciocinio-14-passo-1",
+          "ordem": 1,
+          "titulo": "Entender a diferença entre juros simples e compostos",
+          "descricao": "Juros simples: calculados sempre sobre o capital inicial. Juros compostos: calculados sobre o montante do período anterior (juros sobre juros). Os juros compostos crescem exponencialmente, enquanto os simples crescem linearmente.",
+          "situacao": "Base para entender por que juros compostos são mais vantajosos para investimentos."
+        },
+        {
+          "id": "raciocinio-14-passo-2",
+          "ordem": 2,
+          "titulo": "Aplicar a fórmula de juros compostos",
+          "descricao": "A fórmula do montante é: M = C(1 + i)^t, onde M = montante, C = capital, i = taxa (em decimal), t = tempo. Os juros são: J = M - C. A taxa e o tempo devem estar no mesmo período.",
+          "situacao": "Fórmula fundamental para cálculos de juros compostos."
+        },
+        {
+          "id": "raciocinio-14-passo-3",
+          "ordem": 3,
+          "titulo": "Calcular com capitalização mensal, trimestral, etc.",
+          "descricao": "Se a capitalização é mensal, use a taxa mensal e tempo em meses. Se é trimestral, use taxa trimestral e tempo em trimestres. Exemplo: 12% ao ano capitalizado mensalmente = 1% ao mês (12%/12).",
+          "situacao": "Importante para aplicar corretamente quando há capitalizações diferentes."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "raciocinio-14-exemplo-1",
+          "titulo": "Exemplo de Cálculo de Juros Compostos",
+          "descricao": "Como calcular juros compostos passo a passo.",
+          "codigo": "Problema: R$ 1.000,00 aplicados a 2% ao mês por 6 meses (juros compostos).\n\nDados:\nC = R$ 1.000,00\ni = 2% ao mês = 0,02\nt = 6 meses\n\nCálculo:\nM = C(1 + i)^t\nM = 1.000(1 + 0,02)^6\nM = 1.000(1,02)^6\nM = 1.000 × 1,1262\nM = R$ 1.126,20\n\nJuros:\nJ = M - C\nJ = 1.126,20 - 1.000\nJ = R$ 126,20",
+          "explicacao": "No juros compostos, calculamos o montante usando a fórmula exponencial. Note que os juros (R$ 126,20) são maiores que no juros simples (R$ 120,00) para os mesmos dados."
+        },
+        {
+          "id": "raciocinio-14-exemplo-2",
+          "titulo": "Comparação: Juros Simples vs Compostos",
+          "descricao": "Diferença entre juros simples e compostos no mesmo período.",
+          "codigo": "Capital: R$ 1.000,00\nTaxa: 10% ao ano\nTempo: 3 anos\n\nJUROS SIMPLES:\nJ = 1.000 × 0,10 × 3 = R$ 300,00\nM = R$ 1.300,00\n\nJUROS COMPOSTOS:\nM = 1.000(1 + 0,10)^3\nM = 1.000(1,1)^3\nM = 1.000 × 1,331\nM = R$ 1.331,00\nJ = R$ 331,00\n\nDiferença: R$ 31,00 a mais nos compostos",
+          "explicacao": "Quanto maior o tempo e a taxa, maior a diferença entre juros simples e compostos. Os compostos sempre rendem mais porque calculam juros sobre juros."
+        }
+      ]
+    },
+    {
+      "id": "raciocinio-15",
+      "numero": 15,
+      "titulo": "Proposições",
+      "descricao": "Conceito de proposição, proposições simples e compostas, valor lógico.",
+      "subtopicos": [],
+      "passoAPasso": [
+        {
+          "id": "raciocinio-15-passo-1",
+          "ordem": 1,
+          "titulo": "Identificar proposições",
+          "descricao": "Proposição é uma sentença que pode ser verdadeira (V) ou falsa (F), mas não ambas. Exemplos: '2+2=4' (V), 'Brasil é país' (V), '2+2=5' (F). Não são proposições: perguntas, exclamações, ordens, sentenças abertas.",
+          "situacao": "Base para lógica proposicional."
+        },
+        {
+          "id": "raciocinio-15-passo-2",
+          "ordem": 2,
+          "titulo": "Distinguir proposições simples e compostas",
+          "descricao": "Simples: não contém conectivos ('Chove'). Compostas: contém conectivos ('Chove e faz frio', 'Se chove, então faz frio'). Compostas são formadas por simples ligadas por conectivos lógicos.",
+          "situacao": "Essencial para construir tabelas-verdade."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "raciocinio-15-exemplo-1",
+          "titulo": "Exemplos de Proposições",
+          "descricao": "O que é e o que não é proposição.",
+          "codigo": "PROPOSIÇÕES (V ou F):\n✓ '2+2=4' (V)\n✓ 'Brasil é país' (V)\n✓ '2+2=5' (F)\n✓ 'Hoje é segunda' (V ou F conforme o dia)\n\nNÃO SÃO PROPOSIÇÕES:\n✗ 'Que horas são?' (pergunta)\n✗ 'Feche a porta!' (ordem)\n✗ 'Que belo dia!' (exclamação)\n✗ 'x+2=5' (sentença aberta)",
+          "explicacao": "Proposição deve poder ser classificada como verdadeira ou falsa. Perguntas, ordens e sentenças abertas não são proposições."
+        }
+      ]
+    },
+    {
+      "id": "raciocinio-16",
+      "numero": 16,
+      "titulo": "Conectivos Lógicos",
+      "descricao": "Negação, conjunção, disjunção, condicional, bicondicional, tabela-verdade.",
+      "subtopicos": [],
+      "passoAPasso": [
+        {
+          "id": "raciocinio-16-passo-1",
+          "ordem": 1,
+          "titulo": "Aplicar negação",
+          "descricao": "Negação (~ ou ¬): inverte o valor. Se p é V, ~p é F. Se p é F, ~p é V. Exemplo: 'Chove' (V), negação 'Não chove' (F). Dupla negação: ~~p = p.",
+          "situacao": "Base para todos os conectivos lógicos."
+        },
+        {
+          "id": "raciocinio-16-passo-2",
+          "ordem": 2,
+          "titulo": "Usar conjunção e disjunção",
+          "descricao": "Conjunção (∧, 'e'): p∧q é V apenas se ambos V. Disjunção (∨, 'ou'): p∨q é F apenas se ambos F. Exemplo: 'Chove e faz frio' (V apenas se ambos V). 'Chove ou faz frio' (V se pelo menos um V).",
+          "situacao": "Essencial para lógica proposicional."
+        },
+        {
+          "id": "raciocinio-16-passo-3",
+          "ordem": 3,
+          "titulo": "Aplicar condicional e bicondicional",
+          "descricao": "Condicional (→, 'se...então'): p→q é F apenas se p=V e q=F. Bicondicional (↔, 'se e somente se'): p↔q é V quando ambos têm mesmo valor. Construa tabela-verdade para verificar.",
+          "situacao": "Necessário para argumentos lógicos."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "raciocinio-16-exemplo-1",
+          "titulo": "Tabela-Verdade dos Conectivos",
+          "descricao": "Valores lógicos de cada conectivo.",
+          "codigo": "p | q | ~p | p∧q | p∨q | p→q | p↔q\nV | V | F  |  V  |  V  |  V  |  V\nV | F | F  |  F  |  V  |  F  |  F\nF | V | V  |  F  |  V  |  V  |  F\nF | F | V  |  F  |  F  |  V  |  V\n\nLEMBRETE:\n∧ (e): V apenas se ambos V\n∨ (ou): F apenas se ambos F\n→ (se...então): F se V→F\n↔ (se e somente se): V se iguais",
+          "explicacao": "A tabela-verdade mostra todos os valores possíveis. Conjunção exige ambos verdadeiros. Disjunção exige pelo menos um verdadeiro. Condicional é falsa apenas quando antecedente verdadeiro e consequente falso."
+        }
+      ]
+    },
+    {
+      "id": "raciocinio-17",
+      "numero": 17,
+      "titulo": "Equivalência e Implicação Lógica",
+      "descricao": "Equivalência lógica, implicação lógica, leis de De Morgan, formas equivalentes.",
+      "subtopicos": [],
+      "passoAPasso": [
+        {
+          "id": "raciocinio-17-passo-1",
+          "ordem": 1,
+          "titulo": "Identificar equivalência lógica",
+          "descricao": "Duas proposições são equivalentes (≡) se têm mesma tabela-verdade. Exemplo: p→q ≡ ~q→~p (contrapositiva). Equivalências comuns: p→q ≡ ~p∨q, ~(p∧q) ≡ ~p∨~q (De Morgan).",
+          "situacao": "Base para simplificar expressões lógicas."
+        },
+        {
+          "id": "raciocinio-17-passo-2",
+          "ordem": 2,
+          "titulo": "Aplicar leis de De Morgan",
+          "descricao": "Negação de conjunção: ~(p∧q) ≡ ~p∨~q. Negação de disjunção: ~(p∨q) ≡ ~p∧~q. Para negar 'e', vira 'ou' com negações. Para negar 'ou', vira 'e' com negações.",
+          "situacao": "Essencial para negar proposições compostas."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "raciocinio-17-exemplo-1",
+          "titulo": "Exemplos de Equivalências",
+          "descricao": "Equivalências lógicas importantes.",
+          "codigo": "EQUIVALÊNCIAS:\n\np→q ≡ ~q→~p (contrapositiva)\n'Se chove, então molha'\n≡ 'Se não molha, então não chove'\n\np→q ≡ ~p∨q\n'Se chove, então molha'\n≡ 'Não chove ou molha'\n\nLEIS DE DE MORGAN:\n\n~(p∧q) ≡ ~p∨~q\n'Não (chove e faz frio)'\n≡ 'Não chove ou não faz frio'\n\n~(p∨q) ≡ ~p∧~q\n'Não (chove ou faz frio)'\n≡ 'Não chove e não faz frio'",
+          "explicacao": "Equivalências permitem reescrever proposições de forma diferente mantendo o mesmo significado. De Morgan mostra como negar 'e' e 'ou'."
+        }
+      ]
+    },
+    {
+      "id": "raciocinio-18",
+      "numero": 18,
+      "titulo": "Lógica Argumentativa",
+      "descricao": "Argumentos válidos e inválidos, silogismos, falácias, análise de argumentos.",
+      "subtopicos": [],
+      "passoAPasso": [
+        {
+          "id": "raciocinio-18-passo-1",
+          "ordem": 1,
+          "titulo": "Identificar estrutura de argumentos",
+          "descricao": "Argumento = premissas + conclusão. Premissas são afirmações que sustentam a conclusão. Argumento válido: se premissas são verdadeiras, conclusão é necessariamente verdadeira. Argumento inválido: conclusão pode ser falsa mesmo com premissas verdadeiras.",
+          "situacao": "Base para análise de argumentos."
+        },
+        {
+          "id": "raciocinio-18-passo-2",
+          "ordem": 2,
+          "titulo": "Reconhecer silogismos",
+          "descricao": "Silogismo tem duas premissas e uma conclusão. Exemplo: 'Todos homens são mortais. Sócrates é homem. Logo, Sócrates é mortal.' Forma padrão: premissa maior, premissa menor, conclusão.",
+          "situacao": "Importante para raciocínio dedutivo."
+        },
+        {
+          "id": "raciocinio-18-passo-3",
+          "ordem": 3,
+          "titulo": "Identificar falácias",
+          "descricao": "Falácias são erros de raciocínio: ad hominem (ataque pessoal), post hoc (causa falsa), generalização apressada, falso dilema. Reconhecer falácias ajuda a avaliar argumentos.",
+          "situacao": "Crítico para pensamento crítico."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "raciocinio-18-exemplo-1",
+          "titulo": "Exemplo de Argumento Válido",
+          "descricao": "Como identificar argumentos válidos.",
+          "codigo": "ARGUMENTO VÁLIDO:\n\nPremissa 1: Se chove, então a rua fica molhada.\nPremissa 2: Choveu.\nConclusão: A rua está molhada.\n\n✓ Válido: se premissas são verdadeiras,\n  conclusão é necessariamente verdadeira.\n\nARGUMENTO INVÁLIDO:\n\nPremissa 1: Se chove, então a rua fica molhada.\nPremissa 2: A rua está molhada.\nConclusão: Choveu.\n\n✗ Inválido: rua pode estar molhada\n  por outro motivo (lavagem, etc.)",
+          "explicacao": "Argumento válido garante que conclusão segue das premissas. Inválido permite conclusão falsa mesmo com premissas verdadeiras."
+        },
+        {
+          "id": "raciocinio-18-exemplo-2",
+          "titulo": "Exemplo de Falácias",
+          "descricao": "Tipos comuns de falácias.",
+          "codigo": "AD HOMINEM (ataque pessoal):\n'Você está errado porque é burro.'\n✗ Ataque à pessoa, não ao argumento\n\nPOST HOC (causa falsa):\n'Usei amuleto e passei. Amuleto funciona.'\n✗ Correlação não implica causalidade\n\nGENERALIZAÇÃO:\n'Vi um gato preto. Todos gatos são pretos.'\n✗ Conclusão muito ampla\n\nFALSO DILEMA:\n'Você é a favor ou contra?'\n✗ Pode haver outras opções",
+          "explicacao": "Falácias são erros de raciocínio que parecem convincentes, mas são logicamente incorretos. Reconhecê-las é importante para pensamento crítico."
+        }
+      ]
+    }
+  ]
+}

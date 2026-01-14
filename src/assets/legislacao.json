@@ -1,0 +1,368 @@
+{
+  "disciplina": {
+    "id": "legislacao",
+    "nome": "Legislação",
+    "icone": "📋"
+  },
+  "topicos": [
+    {
+      "id": "legislacao-1",
+      "numero": 1,
+      "titulo": "Regime Jurídico dos Servidores Públicos Civis",
+      "descricao": "Lei nº 8.112/1990 - Direitos, deveres e responsabilidades dos servidores públicos federais civis.",
+      "subtopicos": [
+        "Disposições preliminares e conceitos",
+        "Provimento, vacância e estabilidade",
+        "Direitos e vantagens",
+        "Regime disciplinar"
+      ],
+      "passoAPasso": [
+        {
+          "id": "legislacao-1-passo-1",
+          "ordem": 1,
+          "titulo": "Entender os conceitos básicos da Lei 8.112/1990",
+          "descricao": "A Lei 8.112/1990 estabelece o regime jurídico único para os servidores públicos civis da União, autarquias e fundações públicas federais. É fundamental compreender que esta lei regula os direitos, deveres e responsabilidades dos servidores, estabelecendo as bases legais do vínculo empregatício no serviço público federal.",
+          "situacao": "Este passo é essencial para qualquer servidor público federal, pois estabelece as bases legais do seu vínculo empregatício e define o regime jurídico aplicável."
+        },
+        {
+          "id": "legislacao-1-passo-2",
+          "ordem": 2,
+          "titulo": "Estudar o provimento e vacância de cargos",
+          "descricao": "O provimento é o ato de investidura em cargo público. Pode ocorrer por: nomeação, promoção, readaptação, reversão, aproveitamento, reintegração ou recondução. A vacância é a desocupação do cargo, que pode ocorrer por: exoneração, demissão, promoção, aposentadoria, posse em outro cargo inacumulável, falecimento ou extinção do cargo.",
+          "situacao": "Importante para entender como se ingressa e se sai do serviço público, além de conhecer as diferentes formas de provimento e vacância."
+        },
+        {
+          "id": "legislacao-1-passo-3",
+          "ordem": 3,
+          "titulo": "Compreender os direitos e vantagens do servidor",
+          "descricao": "Os servidores têm direito a: vencimento, indenização, gratificações, adicionais, férias, licenças, aposentadoria, pensão, auxílio-natalidade, auxílio-funeral, assistência à saúde, auxílio-transporte, entre outros. É importante estudar cada um desses direitos e suas condições de concessão.",
+          "situacao": "Necessário para conhecer todos os benefícios a que o servidor tem direito e as condições para recebê-los."
+        },
+        {
+          "id": "legislacao-1-passo-4",
+          "ordem": 4,
+          "titulo": "Aprender sobre o regime disciplinar",
+          "descricao": "O regime disciplinar estabelece as penalidades aplicáveis aos servidores: advertência, suspensão, demissão, cassação de aposentadoria ou disponibilidade, destituição de cargo em comissão ou função de confiança. Cada penalidade tem suas causas específicas e procedimentos próprios.",
+          "situacao": "Fundamental para entender as consequências de infrações disciplinares e os procedimentos de apuração."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "legislacao-1-exemplo-1",
+          "titulo": "Exemplo de Provimento por Nomeação",
+          "descricao": "Quando um candidato é aprovado em concurso público e nomeado para o cargo.",
+          "codigo": "Art. 8º - O provimento dos cargos efetivos dar-se-á mediante:\nI - nomeação para cargo de provimento efetivo;\nII - promoção;\nIII - (Revogado);\nIV - readaptação;\nV - reversão;\nVI - aproveitamento;\nVII - reintegração;\nVIII - recondução.",
+          "explicacao": "A nomeação é a forma mais comum de provimento, ocorrendo quando o candidato aprovado em concurso público é nomeado pelo chefe do Poder Executivo. É o ato que efetiva a posse do servidor no cargo."
+        },
+        {
+          "id": "legislacao-1-exemplo-2",
+          "titulo": "Exemplo de Vacância por Aposentadoria",
+          "descricao": "Quando um servidor se aposenta, o cargo fica vago e pode ser provido por outro servidor.",
+          "codigo": "Art. 33 - A vacância do cargo público decorrerá de:\nI - exoneração;\nII - demissão;\nIII - promoção;\nIV - transferência;\nV - aposentadoria;\nVI - falecimento;\nVII - posse em outro cargo inacumulável;\nVIII - extinção do cargo.",
+          "explicacao": "A aposentadoria é uma das formas de vacância do cargo. Quando o servidor se aposenta, o cargo fica vago e pode ser preenchido por outro servidor através de provimento, geralmente por nomeação de candidato aprovado em concurso."
+        }
+      ]
+    },
+    {
+      "id": "legislacao-2",
+      "numero": 2,
+      "titulo": "Lei Geral de Proteção de Dados Pessoais",
+      "descricao": "Lei nº 13.709/2018 (LGPD) - Proteção de dados pessoais e privacidade de pessoas físicas.",
+      "subtopicos": [
+        "Princípios e fundamentos",
+        "Direitos do titular",
+        "Direitos e deveres do controlador",
+        "Segurança de dados"
+      ],
+      "passoAPasso": [
+        {
+          "id": "legislacao-2-passo-1",
+          "ordem": 1,
+          "titulo": "Compreender os princípios fundamentais da LGPD",
+          "descricao": "A LGPD estabelece 10 princípios fundamentais: finalidade, adequação, necessidade, livre acesso, qualidade dos dados, transparência, segurança, prevenção, não discriminação e responsabilização e prestação de contas. Cada princípio tem um papel específico na proteção dos dados pessoais.",
+          "situacao": "Essencial para entender a base legal da proteção de dados no Brasil e como aplicar a LGPD no dia a dia."
+        },
+        {
+          "id": "legislacao-2-passo-2",
+          "ordem": 2,
+          "titulo": "Conhecer os direitos do titular dos dados",
+          "descricao": "O titular dos dados pessoais tem direito a: confirmação da existência de tratamento, acesso aos dados, correção de dados incompletos ou desatualizados, anonimização ou eliminação de dados desnecessários, portabilidade dos dados, eliminação dos dados, informação sobre compartilhamento, revogação do consentimento, entre outros.",
+          "situacao": "Importante para entender quais são os direitos das pessoas em relação aos seus dados pessoais e como exercê-los."
+        },
+        {
+          "id": "legislacao-2-passo-3",
+          "ordem": 3,
+          "titulo": "Estudar os deveres do controlador",
+          "descricao": "O controlador (quem decide sobre o tratamento dos dados) tem deveres como: adotar medidas de segurança, informar sobre o tratamento, manter registro das operações, nomear encarregado de proteção de dados (DPO), realizar relatório de impacto à proteção de dados (RIPD) quando necessário, entre outros.",
+          "situacao": "Necessário para organizações que tratam dados pessoais, para garantir conformidade com a LGPD."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "legislacao-2-exemplo-1",
+          "titulo": "Exemplo de Consentimento do Titular",
+          "descricao": "Como deve ser obtido e registrado o consentimento do titular para tratamento de dados pessoais.",
+          "codigo": "Art. 8º - O consentimento do titular dos dados pessoais deverá ser obtido de forma específica para cada finalidade, de forma destacada das demais cláusulas contratuais, mediante declaração ou conduta que demonstre manifestação de vontade livre, informada e inequívoca.",
+          "explicacao": "O consentimento deve ser específico, ou seja, não pode ser genérico. Deve ser destacado e claro, mostrando exatamente para que os dados serão usados. O titular deve ter a opção de consentir ou não de forma livre."
+        }
+      ]
+    },
+    {
+      "id": "legislacao-3",
+      "numero": 3,
+      "titulo": "Constituição Federal do Brasil",
+      "descricao": "Princípios Fundamentais, Direitos e Garantias, Direitos Individuais, Administração Pública e Servidores Públicos.",
+      "subtopicos": [
+        "Art. 1º a 4º - Princípios Fundamentais",
+        "Art. 5º a 17º - Direitos e Garantias",
+        "Art. 37 a 41 - Administração Pública",
+        "Art. 39 a 41 - Servidores Públicos"
+      ],
+      "passoAPasso": [
+        {
+          "id": "legislacao-3-passo-1",
+          "ordem": 1,
+          "titulo": "Estudar os Princípios Fundamentais (Art. 1º a 4º)",
+          "descricao": "A Constituição estabelece que o Brasil é uma República Federativa formada pela união indissolúvel dos Estados, Municípios e Distrito Federal. Os princípios fundamentais incluem: soberania, cidadania, dignidade da pessoa humana, valores sociais do trabalho, pluralismo político, entre outros.",
+          "situacao": "Base fundamental para entender a estrutura do Estado brasileiro e seus valores constitucionais."
+        },
+        {
+          "id": "legislacao-3-passo-2",
+          "ordem": 2,
+          "titulo": "Compreender os Direitos e Garantias Fundamentais (Art. 5º)",
+          "descricao": "O Art. 5º estabelece os direitos e garantias individuais e coletivos, incluindo: igualdade perante a lei, liberdade de expressão, inviolabilidade do domicílio, sigilo de correspondência, direito de propriedade, direito à vida, entre outros. É um dos artigos mais importantes da Constituição.",
+          "situacao": "Essencial para entender os direitos básicos de todo cidadão brasileiro e como eles são protegidos constitucionalmente."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "legislacao-3-exemplo-1",
+          "titulo": "Exemplo do Princípio da Igualdade",
+          "descricao": "Como o princípio da igualdade se aplica na prática.",
+          "codigo": "Art. 5º, I - homens e mulheres são iguais em direitos e obrigações, nos termos desta Constituição.",
+          "explicacao": "Este inciso estabelece a igualdade de gênero como princípio fundamental, garantindo que homens e mulheres tenham os mesmos direitos e obrigações perante a lei."
+        }
+      ]
+    },
+    {
+      "id": "legislacao-4",
+      "numero": 4,
+      "titulo": "Lei de Acesso à Informação",
+      "descricao": "Lei nº 12.527/2011 - Regula o direito de acesso a informações públicas.",
+      "subtopicos": [
+        "Conceitos e definições",
+        "Direito de acesso à informação",
+        "Procedimentos de acesso",
+        "Transparência ativa e passiva"
+      ],
+      "passoAPasso": [
+        {
+          "id": "legislacao-4-passo-1",
+          "ordem": 1,
+          "titulo": "Compreender os conceitos fundamentais da LAI",
+          "descricao": "A Lei de Acesso à Informação (LAI) garante o direito de qualquer pessoa solicitar informações públicas. Informação pública é toda informação produzida, recebida ou sob guarda do poder público. A LAI estabelece dois tipos de transparência: ativa (divulgação espontânea) e passiva (resposta a solicitações).",
+          "situacao": "Essencial para entender o direito de acesso à informação e como exercê-lo."
+        },
+        {
+          "id": "legislacao-4-passo-2",
+          "ordem": 2,
+          "titulo": "Conhecer os procedimentos de solicitação",
+          "descricao": "Para solicitar informação pública: 1) Identifique o órgão responsável; 2) Faça a solicitação por escrito (pode ser eletrônica); 3) Especifique claramente a informação desejada; 4) Aguarde resposta em até 20 dias (prorrogável por mais 10 dias). A resposta deve ser clara e objetiva.",
+          "situacao": "Necessário quando precisar solicitar informações públicas de qualquer órgão."
+        },
+        {
+          "id": "legislacao-4-passo-3",
+          "ordem": 3,
+          "titulo": "Entender as exceções ao acesso",
+          "descricao": "Algumas informações são sigilosas: informações pessoais (exceto quando autorizado), segredos de segurança nacional, informações que possam colocar em risco investigações, informações protegidas por sigilo profissional. O órgão deve justificar a negativa de acesso.",
+          "situacao": "Importante para entender quando o acesso pode ser negado e como recorrer."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "legislacao-4-exemplo-1",
+          "titulo": "Exemplo de Solicitação de Informação",
+          "descricao": "Como fazer uma solicitação de informação pública.",
+          "codigo": "Solicitação:\n\nAo órgão: Ministério da Educação\nAssunto: Solicitação de Informação - Lei 12.527/2011\n\nSolicito informações sobre:\n- Número de vagas oferecidas no último concurso público\n- Data de publicação do edital\n- Número de candidatos inscritos\n\nDe acordo com a Lei 12.527/2011, solicito resposta em até 20 dias úteis.",
+          "explicacao": "A solicitação deve ser clara, específica e mencionar a LAI. O órgão tem 20 dias para responder, prorrogável por mais 10 dias mediante justificativa."
+        }
+      ]
+    },
+    {
+      "id": "legislacao-5",
+      "numero": 5,
+      "titulo": "Ética no Serviço Público",
+      "descricao": "Decreto nº 1.171/1994 - Código de Ética Profissional do Servidor Público Civil Federal.",
+      "subtopicos": [
+        "Regras deontológicas",
+        "Vedações ao servidor",
+        "Comissão de Ética Pública",
+        "Princípios fundamentais"
+      ],
+      "passoAPasso": [
+        {
+          "id": "legislacao-5-passo-1",
+          "ordem": 1,
+          "titulo": "Conhecer os princípios fundamentais da ética pública",
+          "descricao": "Os princípios fundamentais são: dignidade, decoro, zelo, eficácia, consciência dos princípios morais, probidade administrativa, impessoalidade, moralidade, publicidade, eficiência e legalidade. O servidor deve agir sempre em conformidade com esses princípios.",
+          "situacao": "Base para todo comportamento ético no serviço público."
+        },
+        {
+          "id": "legislacao-5-passo-2",
+          "ordem": 2,
+          "titulo": "Identificar as principais vedações",
+          "descricao": "O servidor está vedado de: usar cargo em benefício próprio ou de terceiros, receber presentes ou vantagens, valer-se do cargo para obter favores, retardar ou negar atendimento, usar informações privilegiadas, entre outras. Essas vedações visam garantir a imparcialidade e probidade.",
+          "situacao": "Essencial para evitar condutas que possam configurar infração ética ou administrativa."
+        },
+        {
+          "id": "legislacao-5-passo-3",
+          "ordem": 3,
+          "titulo": "Entender o papel da Comissão de Ética",
+          "descricao": "A Comissão de Ética é responsável por orientar, receber denúncias, investigar e aplicar sanções éticas. Ela atua preventivamente e corretivamente, promovendo a ética no serviço público e aplicando penalidades como advertência ou censura.",
+          "situacao": "Importante para saber como funciona o processo de apuração de condutas antiéticas."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "legislacao-5-exemplo-1",
+          "titulo": "Exemplo de Conduta Ética",
+          "descricao": "Como o servidor deve se comportar em situações do dia a dia.",
+          "codigo": "Situação: Um cidadão oferece um presente ao servidor após receber um serviço.\n\nConduta ÉTICA:\n- Recusar educadamente o presente\n- Explicar que não pode aceitar\n- Manter o atendimento profissional\n\nConduta ANTIÉTICA:\n- Aceitar o presente\n- Favorecer o cidadão em troca\n- Usar o cargo para obter vantagens",
+          "explicacao": "O servidor não pode aceitar presentes, mesmo após o serviço ter sido prestado. Isso pode configurar conflito de interesses e comprometer a imparcialidade."
+        }
+      ]
+    },
+    {
+      "id": "legislacao-6",
+      "numero": 6,
+      "titulo": "Processo Administrativo Federal",
+      "descricao": "Lei 9.784/1999 - Regula o processo administrativo na Administração Pública Federal.",
+      "subtopicos": [
+        "Princípios fundamentais",
+        "Direitos e deveres dos administrados",
+        "Fases do processo",
+        "Recursos administrativos"
+      ],
+      "passoAPasso": [
+        {
+          "id": "legislacao-6-passo-1",
+          "ordem": 1,
+          "titulo": "Compreender os princípios do processo administrativo",
+          "descricao": "Os princípios são: legalidade, finalidade, motivação, razoabilidade, proporcionalidade, moralidade, ampla defesa, contraditório, segurança jurídica, interesse público e eficiência. Esses princípios garantem um processo justo e transparente.",
+          "situacao": "Base para entender como o processo administrativo deve ser conduzido."
+        },
+        {
+          "id": "legislacao-6-passo-2",
+          "ordem": 2,
+          "titulo": "Conhecer as fases do processo",
+          "descricao": "O processo administrativo tem as seguintes fases: 1) Início (por iniciativa da administração ou do interessado); 2) Instrução (coleta de provas e informações); 3) Defesa (direito ao contraditório e ampla defesa); 4) Decisão (ato administrativo final); 5) Recursos (se houver).",
+          "situacao": "Necessário para acompanhar um processo administrativo do início ao fim."
+        },
+        {
+          "id": "legislacao-6-passo-3",
+          "ordem": 3,
+          "titulo": "Entender os recursos administrativos",
+          "descricao": "Os recursos administrativos são: recurso hierárquico (para autoridade superior), recurso de reconsideração (para a mesma autoridade), e pedido de reconsideração. Cada recurso tem prazos específicos e deve ser fundamentado.",
+          "situacao": "Importante quando precisar contestar uma decisão administrativa."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "legislacao-6-exemplo-1",
+          "titulo": "Exemplo de Processo Administrativo",
+          "descricao": "Fluxo básico de um processo administrativo.",
+          "codigo": "1. INÍCIO: Cidadão solicita licença\n2. INSTRUÇÃO: Órgão coleta documentos necessários\n3. DEFESA: Cidadão apresenta alegações (se necessário)\n4. DECISÃO: Órgão concede ou nega a licença\n5. RECURSO: Se negado, cidadão pode recorrer\n\nPrazo para decisão: 30 dias (prorrogável)\nPrazo para recurso: 10 dias da decisão",
+          "explicacao": "O processo administrativo segue um fluxo determinado, com prazos e fases bem definidas, garantindo o direito à defesa e à transparência."
+        }
+      ]
+    },
+    {
+      "id": "legislacao-7",
+      "numero": 7,
+      "titulo": "Improbidade Administrativa",
+      "descricao": "Lei 8.429/1992 - Sanções aplicáveis pela prática de atos de improbidade administrativa.",
+      "subtopicos": [
+        "Atos de improbidade",
+        "Sujeitos passivos",
+        "Sanções previstas",
+        "Ação civil pública"
+      ],
+      "passoAPasso": [
+        {
+          "id": "legislacao-7-passo-1",
+          "ordem": 1,
+          "titulo": "Compreender o conceito de improbidade administrativa",
+          "descricao": "Improbidade administrativa é qualquer ação ou omissão que viole os princípios da administração pública (legalidade, impessoalidade, moralidade, publicidade, eficiência). A Lei 8.429/1992 define três tipos de atos: que causam enriquecimento ilícito, que causam lesão ao erário, e que atentam contra os princípios administrativos.",
+          "situacao": "Base para entender quando um ato configura improbidade e suas consequências."
+        },
+        {
+          "id": "legislacao-7-passo-2",
+          "ordem": 2,
+          "titulo": "Identificar os sujeitos passivos",
+          "descricao": "São sujeitos passivos da ação de improbidade: agentes públicos (servidores, empregados públicos, membros de Poder), ex-agentes públicos, particulares que concorrem para a prática do ato, e pessoas jurídicas que se beneficiem do ato. Todos podem ser responsabilizados.",
+          "situacao": "Necessário para saber quem pode ser processado por improbidade."
+        },
+        {
+          "id": "legislacao-7-passo-3",
+          "ordem": 3,
+          "titulo": "Conhecer as sanções previstas",
+          "descricao": "As sanções são: suspensão dos direitos políticos (8 a 10 anos), perda da função pública, indisponibilidade dos bens, ressarcimento integral do dano, perda de bens ou valores acrescidos ilicitamente, e multa civil de até 3 vezes o valor do dano. As sanções são cumulativas.",
+          "situacao": "Importante para entender a gravidade das consequências da improbidade."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "legislacao-7-exemplo-1",
+          "titulo": "Exemplo de Ato de Improbidade",
+          "descricao": "Casos práticos de atos de improbidade administrativa.",
+          "codigo": "Exemplos de IMPROBIDADE:\n\n1. ENRIQUECIMENTO ILÍCITO:\n- Receber propina\n- Desviar recursos públicos\n- Usar cargo para obter vantagens\n\n2. LESÃO AO ERÁRIO:\n- Superfaturar obras\n- Fraudes em licitações\n- Não arrecadar tributos devidos\n\n3. ATENTADO AOS PRINCÍPIOS:\n- Nepotismo\n- Favoritismo em concursos\n- Ocultação de informações públicas",
+          "explicacao": "A Lei 8.429/1992 classifica os atos de improbidade em três categorias principais, cada uma com características específicas e sanções correspondentes."
+        }
+      ]
+    },
+    {
+      "id": "legislacao-8",
+      "numero": 8,
+      "titulo": "Comunicação com Agentes Públicos",
+      "descricao": "Decreto nº 9.758/2019 - Forma de tratamento e endereçamento nas comunicações oficiais.",
+      "subtopicos": [
+        "Formas de tratamento",
+        "Vocativos e protocolo",
+        "Correspondência oficial",
+        "Comunicações com autoridades"
+      ],
+      "passoAPasso": [
+        {
+          "id": "legislacao-8-passo-1",
+          "ordem": 1,
+          "titulo": "Conhecer as formas de tratamento",
+          "descricao": "As formas de tratamento variam conforme o cargo: Excelentíssimo Senhor (Presidente, Governadores, Ministros), Senhor (Prefeitos, Secretários), Vossa Senhoria (demais autoridades). Para servidores, usa-se 'Senhor(a)' ou o cargo. O tratamento deve ser respeitoso e adequado ao nível hierárquico.",
+          "situacao": "Essencial para redigir comunicações oficiais corretamente."
+        },
+        {
+          "id": "legislacao-8-passo-2",
+          "ordem": 2,
+          "titulo": "Usar vocativos e protocolo corretamente",
+          "descricao": "O vocativo vem após o tratamento: 'Excelentíssimo Senhor Presidente da República' ou 'Senhor Ministro'. O protocolo deve incluir: número, data, assunto, destinatário completo. A estrutura segue padrão oficial estabelecido.",
+          "situacao": "Necessário para formalidade e clareza nas comunicações."
+        },
+        {
+          "id": "legislacao-8-passo-3",
+          "ordem": 3,
+          "titulo": "Aplicar regras de correspondência oficial",
+          "descricao": "Correspondências oficiais devem: usar linguagem formal e objetiva, seguir estrutura padrão (cabeçalho, corpo, fecho), incluir assinatura e cargo do remetente, usar papel timbrado quando aplicável. E-mails oficiais seguem as mesmas regras de formalidade.",
+          "situacao": "Importante para manter o padrão e a formalidade nas comunicações públicas."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "legislacao-8-exemplo-1",
+          "titulo": "Exemplo de Formas de Tratamento",
+          "descricao": "Como tratar diferentes autoridades públicas.",
+          "codigo": "PRESIDENTE DA REPÚBLICA:\nExcelentíssimo Senhor Presidente da República\n\nGOVERNADOR:\nExcelentíssimo Senhor Governador do Estado de [Estado]\n\nMINISTRO:\nExcelentíssimo Senhor Ministro de Estado da [Pasta]\n\nPREFEITO:\nSenhor Prefeito Municipal de [Cidade]\n\nSERVIDOR:\nSenhor(a) [Nome], [Cargo]\n\nEXEMPLO DE PROTOCOLO:\nOfício nº 123/2024\nBrasília, 13 de janeiro de 2024\n\nAssunto: Solicitação de informações",
+          "explicacao": "Cada nível hierárquico tem tratamento específico. O tratamento correto demonstra respeito e conhecimento do protocolo oficial."
+        }
+      ]
+    }
+  ]
+}

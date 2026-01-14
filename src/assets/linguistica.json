@@ -1,0 +1,793 @@
+{
+  "disciplina": {
+    "id": "linguistica",
+    "nome": "Língua Portuguesa",
+    "icone": "📝"
+  },
+  "topicos": [
+    {
+      "id": "linguistica-1",
+      "numero": 1,
+      "titulo": "Compreensão e Interpretação de Texto",
+      "descricao": "Leitura crítica, identificação de ideias principais e secundárias, análise de contexto.",
+      "subtopicos": [],
+      "passoAPasso": [
+        {
+          "id": "linguistica-1-passo-1",
+          "ordem": 1,
+          "titulo": "Fazer uma leitura inicial do texto",
+          "descricao": "Realize uma primeira leitura completa do texto para ter uma visão geral. Não se preocupe em entender todos os detalhes nesta etapa. O objetivo é captar o tema principal e o tipo de texto (narrativo, dissertativo, descritivo, etc.).",
+          "situacao": "Use este passo ao iniciar a leitura de qualquer texto, especialmente em provas de concursos onde o tempo é limitado."
+        },
+        {
+          "id": "linguistica-1-passo-2",
+          "ordem": 2,
+          "titulo": "Identificar a ideia principal",
+          "descricao": "Após a leitura inicial, identifique qual é a ideia central do texto. Geralmente ela está expressa no título, no primeiro parágrafo ou pode ser inferida ao longo do texto. A ideia principal é aquela que resume o conteúdo do texto.",
+          "situacao": "Essencial para responder questões sobre o tema central ou objetivo do texto."
+        },
+        {
+          "id": "linguistica-1-passo-3",
+          "ordem": 3,
+          "titulo": "Identificar ideias secundárias",
+          "descricao": "As ideias secundárias são aquelas que complementam, explicam ou exemplificam a ideia principal. Elas aparecem nos parágrafos de desenvolvimento e servem para sustentar o argumento principal.",
+          "situacao": "Importante para entender a estrutura argumentativa do texto e responder questões sobre detalhes específicos."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "linguistica-1-exemplo-1",
+          "titulo": "Exemplo de Identificação de Ideia Principal",
+          "descricao": "Como identificar a ideia principal em um texto dissertativo.",
+          "codigo": "Texto: 'A tecnologia tem transformado profundamente a forma como nos comunicamos. As redes sociais permitem interação instantânea, mas também geram preocupações sobre privacidade. É necessário equilibrar os benefícios e os riscos.'\n\nIdeia Principal: A tecnologia transforma a comunicação, exigindo equilíbrio entre benefícios e riscos.",
+          "explicacao": "A ideia principal está no primeiro período e é desenvolvida nos seguintes. Ela resume o tema central do texto."
+        }
+      ]
+    },
+    {
+      "id": "linguistica-8",
+      "numero": 8,
+      "titulo": "Uso da Crase",
+      "descricao": "Fusão de preposição \"a\" com artigo \"a\", casos de obrigatoriedade, proibição e opcionalidade.",
+      "subtopicos": [],
+      "passoAPasso": [
+        {
+          "id": "linguistica-8-passo-1",
+          "ordem": 1,
+          "titulo": "Identificar se há preposição 'a' exigida pelo verbo",
+          "descricao": "Primeiro, verifique se o verbo exige a preposição 'a'. Verbos como 'ir', 'chegar', 'chegar', 'voltar' exigem a preposição 'a'. Se o verbo não exigir preposição, não haverá crase.",
+          "situacao": "Use este passo sempre que precisar decidir se há crase em uma frase."
+        },
+        {
+          "id": "linguistica-8-passo-2",
+          "ordem": 2,
+          "titulo": "Verificar se o termo seguinte aceita artigo 'a'",
+          "descricao": "Após identificar a preposição, verifique se o termo seguinte aceita o artigo 'a' (substantivo feminino). Se aceitar, haverá crase (à). Se não aceitar (substantivo masculino, verbo no infinitivo, pronome pessoal), não haverá crase.",
+          "situacao": "Essencial para aplicar corretamente a regra da crase."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "linguistica-8-exemplo-1",
+          "titulo": "Crase com nomes de lugares",
+          "descricao": "A crase é obrigatória quando há fusão da preposição 'a' com o artigo 'a' antes de nomes de lugares.",
+          "codigo": "✓ Vou à Bahia. (a + a = à)\n✓ Fui à escola. (a + a = à)\n✗ Vou a Bahia. (incorreto)\n\n✓ Vou a São Paulo. (sem crase - São Paulo é masculino)\n✓ Vou ao Rio de Janeiro. (ao = a + o)",
+          "explicacao": "Quando o verbo exige a preposição 'a' e o nome que vem depois aceita o artigo 'a' (substantivo feminino), ocorre a crase. 'Bahia' e 'escola' são substantivos femininos que aceitam artigo, por isso usamos 'à'. 'São Paulo' é masculino, então não há crase."
+        },
+        {
+          "id": "linguistica-8-exemplo-2",
+          "titulo": "Crase com locuções adverbiais",
+          "descricao": "Locuções adverbiais de lugar, modo e tempo geralmente exigem crase.",
+          "codigo": "✓ Às vezes, estudo à noite.\n✓ À medida que o tempo passa, aprendo mais.\n✓ Chegamos às 15 horas.\n\n✗ As vezes estudo. (incorreto - deve ser 'às vezes')",
+          "explicacao": "'Às vezes' e 'à noite' são locuções adverbiais que exigem crase. 'À medida que' também exige crase. Essas expressões são fixas e sempre usam crase."
+        }
+      ]
+    },
+    {
+      "id": "linguistica-2",
+      "numero": 2,
+      "titulo": "Tipologia e Gêneros Textuais",
+      "descricao": "Tipos de texto (narrativo, descritivo, dissertativo), gêneros variados e suas características.",
+      "subtopicos": [],
+      "passoAPasso": [
+        {
+          "id": "linguistica-2-passo-1",
+          "ordem": 1,
+          "titulo": "Identificar os tipos textuais básicos",
+          "descricao": "Existem três tipos textuais principais: NARRATIVO (conta uma história, tem personagens, tempo, espaço, narrador), DESCRITIVO (descreve características, qualidades, aspectos de algo), DISSERTATIVO (apresenta ideias, argumenta, defende um ponto de vista). Cada tipo tem estrutura e linguagem específicas.",
+          "situacao": "Base para entender e produzir diferentes tipos de texto."
+        },
+        {
+          "id": "linguistica-2-passo-2",
+          "ordem": 2,
+          "titulo": "Distinguir tipos textuais de gêneros textuais",
+          "descricao": "Tipo textual é a estrutura (narrativo, descritivo, dissertativo). Gênero textual é a realização concreta (romance, crônica, artigo de opinião, receita, etc.). Um gênero pode misturar tipos: um romance (gênero) é principalmente narrativo (tipo), mas pode ter trechos descritivos.",
+          "situacao": "Importante para não confundir estrutura com realização concreta."
+        },
+        {
+          "id": "linguistica-2-passo-3",
+          "ordem": 3,
+          "titulo": "Reconhecer características de cada tipo",
+          "descricao": "Narrativo: verbos de ação, sequência temporal, personagens. Descritivo: verbos de estado, adjetivos, detalhamento. Dissertativo: argumentação, conectivos, tese e argumentos. Identificar essas características ajuda a classificar textos.",
+          "situacao": "Essencial para análise e produção de textos em provas."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "linguistica-2-exemplo-1",
+          "titulo": "Exemplo de Texto Narrativo",
+          "descricao": "Características de um texto narrativo.",
+          "codigo": "EXEMPLO NARRATIVO:\n\n'João acordou cedo naquela manhã. Olhou pela janela e viu que estava chovendo. Decidiu pegar o guarda-chuva antes de sair. No caminho para o trabalho, encontrou Maria na parada de ônibus.'\n\nCARACTERÍSTICAS:\n- Verbos de ação (acordou, olhou, viu, decidiu)\n- Sequência temporal (manhã → caminho)\n- Personagens (João, Maria)\n- Espaço (casa, rua, parada)",
+          "explicacao": "O texto narrativo conta uma história com sequência de eventos, personagens e espaço definidos."
+        },
+        {
+          "id": "linguistica-2-exemplo-2",
+          "titulo": "Exemplo de Texto Dissertativo",
+          "descricao": "Características de um texto dissertativo.",
+          "codigo": "EXEMPLO DISSERTATIVO:\n\n'A educação é fundamental para o desenvolvimento de uma sociedade. Primeiro, porque forma cidadãos conscientes. Segundo, porque promove o crescimento econômico. Portanto, investir em educação é essencial.'\n\nCARACTERÍSTICAS:\n- Tese (educação é fundamental)\n- Argumentos (forma cidadãos, promove crescimento)\n- Conectivos (primeiro, segundo, portanto)\n- Linguagem objetiva",
+          "explicacao": "O texto dissertativo apresenta uma tese e a defende com argumentos, usando conectivos para organizar as ideias."
+        }
+      ]
+    },
+    {
+      "id": "linguistica-3",
+      "numero": 3,
+      "titulo": "Figuras de Linguagem",
+      "descricao": "Metáfora, metonímia, sinestesia, hipérbole, ironia, antítese, aliteração, assonância.",
+      "subtopicos": [],
+      "passoAPasso": [
+        {
+          "id": "linguistica-3-passo-1",
+          "ordem": 1,
+          "titulo": "Identificar figuras de palavras",
+          "descricao": "Metáfora: comparação implícita ('ele é um leão' = corajoso). Metonímia: substituição por relação ('ler Machado' = ler obra de Machado). Sinestesia: mistura de sentidos ('voz doce' = auditivo + gustativo). Essas figuras criam novos significados.",
+          "situacao": "Base para entender recursos expressivos da linguagem."
+        },
+        {
+          "id": "linguistica-3-passo-2",
+          "ordem": 2,
+          "titulo": "Reconhecer figuras de pensamento",
+          "descricao": "Hipérbole: exagero ('chorar rios de lágrimas'). Ironia: dizer o contrário do que se pensa ('Que belo dia!' em dia chuvoso). Antítese: oposição de ideias ('amor e ódio', 'luz e trevas'). Essas figuras expressam emoções e contrastes.",
+          "situacao": "Essencial para interpretar textos literários e publicitários."
+        },
+        {
+          "id": "linguistica-3-passo-3",
+          "ordem": 3,
+          "titulo": "Identificar figuras de som",
+          "descricao": "Aliteração: repetição de consoantes ('O rato roeu a roupa do rei'). Assonância: repetição de vogais ('Beleza rara, cara'). Essas figuras criam efeitos sonoros e ritmo no texto.",
+          "situacao": "Importante para análise de poemas e textos com recursos sonoros."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "linguistica-3-exemplo-1",
+          "titulo": "Exemplos de Metáfora e Metonímia",
+          "descricao": "Diferença entre metáfora e metonímia.",
+          "codigo": "METÁFORA (comparação implícita):\n✓ 'Ele é um leão' = ele é corajoso\n✓ 'A vida é uma estrada' = vida tem caminhos\n✓ 'Tempo é ouro' = tempo é valioso\n\nMETONÍMIA (relação de contiguidade):\n✓ 'Ler Machado' = ler obra de Machado\n✓ 'Bebi uma taça' = bebi o conteúdo da taça\n✓ 'O Brasil venceu' = a seleção brasileira venceu",
+          "explicacao": "Metáfora cria semelhança implícita. Metonímia usa relação de proximidade (autor/obra, continente/conteúdo, parte/todo)."
+        },
+        {
+          "id": "linguistica-3-exemplo-2",
+          "titulo": "Exemplos de Hipérbole e Ironia",
+          "descricao": "Como identificar hipérbole e ironia.",
+          "codigo": "HIPÉRBOLE (exagero):\n✓ 'Estou morrendo de fome'\n✓ 'Chorou rios de lágrimas'\n✓ 'Esperei uma eternidade'\n\nIRONIA (contraste entre dito e pensado):\n✓ 'Que belo dia!' (em dia chuvoso)\n✓ 'Você é muito inteligente' (sarcasmo)\n✓ 'Que organização perfeita!' (em lugar bagunçado)",
+          "explicacao": "Hipérbole exagera para dar ênfase. Ironia diz o contrário do que pensa, geralmente com tom crítico ou humorístico."
+        }
+      ]
+    },
+    {
+      "id": "linguistica-4",
+      "numero": 4,
+      "titulo": "Significação de Palavras e Expressões",
+      "descricao": "Denotação e conotação, campos semânticos, contexto e significado das palavras.",
+      "subtopicos": [],
+      "passoAPasso": [
+        {
+          "id": "linguistica-4-passo-1",
+          "ordem": 1,
+          "titulo": "Distinguir denotação e conotação",
+          "descricao": "Denotação: significado literal, objetivo, dicionarizado ('cão' = animal). Conotação: significado figurado, subjetivo, com carga emocional ('cão' = pessoa má). O contexto determina qual sentido está sendo usado.",
+          "situacao": "Base para interpretação correta de textos."
+        },
+        {
+          "id": "linguistica-4-passo-2",
+          "ordem": 2,
+          "titulo": "Identificar campos semânticos",
+          "descricao": "Campo semântico é um conjunto de palavras relacionadas por significado. Exemplo: campo 'escola' inclui: aluno, professor, aula, prova, nota, etc. Reconhecer campos semânticos ajuda a entender relações entre palavras.",
+          "situacao": "Útil para expandir vocabulário e entender relações entre conceitos."
+        },
+        {
+          "id": "linguistica-4-passo-3",
+          "ordem": 3,
+          "titulo": "Analisar o contexto para determinar significado",
+          "descricao": "O mesmo termo pode ter significados diferentes conforme o contexto. 'Banco' pode ser assento, instituição financeira, ou local de pesca. O contexto (frases ao redor) indica qual significado está sendo usado.",
+          "situacao": "Essencial para compreensão correta de textos ambíguos."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "linguistica-4-exemplo-1",
+          "titulo": "Exemplos de Denotação e Conotação",
+          "descricao": "Diferença entre uso denotativo e conotativo.",
+          "codigo": "DENOTAÇÃO (sentido literal):\n✓ 'O cão latiu' = animal latiu\n✓ 'Ela é uma rosa' = literalmente uma flor (improvável)\n✓ 'Ele tem coração' = órgão físico\n\nCONOTAÇÃO (sentido figurado):\n✓ 'Ele é um cão' = pessoa má\n✓ 'Ela é uma rosa' = pessoa bonita/delicada\n✓ 'Ele tem coração' = pessoa bondosa",
+          "explicacao": "A denotação é o sentido objetivo do dicionário. A conotação adiciona valores subjetivos e emocionais, criando metáforas e expressões figuradas."
+        }
+      ]
+    },
+    {
+      "id": "linguistica-5",
+      "numero": 5,
+      "titulo": "Sinonímia e Antonímia",
+      "descricao": "Palavras sinônimas, antônimas, parônimas e análise de suas relações semânticas.",
+      "subtopicos": [],
+      "passoAPasso": [
+        {
+          "id": "linguistica-5-passo-1",
+          "ordem": 1,
+          "titulo": "Entender sinonímia",
+          "descricao": "Sinônimos são palavras com significado similar, mas raramente idêntico. Exemplo: 'casa' e 'residência' são sinônimos, mas 'casa' também pode ser 'empresa'. Sinônimos perfeitos são raros; geralmente há diferenças sutis de uso ou registro.",
+          "situacao": "Útil para evitar repetição e enriquecer o vocabulário."
+        },
+        {
+          "id": "linguistica-5-passo-2",
+          "ordem": 2,
+          "titulo": "Identificar antônimos",
+          "descricao": "Antônimos são palavras de significado oposto. Podem ser: contrários (quente/frio, permitido/proibido), complementares (vivo/morto - não há meio-termo), recíprocos (comprar/vender - uma ação implica a outra).",
+          "situacao": "Importante para criar contrastes e oposições no texto."
+        },
+        {
+          "id": "linguistica-5-passo-3",
+          "ordem": 3,
+          "titulo": "Distinguir parônimos",
+          "descricao": "Parônimos são palavras com grafia e som parecidos, mas significados diferentes. Exemplos: descrição/discrição, comprimento/cumprimento, eminente/iminente. Erros com parônimos são comuns e devem ser evitados.",
+          "situacao": "Crítico para evitar erros de ortografia e significado."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "linguistica-5-exemplo-1",
+          "titulo": "Exemplos de Sinônimos",
+          "descricao": "Como usar sinônimos corretamente.",
+          "codigo": "SINÔNIMOS (significado similar):\n✓ casa / residência / lar / moradia\n✓ bonito / belo / lindo / formoso\n✓ estudar / aprender / instruir-se\n\nATENÇÃO:\nNem todos são intercambiáveis:\n- 'Casa' pode ser edifício ou empresa\n- 'Belo' é mais formal que 'bonito'\n- Contexto determina o melhor uso",
+          "explicacao": "Sinônimos têm significados similares, mas nuances diferentes. O contexto e o registro (formal/informal) determinam qual usar."
+        },
+        {
+          "id": "linguistica-5-exemplo-2",
+          "titulo": "Exemplos de Parônimos",
+          "descricao": "Parônimos que causam confusão.",
+          "codigo": "PARÔNIMOS (grafia parecida, significado diferente):\n\n✓ descrição (ato de descrever)\n  ✗ discrição (reserva, sigilo)\n\n✓ comprimento (extensão, tamanho)\n  ✗ cumprimento (realização, saudação)\n\n✓ eminente (ilustre, destacado)\n  ✗ iminente (que está para acontecer)\n\n✓ ratificar (confirmar)\n  ✗ retificar (corrigir)",
+          "explicacao": "Parônimos são palavras parecidas na escrita, mas com significados completamente diferentes. Erros com parônimos são muito comuns e devem ser evitados."
+        }
+      ]
+    },
+    {
+      "id": "linguistica-6",
+      "numero": 6,
+      "titulo": "Ortografia",
+      "descricao": "Grafia correta das palavras, dúvidas ortográficas, uso correto do hífen e pontuação.",
+      "subtopicos": [],
+      "passoAPasso": [
+        {
+          "id": "linguistica-6-passo-1",
+          "ordem": 1,
+          "titulo": "Dominar regras básicas de ortografia",
+          "descricao": "Estude regras de uso de 's' e 'z', 'x' e 'ch', 'g' e 'j', 'ss' e 'ç'. Memorize palavras de uso frequente que causam dúvidas. Use dicionário quando necessário. Pratique escrita para fixar grafias corretas.",
+          "situacao": "Essencial para escrever corretamente em qualquer situação."
+        },
+        {
+          "id": "linguistica-6-passo-2",
+          "ordem": 2,
+          "titulo": "Aplicar regras do novo acordo ortográfico",
+          "descricao": "Após 2016, algumas regras mudaram: hífen em compostos (ex-presidente, vice-presidente), acentuação (ideia, heroi sem acento), trema abolido (linguiça, não lingüiça). Consulte o acordo para dúvidas específicas.",
+          "situacao": "Necessário para seguir a ortografia oficial atual."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "linguistica-6-exemplo-1",
+          "titulo": "Dúvidas Ortográficas Comuns",
+          "descricao": "Palavras que causam confusão.",
+          "codigo": "S/Z:\n✓ análise (com s)\n✗ analize (incorreto)\n✓ exceção (com ç)\n✗ excessão (incorreto)\n\nX/CH:\n✓ enxame (com x)\n✗ enchame (incorreto)\n✓ chá (com ch)\n✗ xá (incorreto)\n\nG/J:\n✓ viagem (com g)\n✗ viajem (incorreto - viajem é verbo)\n✓ jeito (com j)\n✗ geito (incorreto)",
+          "explicacao": "Muitas dúvidas ortográficas vêm de palavras com sons similares. É importante memorizar as grafias corretas das palavras mais usadas."
+        }
+      ]
+    },
+    {
+      "id": "linguistica-7",
+      "numero": 7,
+      "titulo": "Acentuação Gráfica",
+      "descricao": "Regras de acentuação, acento diferencial, acento tônico e regras específicas.",
+      "subtopicos": [],
+      "passoAPasso": [
+        {
+          "id": "linguistica-7-passo-1",
+          "ordem": 1,
+          "titulo": "Identificar a sílaba tônica",
+          "descricao": "A sílaba tônica é a mais forte na pronúncia. Palavras oxítonas: tônica na última (café, você). Paroxítonas: tônica na penúltima (mesa, livro). Proparoxítonas: tônica na antepenúltima (médico, lâmpada).",
+          "situacao": "Primeiro passo para aplicar regras de acentuação."
+        },
+        {
+          "id": "linguistica-7-passo-2",
+          "ordem": 2,
+          "titulo": "Aplicar regras de acentuação",
+          "descricao": "Oxítonas terminadas em a/e/o (seguidos ou não de s): acentuam (café, você, jacaré). Paroxítonas terminadas em r, l, n, x, ps, ã(s), ão(s), um/uns: acentuam (caráter, fácil). Todas proparoxítonas: acentuam (médico, lâmpada).",
+          "situacao": "Essencial para escrever corretamente palavras acentuadas."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "linguistica-7-exemplo-1",
+          "titulo": "Exemplos de Acentuação",
+          "descricao": "Regras práticas de acentuação.",
+          "codigo": "OXÍTONAS (tônica na última):\n✓ café, você, jacaré (terminam em é/ê)\n✓ cipó, avô (terminam em ó/ô)\n\nPAROXÍTONAS (tônica na penúltima):\n✓ caráter, fácil (terminam em r, l)\n✓ tórax, fênix (terminam em x, ps)\n✓ órfão, ímã (terminam em ão, ã)\n\nPROPAROXÍTONAS (tônica na antepenúltima):\n✓ médico, lâmpada (todas acentuadas)\n✓ matemática, físico",
+          "explicacao": "A acentuação depende da posição da sílaba tônica e da terminação da palavra. Proparoxítonas sempre são acentuadas."
+        }
+      ]
+    },
+    {
+      "id": "linguistica-9",
+      "numero": 9,
+      "titulo": "Morfologia - Classes de Palavras",
+      "descricao": "Variáveis (nome, artigo, adjetivo, pronome, verbo, preposição) e invariáveis (advérbio, conjunção, interjeição).",
+      "subtopicos": [],
+      "passoAPasso": [
+        {
+          "id": "linguistica-9-passo-1",
+          "ordem": 1,
+          "titulo": "Identificar classes variáveis",
+          "descricao": "Classes variáveis mudam de forma: Substantivo (casa/casas), Artigo (o/a/os/as), Adjetivo (bonito/bonita/bonitos/bonitas), Pronome (ele/ela/eles/elas), Verbo (estudo/estuda/estudam). Elas variam em gênero, número e pessoa.",
+          "situacao": "Base para análise morfológica e sintática."
+        },
+        {
+          "id": "linguistica-9-passo-2",
+          "ordem": 2,
+          "titulo": "Reconhecer classes invariáveis",
+          "descricao": "Classes invariáveis não mudam: Advérbio (rapidamente, muito, aqui), Preposição (de, em, para), Conjunção (e, mas, porque), Interjeição (ai!, olá!). Elas mantêm a mesma forma sempre.",
+          "situacao": "Importante para análise gramatical completa."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "linguistica-9-exemplo-1",
+          "titulo": "Exemplos de Classes Variáveis",
+          "descricao": "Como as classes variáveis mudam de forma.",
+          "codigo": "SUBSTANTIVO:\ncasa / casas (número)\nmenino / menina (gênero)\n\nADJETIVO:\nbonito / bonita / bonitos / bonitas\n(gênero e número)\n\nVERBO:\nEu estudo / Ele estuda / Eles estudam\n(pessoa e número)\n\nPRONOME:\nele / ela / eles / elas\n(gênero e número)",
+          "explicacao": "Classes variáveis mudam de forma para indicar gênero (masculino/feminino), número (singular/plural) e pessoa (1ª, 2ª, 3ª)."
+        }
+      ]
+    },
+    {
+      "id": "linguistica-10",
+      "numero": 10,
+      "titulo": "Locuções Verbais (Perífrases)",
+      "descricao": "Perífrases verbais, verbos auxiliares, verbos nocionais e expressão de aspectualidade.",
+      "subtopicos": [],
+      "passoAPasso": [
+        {
+          "id": "linguistica-10-passo-1",
+          "ordem": 1,
+          "titulo": "Identificar locuções verbais",
+          "descricao": "Locução verbal é formada por verbo auxiliar + verbo principal no infinitivo, gerúndio ou particípio. Exemplos: 'vou estudar' (ir + infinitivo), 'estou estudando' (estar + gerúndio), 'tenho estudado' (ter + particípio).",
+          "situacao": "Base para entender tempos compostos e perífrases."
+        },
+        {
+          "id": "linguistica-10-passo-2",
+          "ordem": 2,
+          "titulo": "Reconhecer verbos auxiliares",
+          "descricao": "Verbos auxiliares principais: ter/haver (tempos compostos), ser/estar (voz passiva e progressiva), ir/vir (futuro e passado próximo). Eles auxiliam o verbo principal, não têm significado completo sozinhos.",
+          "situacao": "Essencial para análise de locuções verbais."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "linguistica-10-exemplo-1",
+          "titulo": "Exemplos de Locuções Verbais",
+          "descricao": "Diferentes tipos de locuções verbais.",
+          "codigo": "COM INFINITIVO:\n✓ Vou estudar (futuro próximo)\n✓ Preciso estudar (necessidade)\n✓ Posso estudar (possibilidade)\n\nCOM GERÚNDIO:\n✓ Estou estudando (ação em curso)\n✓ Vou continuando (ação progressiva)\n\nCOM PARTICÍPIO:\n✓ Tenho estudado (pretérito perfeito composto)\n✓ Foi estudado (voz passiva)",
+          "explicacao": "Locuções verbais combinam verbo auxiliar com verbo principal em diferentes formas, expressando nuances de tempo, aspecto e modo."
+        }
+      ]
+    },
+    {
+      "id": "linguistica-11",
+      "numero": 11,
+      "titulo": "Funções do \"que\" e do \"se\"",
+      "descricao": "Análise das múltiplas funções sintáticas de \"que\" (relativo, conjunção integrante) e \"se\" (reflexivo, partícula apassivadora).",
+      "subtopicos": [],
+      "passoAPasso": [
+        {
+          "id": "linguistica-11-passo-1",
+          "ordem": 1,
+          "titulo": "Identificar funções do 'que'",
+          "descricao": "'Que' pode ser: pronome relativo ('O livro que comprei'), conjunção integrante ('Digo que estudo'), pronome interrogativo ('Que você quer?'), partícula expletiva ('Que belo dia!'). O contexto determina a função.",
+          "situacao": "Essencial para análise sintática correta."
+        },
+        {
+          "id": "linguistica-11-passo-2",
+          "ordem": 2,
+          "titulo": "Reconhecer funções do 'se'",
+          "descricao": "'Se' pode ser: pronome reflexivo ('Ele se machucou'), partícula apassivadora ('Vende-se casa' = casa é vendida), conjunção condicional ('Se chover, não vou'), conjunção integrante ('Não sei se vai').",
+          "situacao": "Importante para entender construções passivas e reflexivas."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "linguistica-11-exemplo-1",
+          "titulo": "Exemplos de Funções do 'que'",
+          "descricao": "Diferentes usos do 'que'.",
+          "codigo": "PRONOME RELATIVO:\n✓ O livro que comprei (que = o qual)\n✓ A pessoa que vi (que = a qual)\n\nCONJUNÇÃO INTEGRANTE:\n✓ Digo que estudo (introduz oração)\n✓ Espero que venha\n\nPRONOME INTERROGATIVO:\n✓ Que você quer? (pergunta)\n✓ Que horas são?\n\nPARTÍCULA EXPLETIVA:\n✓ Que belo dia! (ênfase, pode ser retirado)",
+          "explicacao": "O 'que' tem múltiplas funções. Como relativo, substitui termo anterior. Como conjunção, liga orações. Como interrogativo, faz perguntas."
+        },
+        {
+          "id": "linguistica-11-exemplo-2",
+          "titulo": "Exemplos de Funções do 'se'",
+          "descricao": "Diferentes usos do 'se'.",
+          "codigo": "PRONOME REFLEXIVO:\n✓ Ele se machucou (ação sobre si mesmo)\n✓ Eles se amam (ação mútua)\n\nPARTÍCULA APASSIVADORA:\n✓ Vende-se casa (casa é vendida)\n✓ Aluga-se apartamento (voz passiva)\n\nCONJUNÇÃO CONDICIONAL:\n✓ Se chover, não vou (condição)\n✓ Se estudar, passa (hipótese)\n\nCONJUNÇÃO INTEGRANTE:\n✓ Não sei se vai (dúvida)\n✓ Perguntei se estava certo",
+          "explicacao": "O 'se' também tem múltiplas funções. Como reflexivo, indica ação sobre o sujeito. Como apassivadora, forma voz passiva. Como conjunção, expressa condição ou dúvida."
+        }
+      ]
+    },
+    {
+      "id": "linguistica-12",
+      "numero": 12,
+      "titulo": "Formação de Palavras",
+      "descricao": "Derivação, composição, prefixação, sufixação, hibridismo, onomatopeia e neologismo.",
+      "subtopicos": [],
+      "passoAPasso": [
+        {
+          "id": "linguistica-12-passo-1",
+          "ordem": 1,
+          "titulo": "Entender derivação",
+          "descricao": "Derivação cria palavras novas a partir de uma palavra base, adicionando afixos. Prefixação: adiciona prefixo (des-fazer, re-fazer). Sufixação: adiciona sufixo (estud-ar, estud-ante). Parassintética: adiciona prefixo e sufixo (en-lat-ar).",
+          "situacao": "Base para entender como palavras são formadas."
+        },
+        {
+          "id": "linguistica-12-passo-2",
+          "ordem": 2,
+          "titulo": "Reconhecer composição",
+          "descricao": "Composição une duas ou mais palavras: justaposição (guarda-chuva, passatempo) ou aglutinação (planalto = plano + alto). As palavras mantêm significado próprio na composição.",
+          "situacao": "Importante para entender palavras compostas."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "linguistica-12-exemplo-1",
+          "titulo": "Exemplos de Derivação",
+          "descricao": "Como palavras são derivadas.",
+          "codigo": "PREFIXAÇÃO (prefixo):\n✓ des-fazer (prefixo des-)\n✓ re-fazer (prefixo re-)\n✓ in-feliz (prefixo in-)\n\nSUFIXAÇÃO (sufixo):\n✓ estud-ar (sufixo -ar)\n✓ estud-ante (sufixo -ante)\n✓ bon-eza (sufixo -eza)\n\nPARASSINTÉTICA (prefixo + sufixo):\n✓ en-lat-ar (en- + -ar)\n✓ a-clar-ar (a- + -ar)",
+          "explicacao": "Derivação adiciona afixos a uma palavra base. Prefixos vêm antes, sufixos depois. Parassintética adiciona ambos."
+        }
+      ]
+    },
+    {
+      "id": "linguistica-13",
+      "numero": 13,
+      "titulo": "Elementos de Comunicação",
+      "descricao": "Emissor, receptor, mensagem, código, canal, referente e fatores que interferem na comunicação.",
+      "subtopicos": [],
+      "passoAPasso": [
+        {
+          "id": "linguistica-13-passo-1",
+          "ordem": 1,
+          "titulo": "Identificar os elementos básicos",
+          "descricao": "Emissor: quem envia a mensagem. Receptor: quem recebe. Mensagem: conteúdo transmitido. Código: sistema de signos (língua portuguesa). Canal: meio de transmissão (oral, escrito). Referente: assunto da mensagem. Contexto: situação comunicativa.",
+          "situacao": "Base para entender como a comunicação funciona."
+        },
+        {
+          "id": "linguistica-13-passo-2",
+          "ordem": 2,
+          "titulo": "Reconhecer ruídos na comunicação",
+          "descricao": "Ruídos são fatores que interferem: barulho físico, diferença de código, falta de contexto, ambiguidade, diferenças culturais. Para comunicação eficaz, é preciso minimizar ruídos.",
+          "situacao": "Importante para melhorar a comunicação."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "linguistica-13-exemplo-1",
+          "titulo": "Exemplo de Elementos de Comunicação",
+          "descricao": "Como os elementos se relacionam.",
+          "codigo": "SITUAÇÃO: Professor explica matéria para aluno\n\nEMISSOR: Professor\nRECEPTOR: Aluno\nMENSAGEM: Explicação da matéria\nCÓDIGO: Língua Portuguesa\nCANAL: Oral (fala) ou escrito (quadro)\nREFERENTE: Conteúdo da matéria\nCONTEXTO: Sala de aula, aula de português\n\nRUÍDOS POSSÍVEIS:\n- Barulho na sala\n- Aluno não entende termos técnicos\n- Falta de atenção",
+          "explicacao": "Todos os elementos devem estar presentes e funcionando para comunicação eficaz. Ruídos podem impedir a compreensão."
+        }
+      ]
+    },
+    {
+      "id": "linguistica-14",
+      "numero": 14,
+      "titulo": "Sintaxe - Orações e Períodos",
+      "descricao": "Período simples, período composto por coordenação, subordinação, relações sintático-semânticas.",
+      "subtopicos": [],
+      "passoAPasso": [
+        {
+          "id": "linguistica-14-passo-1",
+          "ordem": 1,
+          "titulo": "Distinguir oração e período",
+          "descricao": "Oração: frase com verbo ou locução verbal ('João estuda'). Período simples: uma oração ('João estuda muito'). Período composto: duas ou mais orações ('João estuda e Maria trabalha').",
+          "situacao": "Base para análise sintática."
+        },
+        {
+          "id": "linguistica-14-passo-2",
+          "ordem": 2,
+          "titulo": "Identificar coordenação e subordinação",
+          "descricao": "Coordenação: orações independentes ligadas por conjunção ('Estudei e passei'). Subordinação: oração dependente de outra ('Espero que você venha' - 'que você venha' depende de 'espero').",
+          "situacao": "Essencial para entender estrutura de períodos compostos."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "linguistica-14-exemplo-1",
+          "titulo": "Exemplos de Períodos",
+          "descricao": "Diferentes tipos de períodos.",
+          "codigo": "PERÍODO SIMPLES (1 oração):\n✓ João estuda.\n✓ Maria trabalha muito.\n\nPERÍODO COMPOSTO POR COORDENAÇÃO:\n✓ João estuda e Maria trabalha.\n✓ Choveu, mas não fiquei em casa.\n(orações independentes)\n\nPERÍODO COMPOSTO POR SUBORDINAÇÃO:\n✓ Espero que você venha.\n✓ Quando chove, fico em casa.\n(oração subordinada depende da principal)",
+          "explicacao": "Período simples tem uma oração. Composto tem duas ou mais. Na coordenação, orações são independentes. Na subordinação, uma depende da outra."
+        }
+      ]
+    },
+    {
+      "id": "linguistica-15",
+      "numero": 15,
+      "titulo": "Concordância Verbal e Nominal",
+      "descricao": "Regras de concordância entre sujeito e verbo, nome e adjetivo, casos especiais.",
+      "subtopicos": [],
+      "passoAPasso": [
+        {
+          "id": "linguistica-15-passo-1",
+          "ordem": 1,
+          "titulo": "Identificar o sujeito da oração",
+          "descricao": "O sujeito é o termo sobre o qual o verbo informa algo. Pode ser simples (um núcleo), composto (dois ou mais núcleos), oculto (subentendido) ou inexistente (oração sem sujeito). O verbo concorda com o sujeito em número (singular/plural) e pessoa (1ª, 2ª, 3ª).",
+          "situacao": "Primeiro passo para aplicar a concordância verbal corretamente."
+        },
+        {
+          "id": "linguistica-15-passo-2",
+          "ordem": 2,
+          "titulo": "Aplicar regras de concordância verbal",
+          "descricao": "Sujeito singular → verbo singular: 'O aluno estuda'. Sujeito plural → verbo plural: 'Os alunos estudam'. Sujeito composto → verbo plural: 'João e Maria estudam'. Quando o sujeito composto vem depois do verbo, o verbo pode ficar no singular ou plural: 'Chegou/Chegaram João e Maria'.",
+          "situacao": "Essencial para escrever corretamente em português."
+        },
+        {
+          "id": "linguistica-15-passo-3",
+          "ordem": 3,
+          "titulo": "Aplicar regras de concordância nominal",
+          "descricao": "Adjetivos e artigos concordam com o substantivo em gênero (masculino/feminino) e número (singular/plural). Exemplo: 'As meninas bonitas estudam'. Quando há mais de um substantivo, o adjetivo vai para o plural: 'João e Maria são estudiosos'.",
+          "situacao": "Necessário para garantir a correção gramatical dos textos."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "linguistica-15-exemplo-1",
+          "titulo": "Exemplos de Concordância Verbal",
+          "descricao": "Casos práticos de concordância entre sujeito e verbo.",
+          "codigo": "Sujeito Singular:\n✓ O aluno estuda. (correto)\n✗ O aluno estudam. (incorreto)\n\nSujeito Plural:\n✓ Os alunos estudam. (correto)\n✗ Os alunos estuda. (incorreto)\n\nSujeito Composto:\n✓ João e Maria estudam. (correto)\n✓ Chegaram João e Maria. (correto)\n✓ Chegou João e Maria. (também correto)",
+          "explicacao": "O verbo sempre concorda com o sujeito. Quando o sujeito composto vem depois do verbo, o verbo pode ficar no singular ou plural, mas o plural é mais comum."
+        },
+        {
+          "id": "linguistica-15-exemplo-2",
+          "titulo": "Exemplos de Concordância Nominal",
+          "descricao": "Casos práticos de concordância entre nome e adjetivo.",
+          "codigo": "Substantivo Singular:\n✓ A menina bonita. (correto)\n✗ A menina bonito. (incorreto)\n\nSubstantivo Plural:\n✓ As meninas bonitas. (correto)\n✗ As meninas bonita. (incorreto)\n\nMúltiplos Substantivos:\n✓ João e Maria são estudiosos. (correto)\n✓ As casas e os prédios são altos. (correto)",
+          "explicacao": "Adjetivos e artigos sempre concordam com o substantivo em gênero e número. Quando há múltiplos substantivos, o adjetivo vai para o plural."
+        }
+      ]
+    },
+    {
+      "id": "linguistica-16",
+      "numero": 16,
+      "titulo": "Regência Verbal e Nominal",
+      "descricao": "Exigência de complementos preposicionados, verbos e nomes regentes, preposições.",
+      "subtopicos": [],
+      "passoAPasso": [
+        {
+          "id": "linguistica-16-passo-1",
+          "ordem": 1,
+          "titulo": "Entender o conceito de regência",
+          "descricao": "Regência é a relação de dependência entre um termo regente (verbo ou nome) e seu complemento. Alguns verbos exigem preposição, outros não. Exemplo: 'gostar DE algo' (com preposição), 'querer algo' (sem preposição).",
+          "situacao": "Base para entender como verbos e nomes se relacionam com seus complementos."
+        },
+        {
+          "id": "linguistica-16-passo-2",
+          "ordem": 2,
+          "titulo": "Identificar verbos que exigem preposição",
+          "descricao": "Alguns verbos sempre exigem preposição: gostar DE, precisar DE, depender DE, chegar A, assistir A, obedecer A, desobedecer A, entre outros. É importante memorizar os principais verbos e suas preposições.",
+          "situacao": "Essencial para usar corretamente verbos transitivos indiretos."
+        },
+        {
+          "id": "linguistica-16-passo-3",
+          "ordem": 3,
+          "titulo": "Aplicar regência nominal",
+          "descricao": "Nomes (substantivos, adjetivos) também podem exigir preposição: necessidade DE, amor POR, ódio DE, respeito A, entre outros. A regência nominal segue padrões similares à regência verbal.",
+          "situacao": "Necessário para usar corretamente nomes com complementos preposicionados."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "linguistica-16-exemplo-1",
+          "titulo": "Exemplos de Regência Verbal",
+          "descricao": "Casos práticos de verbos com e sem preposição.",
+          "codigo": "Verbos COM preposição:\n✓ Gosto DE estudar.\n✓ Preciso DE ajuda.\n✓ Cheguei AO local.\n✓ Assisti AO filme.\n\nVerbos SEM preposição:\n✓ Quero estudar.\n✓ Amo música.\n✓ Comprei um livro.\n\nErros comuns:\n✗ Gosto estudar. (deve ser 'gosto DE estudar')\n✗ Preciso ajuda. (deve ser 'preciso DE ajuda')",
+          "explicacao": "Alguns verbos exigem preposição obrigatoriamente. É importante memorizar os principais para não cometer erros de regência."
+        },
+        {
+          "id": "linguistica-16-exemplo-2",
+          "titulo": "Exemplos de Regência Nominal",
+          "descricao": "Casos práticos de nomes com preposição.",
+          "codigo": "Nomes COM preposição:\n✓ Necessidade DE estudo.\n✓ Amor POR música.\n✓ Ódio DE violência.\n✓ Respeito AOS idosos.\n\nNomes SEM preposição:\n✓ Vontade de estudar.\n✓ Desejo de aprender.\n\nErros comuns:\n✗ Necessidade estudo. (deve ser 'necessidade DE estudo')\n✗ Amor música. (deve ser 'amor POR música')",
+          "explicacao": "Assim como os verbos, alguns nomes também exigem preposição. A regência nominal segue padrões específicos que devem ser memorizados."
+        }
+      ]
+    },
+    {
+      "id": "linguistica-17",
+      "numero": 17,
+      "titulo": "Colocação Pronominal",
+      "descricao": "Próclise, ênclise, mesóclise, ordem dos pronomes átonos, casos especiais.",
+      "subtopicos": [],
+      "passoAPasso": [
+        {
+          "id": "linguistica-17-passo-1",
+          "ordem": 1,
+          "titulo": "Entender próclise, ênclise e mesóclise",
+          "descricao": "Próclise: pronome antes do verbo ('Não me diga'). Ênclise: pronome depois do verbo ('Diga-me'). Mesóclise: pronome no meio do verbo ('Dir-lhe-ei' - futuro). A posição depende de fatores como negação, advérbios, conjunções.",
+          "situacao": "Base para uso correto de pronomes oblíquos."
+        },
+        {
+          "id": "linguistica-17-passo-2",
+          "ordem": 2,
+          "titulo": "Aplicar regras de colocação",
+          "descricao": "Próclise obrigatória: após não, advérbios, pronomes relativos, conjunções subordinadas. Ênclise: início de frase, após vírgula, verbo no infinitivo. Mesóclise: futuro do presente e pretérito perfeito do indicativo.",
+          "situacao": "Essencial para escrever corretamente com pronomes."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "linguistica-17-exemplo-1",
+          "titulo": "Exemplos de Colocação Pronominal",
+          "descricao": "Quando usar cada posição.",
+          "codigo": "PRÓCLISE (pronome antes):\n✓ Não me diga (após 'não')\n✓ Sempre me ajuda (após advérbio)\n✓ Quem me viu (após pronome relativo)\n\nÊNCLISE (pronome depois):\n✓ Diga-me a verdade (início de frase)\n✓ Estudar, estudá-lo-ei (após vírgula)\n✓ Quer estudá-lo (verbo no infinitivo)\n\nMESÓCLISE (pronome no meio):\n✓ Dir-lhe-ei (futuro do presente)\n✓ Dar-lhe-ia (futuro do pretérito)",
+          "explicacao": "A posição do pronome depende de fatores sintáticos. Próclise é mais comum na língua atual, exceto em início de frase ou após vírgula."
+        }
+      ]
+    },
+    {
+      "id": "linguistica-18",
+      "numero": 18,
+      "titulo": "Sinais de Pontuação",
+      "descricao": "Vírgula, ponto, ponto-e-vírgula, dois-pontos, travessão, parênteses, aspas e suas funções.",
+      "subtopicos": [],
+      "passoAPasso": [
+        {
+          "id": "linguistica-18-passo-1",
+          "ordem": 1,
+          "titulo": "Usar vírgula corretamente",
+          "descricao": "A vírgula separa: elementos de uma enumeração, vocativos, aposto, orações coordenadas, adjuntos adverbiais deslocados. NÃO se usa vírgula entre sujeito e predicado, nem entre verbo e complemento direto.",
+          "situacao": "A vírgula é o sinal de pontuação mais usado e também o que mais causa erros."
+        },
+        {
+          "id": "linguistica-18-passo-2",
+          "ordem": 2,
+          "titulo": "Aplicar ponto, ponto-e-vírgula e dois-pontos",
+          "descricao": "Ponto final: encerra período. Ponto-e-vírgula: separa orações longas ou enumerações complexas. Dois-pontos: introduz citação, enumeração, explicação ou fala. Cada sinal tem função específica na organização do texto.",
+          "situacao": "Essencial para estruturar bem o texto e facilitar a leitura."
+        },
+        {
+          "id": "linguistica-18-passo-3",
+          "ordem": 3,
+          "titulo": "Usar travessão, parênteses e aspas",
+          "descricao": "Travessão: indica fala, intercalação ou ênfase. Parênteses: informações secundárias ou explicações. Aspas: citações, palavras estrangeiras, gírias ou ironia. Cada sinal tem uso específico que deve ser respeitado.",
+          "situacao": "Necessário para dar clareza e precisão ao texto."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "linguistica-18-exemplo-1",
+          "titulo": "Exemplos de Uso da Vírgula",
+          "descricao": "Casos práticos de quando usar e não usar vírgula.",
+          "codigo": "Uso CORRETO da vírgula:\n✓ João, Maria e Pedro estudam. (enumeração)\n✓ Maria, minha amiga, chegou. (aposto)\n✓ Ontem, fui ao cinema. (adjunto deslocado)\n✓ Estudei muito, por isso passei. (orações coordenadas)\n\nUso INCORRETO:\n✗ João, estuda. (entre sujeito e verbo)\n✗ Comprei, um livro. (entre verbo e objeto direto)",
+          "explicacao": "A vírgula separa elementos, mas nunca deve separar termos que formam uma unidade sintática, como sujeito e verbo ou verbo e objeto direto."
+        },
+        {
+          "id": "linguistica-18-exemplo-2",
+          "titulo": "Exemplos de Outros Sinais de Pontuação",
+          "descricao": "Uso correto de ponto, ponto-e-vírgula, dois-pontos, travessão.",
+          "codigo": "PONTO:\n✓ Estudei muito. Passei no concurso.\n\nPONTO-E-VÍRGULA:\n✓ Estudei legislação; português; informática.\n\nDOIS-PONTOS:\n✓ Ele disse: \"Vou estudar\".\n✓ Comprei três coisas: livro, caderno e caneta.\n\nTRAVESSÃO:\n✓ — Vou estudar — disse ele.\n✓ O aluno — que era muito dedicado — passou.",
+          "explicacao": "Cada sinal de pontuação tem função específica. O ponto encerra período, o ponto-e-vírgula separa itens complexos, os dois-pontos introduzem algo, e o travessão indica fala ou intercalação."
+        }
+      ]
+    },
+    {
+      "id": "linguistica-19",
+      "numero": 19,
+      "titulo": "Elementos de Coesão",
+      "descricao": "Conectivos, anáforas, catáforas, elipse, paralelismo, referência e sequenciação textual.",
+      "subtopicos": [],
+      "passoAPasso": [
+        {
+          "id": "linguistica-19-passo-1",
+          "ordem": 1,
+          "titulo": "Usar conectivos adequadamente",
+          "descricao": "Conectivos ligam ideias: adição (e, além disso), oposição (mas, porém), causa (porque, pois), consequência (portanto, assim), tempo (quando, enquanto). Escolha o conectivo que expressa a relação desejada.",
+          "situacao": "Essencial para textos bem estruturados e claros."
+        },
+        {
+          "id": "linguistica-19-passo-2",
+          "ordem": 2,
+          "titulo": "Aplicar anáfora e catáfora",
+          "descricao": "Anáfora: referência a algo já mencionado ('João chegou. Ele estava cansado' - 'ele' refere a 'João'). Catáfora: referência a algo que virá ('Ele chegou: João estava cansado' - 'ele' antecipa 'João').",
+          "situacao": "Importante para evitar repetição e criar fluidez no texto."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "linguistica-19-exemplo-1",
+          "titulo": "Exemplos de Conectivos",
+          "descricao": "Conectivos e suas funções.",
+          "codigo": "ADIÇÃO:\n✓ Estudei e passei.\n✓ Além disso, trabalhei.\n\nOPOSIÇÃO:\n✓ Estudei, mas não passei.\n✓ Porém, continuo tentando.\n\nCAUSA:\n✓ Passei porque estudei.\n✓ Não fui, pois estava doente.\n\nCONSEQUÊNCIA:\n✓ Estudei muito, portanto passei.\n✓ Choveu, assim fiquei em casa.\n\nTEMPO:\n✓ Quando cheguei, já estava tarde.\n✓ Enquanto estudava, ouvia música.",
+          "explicacao": "Cada conectivo expressa uma relação específica entre ideias. Escolher o conectivo correto é fundamental para clareza do texto."
+        }
+      ]
+    },
+    {
+      "id": "linguistica-20",
+      "numero": 20,
+      "titulo": "Função Textual dos Vocábulos",
+      "descricao": "Funções de palavras no contexto, valor semântico em diferentes posições, encadeamento de ideias.",
+      "subtopicos": [],
+      "passoAPasso": [
+        {
+          "id": "linguistica-20-passo-1",
+          "ordem": 1,
+          "titulo": "Analisar função contextual das palavras",
+          "descricao": "A mesma palavra pode ter funções diferentes conforme o contexto. 'Estudar' pode ser verbo ('Vou estudar') ou substantivo ('O estudar é importante'). O contexto determina a função.",
+          "situacao": "Base para análise sintática e semântica."
+        },
+        {
+          "id": "linguistica-20-passo-2",
+          "ordem": 2,
+          "titulo": "Reconhecer encadeamento de ideias",
+          "descricao": "Palavras conectam ideias no texto: pronomes retomam termos, conectivos ligam orações, advérbios indicam tempo/espaço. O encadeamento cria coerência e coesão textual.",
+          "situacao": "Essencial para produção e interpretação de textos."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "linguistica-20-exemplo-1",
+          "titulo": "Exemplo de Função Contextual",
+          "descricao": "Como palavras mudam de função.",
+          "codigo": "MESMA PALAVRA, FUNÇÕES DIFERENTES:\n\n'estudar' como VERBO:\n✓ Vou estudar muito.\n✓ Estudar é importante.\n\n'estudar' como SUBSTANTIVO:\n✓ O estudar é fundamental.\n✓ Gosto do estudar.\n\n'casa' como SUBSTANTIVO:\n✓ A casa é grande.\n\n'casa' como VERBO:\n✓ Ele casa amanhã.",
+          "explicacao": "O contexto determina a função das palavras. A mesma palavra pode ser verbo, substantivo, adjetivo, dependendo de como é usada na frase."
+        }
+      ]
+    },
+    {
+      "id": "linguistica-21",
+      "numero": 21,
+      "titulo": "Variação Linguística",
+      "descricao": "Dialetos, socioletos, registros, variações geográficas, históricas e sociais da língua.",
+      "subtopicos": [],
+      "passoAPasso": [
+        {
+          "id": "linguistica-21-passo-1",
+          "ordem": 1,
+          "titulo": "Reconhecer variações geográficas",
+          "descricao": "Dialetos regionais: diferenças entre regiões ('mandioca' no Sul, 'aipim' no Nordeste, 'macaxeira' no Norte). Cada região tem vocabulário, pronúncia e expressões próprias. Todas são válidas.",
+          "situacao": "Importante para respeitar diversidade linguística."
+        },
+        {
+          "id": "linguistica-21-passo-2",
+          "ordem": 2,
+          "titulo": "Identificar variações sociais",
+          "descricao": "Socioletos: variações por grupo social, idade, profissão. Registros: formal (escrita, situações oficiais) e informal (conversa, situações casuais). Cada situação exige registro adequado.",
+          "situacao": "Essencial para adequar linguagem ao contexto."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "linguistica-21-exemplo-1",
+          "titulo": "Exemplos de Variação Linguística",
+          "descricao": "Diferentes tipos de variação.",
+          "codigo": "VARIAÇÃO GEOGRÁFICA:\n✓ 'mandioca' (Sul)\n✓ 'aipim' (Nordeste)\n✓ 'macaxeira' (Norte)\n\nVARIAÇÃO SOCIAL:\n✓ 'cara' (informal)\n✓ 'senhor' (formal)\n✓ 'você' (neutro)\n\nVARIAÇÃO POR IDADE:\n✓ 'legal' (jovens)\n✓ 'bacana' (adultos)\n✓ 'interessante' (formal)",
+          "explicacao": "A língua varia conforme região, grupo social, idade e situação. Todas as variações são válidas, mas é importante escolher a adequada ao contexto."
+        }
+      ]
+    }
+  ]
+}

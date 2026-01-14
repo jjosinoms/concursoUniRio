@@ -1,0 +1,1123 @@
+{
+  "disciplinas": [
+    {
+      "id": "legislacao",
+      "nome": "Legislação",
+      "icone": "📋",
+      "topicos": [
+        {
+          "id": "legislacao-1",
+          "numero": 1,
+          "titulo": "Regime Jurídico dos Servidores Públicos Civis",
+          "descricao": "Lei nº 8.112/1990 - Direitos, deveres e responsabilidades dos servidores públicos federais civis.",
+          "subtopicos": [
+            "Disposições preliminares e conceitos",
+            "Provimento, vacância e estabilidade",
+            "Direitos e vantagens",
+            "Regime disciplinar"
+          ],
+          "passoAPasso": [],
+          "exemplos": []
+        },
+        {
+          "id": "legislacao-2",
+          "numero": 2,
+          "titulo": "Lei Geral de Proteção de Dados Pessoais",
+          "descricao": "Lei nº 13.709/2018 (LGPD) - Proteção de dados pessoais e privacidade de pessoas físicas.",
+          "subtopicos": [
+            "Princípios e fundamentos",
+            "Direitos do titular",
+            "Direitos e deveres do controlador",
+            "Segurança de dados"
+          ],
+          "passoAPasso": [],
+          "exemplos": []
+        },
+        {
+          "id": "legislacao-3",
+          "numero": 3,
+          "titulo": "Constituição Federal do Brasil",
+          "descricao": "Princípios Fundamentais, Direitos e Garantias, Direitos Individuais, Administração Pública e Servidores Públicos.",
+          "subtopicos": [
+            "Art. 1º a 4º - Princípios Fundamentais",
+            "Art. 5º a 17º - Direitos e Garantias",
+            "Art. 37 a 41 - Administração Pública",
+            "Art. 39 a 41 - Servidores Públicos"
+          ],
+          "passoAPasso": [],
+          "exemplos": []
+        },
+        {
+          "id": "legislacao-4",
+          "numero": 4,
+          "titulo": "Lei de Acesso à Informação",
+          "descricao": "Lei nº 12.527/2011 - Regula o direito de acesso a informações públicas.",
+          "subtopicos": [
+            "Conceitos e definições",
+            "Direito de acesso à informação",
+            "Procedimentos de acesso",
+            "Transparência ativa e passiva"
+          ],
+          "passoAPasso": [],
+          "exemplos": []
+        },
+        {
+          "id": "legislacao-5",
+          "numero": 5,
+          "titulo": "Ética no Serviço Público",
+          "descricao": "Decreto nº 1.171/1994 - Código de Ética Profissional do Servidor Público Civil Federal.",
+          "subtopicos": [
+            "Regras deontológicas",
+            "Vedações ao servidor",
+            "Comissão de Ética Pública",
+            "Princípios fundamentais"
+          ],
+          "passoAPasso": [],
+          "exemplos": []
+        },
+        {
+          "id": "legislacao-6",
+          "numero": 6,
+          "titulo": "Processo Administrativo Federal",
+          "descricao": "Lei 9.784/1999 - Regula o processo administrativo na Administração Pública Federal.",
+          "subtopicos": [
+            "Princípios fundamentais",
+            "Direitos e deveres dos administrados",
+            "Fases do processo",
+            "Recursos administrativos"
+          ],
+          "passoAPasso": [],
+          "exemplos": []
+        },
+        {
+          "id": "legislacao-7",
+          "numero": 7,
+          "titulo": "Improbidade Administrativa",
+          "descricao": "Lei 8.429/1992 - Sanções aplicáveis pela prática de atos de improbidade administrativa.",
+          "subtopicos": [
+            "Atos de improbidade",
+            "Sujeitos passivos",
+            "Sanções previstas",
+            "Ação civil pública"
+          ],
+          "passoAPasso": [],
+          "exemplos": []
+        },
+        {
+          "id": "legislacao-8",
+          "numero": 8,
+          "titulo": "Comunicação com Agentes Públicos",
+          "descricao": "Decreto nº 9.758/2019 - Forma de tratamento e endereçamento nas comunicações oficiais.",
+          "subtopicos": [
+            "Formas de tratamento",
+            "Vocativos e protocolo",
+            "Correspondência oficial",
+            "Comunicações com autoridades"
+          ],
+          "passoAPasso": [],
+          "exemplos": []
+        }
+      ]
+    },
+    {
+      "id": "linguistica",
+      "nome": "Língua Portuguesa",
+      "icone": "📝",
+      "topicos": [
+        {
+          "id": "linguistica-1",
+          "numero": 1,
+          "titulo": "Compreensão e Interpretação de Texto",
+          "descricao": "Leitura crítica, identificação de ideias principais e secundárias, análise de contexto.",
+          "subtopicos": [],
+          "passoAPasso": [],
+          "exemplos": []
+        },
+        {
+          "id": "linguistica-2",
+          "numero": 2,
+          "titulo": "Tipologia e Gêneros Textuais",
+          "descricao": "Tipos de texto (narrativo, descritivo, dissertativo), gêneros variados e suas características.",
+          "subtopicos": [],
+          "passoAPasso": [],
+          "exemplos": []
+        },
+        {
+          "id": "linguistica-3",
+          "numero": 3,
+          "titulo": "Figuras de Linguagem",
+          "descricao": "Metáfora, metonímia, sinestesia, hipérbole, ironia, antítese, aliteração, assonância.",
+          "subtopicos": [],
+          "passoAPasso": [],
+          "exemplos": []
+        },
+        {
+          "id": "linguistica-4",
+          "numero": 4,
+          "titulo": "Significação de Palavras e Expressões",
+          "descricao": "Denotação e conotação, campos semânticos, contexto e significado das palavras.",
+          "subtopicos": [],
+          "passoAPasso": [],
+          "exemplos": []
+        },
+        {
+          "id": "linguistica-5",
+          "numero": 5,
+          "titulo": "Sinonímia e Antonímia",
+          "descricao": "Palavras sinônimas, antônimas, parônimas e análise de suas relações semânticas.",
+          "subtopicos": [],
+          "passoAPasso": [],
+          "exemplos": []
+        },
+        {
+          "id": "linguistica-6",
+          "numero": 6,
+          "titulo": "Ortografia",
+          "descricao": "Grafia correta das palavras, dúvidas ortográficas, uso correto do hífen e pontuação.",
+          "subtopicos": [],
+          "passoAPasso": [],
+          "exemplos": []
+        },
+        {
+          "id": "linguistica-7",
+          "numero": 7,
+          "titulo": "Acentuação Gráfica",
+          "descricao": "Regras de acentuação, acento diferencial, acento tônico e regras específicas.",
+          "subtopicos": [],
+          "passoAPasso": [],
+          "exemplos": []
+        },
+        {
+          "id": "linguistica-8",
+          "numero": 8,
+          "titulo": "Uso da Crase",
+          "descricao": "Fusão de preposição \"a\" com artigo \"a\", casos de obrigatoriedade, proibição e opcionalidade.",
+          "subtopicos": [],
+          "passoAPasso": [],
+          "exemplos": []
+        },
+        {
+          "id": "linguistica-9",
+          "numero": 9,
+          "titulo": "Morfologia - Classes de Palavras",
+          "descricao": "Variáveis (nome, artigo, adjetivo, pronome, verbo, preposição) e invariáveis (advérbio, conjunção, interjeição).",
+          "subtopicos": [],
+          "passoAPasso": [],
+          "exemplos": []
+        },
+        {
+          "id": "linguistica-10",
+          "numero": 10,
+          "titulo": "Locuções Verbais (Perífrases)",
+          "descricao": "Perífrases verbais, verbos auxiliares, verbos nocionais e expressão de aspectualidade.",
+          "subtopicos": [],
+          "passoAPasso": [],
+          "exemplos": []
+        },
+        {
+          "id": "linguistica-11",
+          "numero": 11,
+          "titulo": "Funções do \"que\" e do \"se\"",
+          "descricao": "Análise das múltiplas funções sintáticas de \"que\" (relativo, conjunção integrante) e \"se\" (reflexivo, partícula apassivadora).",
+          "subtopicos": [],
+          "passoAPasso": [],
+          "exemplos": []
+        },
+        {
+          "id": "linguistica-12",
+          "numero": 12,
+          "titulo": "Formação de Palavras",
+          "descricao": "Derivação, composição, prefixação, sufixação, hibridismo, onomatopeia e neologismo.",
+          "subtopicos": [],
+          "passoAPasso": [],
+          "exemplos": []
+        },
+        {
+          "id": "linguistica-13",
+          "numero": 13,
+          "titulo": "Elementos de Comunicação",
+          "descricao": "Emissor, receptor, mensagem, código, canal, referente e fatores que interferem na comunicação.",
+          "subtopicos": [],
+          "passoAPasso": [],
+          "exemplos": []
+        },
+        {
+          "id": "linguistica-14",
+          "numero": 14,
+          "titulo": "Sintaxe - Orações e Períodos",
+          "descricao": "Período simples, período composto por coordenação, subordinação, relações sintático-semânticas.",
+          "subtopicos": [],
+          "passoAPasso": [],
+          "exemplos": []
+        },
+        {
+          "id": "linguistica-15",
+          "numero": 15,
+          "titulo": "Concordância Verbal e Nominal",
+          "descricao": "Regras de concordância entre sujeito e verbo, nome e adjetivo, casos especiais.",
+          "subtopicos": [],
+          "passoAPasso": [],
+          "exemplos": []
+        },
+        {
+          "id": "linguistica-16",
+          "numero": 16,
+          "titulo": "Regência Verbal e Nominal",
+          "descricao": "Exigência de complementos preposicionados, verbos e nomes regentes, preposições.",
+          "subtopicos": [],
+          "passoAPasso": [],
+          "exemplos": []
+        },
+        {
+          "id": "linguistica-17",
+          "numero": 17,
+          "titulo": "Colocação Pronominal",
+          "descricao": "Próclise, ênclise, mesóclise, ordem dos pronomes átonos, casos especiais.",
+          "subtopicos": [],
+          "passoAPasso": [],
+          "exemplos": []
+        },
+        {
+          "id": "linguistica-18",
+          "numero": 18,
+          "titulo": "Sinais de Pontuação",
+          "descricao": "Vírgula, ponto, ponto-e-vírgula, dois-pontos, travessão, parênteses, aspas e suas funções.",
+          "subtopicos": [],
+          "passoAPasso": [],
+          "exemplos": []
+        },
+        {
+          "id": "linguistica-19",
+          "numero": 19,
+          "titulo": "Elementos de Coesão",
+          "descricao": "Conectivos, anáforas, catáforas, elipse, paralelismo, referência e sequenciação textual.",
+          "subtopicos": [],
+          "passoAPasso": [],
+          "exemplos": []
+        },
+        {
+          "id": "linguistica-20",
+          "numero": 20,
+          "titulo": "Função Textual dos Vocábulos",
+          "descricao": "Funções de palavras no contexto, valor semântico em diferentes posições, encadeamento de ideias.",
+          "subtopicos": [],
+          "passoAPasso": [],
+          "exemplos": []
+        },
+        {
+          "id": "linguistica-21",
+          "numero": 21,
+          "titulo": "Variação Linguística",
+          "descricao": "Dialetos, socioletos, registros, variações geográficas, históricas e sociais da língua.",
+          "subtopicos": [],
+          "passoAPasso": [],
+          "exemplos": []
+        }
+      ]
+    },
+    {
+      "id": "informatica",
+      "nome": "Informática",
+      "icone": "💻",
+      "topicos": [
+        {
+          "id": "informatica-1",
+          "numero": 1,
+          "titulo": "Conceitos e Fundamentos Básicos",
+          "descricao": "Componentes de um computador, funcionamento básico, periféricos e arquitetura de computadores.",
+          "subtopicos": [],
+          "passoAPasso": [],
+          "exemplos": []
+        },
+        {
+          "id": "informatica-2",
+          "numero": 2,
+          "titulo": "Principais Softwares Utilitários",
+          "descricao": "Compactadores de arquivos, clientes de e-mail, reprodutores de vídeo, visualizadores de imagem, antivírus.",
+          "subtopicos": [],
+          "passoAPasso": [],
+          "exemplos": []
+        },
+        {
+          "id": "informatica-3",
+          "numero": 3,
+          "titulo": "Inteligência Artificial e LLMs",
+          "descricao": "Aspectos legais, éticos e técnicos do uso de IA, modelos de linguagem, ferramentas de IA.",
+          "subtopicos": [],
+          "passoAPasso": [],
+          "exemplos": []
+        },
+        {
+          "id": "informatica-4",
+          "numero": 4,
+          "titulo": "Periféricos de Computadores",
+          "descricao": "Entrada (teclado, mouse), saída (monitor, impressora), armazenamento (HD, SSD, pendrive).",
+          "subtopicos": [],
+          "passoAPasso": [],
+          "exemplos": []
+        },
+        {
+          "id": "informatica-5",
+          "numero": 5,
+          "titulo": "Sistemas Operacionais Windows",
+          "descricao": "Utilização básica do Windows 10 e 11, gerenciamento de arquivos, configurações, programas.",
+          "subtopicos": [],
+          "passoAPasso": [],
+          "exemplos": []
+        },
+        {
+          "id": "informatica-6",
+          "numero": 6,
+          "titulo": "Pacote Microsoft Office",
+          "descricao": "Word, Excel e PowerPoint - versões 2013, 2016 e 365. Ferramentas de texto, planilha e apresentação.",
+          "subtopicos": [],
+          "passoAPasso": [],
+          "exemplos": []
+        },
+        {
+          "id": "informatica-7",
+          "numero": 7,
+          "titulo": "Internet e Tecnologias Web",
+          "descricao": "Conceitos de Internet, busca e pesquisa na Web, funcionamento de servidores e protocolos.",
+          "subtopicos": [],
+          "passoAPasso": [],
+          "exemplos": []
+        },
+        {
+          "id": "informatica-8",
+          "numero": 8,
+          "titulo": "Navegadores de Internet",
+          "descricao": "Microsoft Edge, Mozilla Firefox, Google Chrome e navegadores similares, funcionalidades.",
+          "subtopicos": [],
+          "passoAPasso": [],
+          "exemplos": []
+        },
+        {
+          "id": "informatica-9",
+          "numero": 9,
+          "titulo": "Segurança na Internet",
+          "descricao": "Conceitos de segurança, vírus de computadores, malwares, phishing, proteção de dados.",
+          "subtopicos": [],
+          "passoAPasso": [],
+          "exemplos": []
+        }
+      ]
+    },
+    {
+      "id": "raciocinio",
+      "nome": "Raciocínio Lógico e Matemático",
+      "icone": "🧠",
+      "topicos": [
+        {
+          "id": "raciocinio-1",
+          "numero": 1,
+          "titulo": "Resolução de Problemas com Frações",
+          "descricao": "Operações com frações, simplificação, comparação, operações combinadas.",
+          "subtopicos": [],
+          "passoAPasso": [],
+          "exemplos": []
+        },
+        {
+          "id": "raciocinio-2",
+          "numero": 2,
+          "titulo": "Conjuntos",
+          "descricao": "Operações com conjuntos, diagrama de Venn, união, intersecção, complemento, diferença.",
+          "subtopicos": [],
+          "passoAPasso": [],
+          "exemplos": []
+        },
+        {
+          "id": "raciocinio-3",
+          "numero": 3,
+          "titulo": "Porcentagens",
+          "descricao": "Cálculo de porcentagem, variação percentual, descontos, acréscimos, aplicações práticas.",
+          "subtopicos": [],
+          "passoAPasso": [],
+          "exemplos": []
+        },
+        {
+          "id": "raciocinio-4",
+          "numero": 4,
+          "titulo": "Raciocínio Sequencial",
+          "descricao": "Sequências numéricas, sequências com figuras, sequências de palavras, padrões lógicos.",
+          "subtopicos": [],
+          "passoAPasso": [],
+          "exemplos": []
+        },
+        {
+          "id": "raciocinio-5",
+          "numero": 5,
+          "titulo": "Conjuntos Numéricos",
+          "descricao": "Naturais, inteiros, racionais, irracionais, reais, operações e propriedades.",
+          "subtopicos": [],
+          "passoAPasso": [],
+          "exemplos": []
+        },
+        {
+          "id": "raciocinio-6",
+          "numero": 6,
+          "titulo": "Relações entre Conjuntos",
+          "descricao": "Subconjuntos, inclusão, igualdade, cardinalidade, produto cartesiano.",
+          "subtopicos": [],
+          "passoAPasso": [],
+          "exemplos": []
+        },
+        {
+          "id": "raciocinio-7",
+          "numero": 7,
+          "titulo": "Equações de 1º Grau",
+          "descricao": "Resolução de equações, problemas com equações, sistemas de equações lineares.",
+          "subtopicos": [],
+          "passoAPasso": [],
+          "exemplos": []
+        },
+        {
+          "id": "raciocinio-8",
+          "numero": 8,
+          "titulo": "Razão",
+          "descricao": "Conceito de razão, comparação de razões, razões especiais (escala, densidade).",
+          "subtopicos": [],
+          "passoAPasso": [],
+          "exemplos": []
+        },
+        {
+          "id": "raciocinio-9",
+          "numero": 9,
+          "titulo": "Proporção",
+          "descricao": "Propriedades da proporção, proporções diretas e inversas, grandezas proporcionais.",
+          "subtopicos": [],
+          "passoAPasso": [],
+          "exemplos": []
+        },
+        {
+          "id": "raciocinio-10",
+          "numero": 10,
+          "titulo": "Regra de Três Simples",
+          "descricao": "Regra de três simples direta, regra de três simples inversa, aplicações práticas.",
+          "subtopicos": [],
+          "passoAPasso": [],
+          "exemplos": []
+        },
+        {
+          "id": "raciocinio-11",
+          "numero": 11,
+          "titulo": "Análise Combinatória",
+          "descricao": "Permutação, arranjo, combinação, princípio fundamental da contagem.",
+          "subtopicos": [],
+          "passoAPasso": [],
+          "exemplos": []
+        },
+        {
+          "id": "raciocinio-12",
+          "numero": 12,
+          "titulo": "Probabilidade",
+          "descricao": "Espaço amostral, eventos, probabilidade simples, probabilidade composta.",
+          "subtopicos": [],
+          "passoAPasso": [],
+          "exemplos": []
+        },
+        {
+          "id": "raciocinio-13",
+          "numero": 13,
+          "titulo": "Juros Simples",
+          "descricao": "Cálculo de juros simples, capital, taxa, tempo, aplicações práticas.",
+          "subtopicos": [],
+          "passoAPasso": [],
+          "exemplos": []
+        },
+        {
+          "id": "raciocinio-14",
+          "numero": 14,
+          "titulo": "Juros Compostos",
+          "descricao": "Cálculo de juros compostos, montante, taxa equivalente, períodos de capitalização.",
+          "subtopicos": [],
+          "passoAPasso": [],
+          "exemplos": []
+        },
+        {
+          "id": "raciocinio-15",
+          "numero": 15,
+          "titulo": "Proposições",
+          "descricao": "Conceito de proposição, proposições simples e compostas, valor lógico.",
+          "subtopicos": [],
+          "passoAPasso": [],
+          "exemplos": []
+        },
+        {
+          "id": "raciocinio-16",
+          "numero": 16,
+          "titulo": "Conectivos Lógicos",
+          "descricao": "Negação, conjunção, disjunção, condicional, bicondicional, tabela-verdade.",
+          "subtopicos": [],
+          "passoAPasso": [],
+          "exemplos": []
+        },
+        {
+          "id": "raciocinio-17",
+          "numero": 17,
+          "titulo": "Equivalência e Implicação Lógica",
+          "descricao": "Equivalência lógica, implicação lógica, leis de De Morgan, formas equivalentes.",
+          "subtopicos": [],
+          "passoAPasso": [],
+          "exemplos": []
+        },
+        {
+          "id": "raciocinio-18",
+          "numero": 18,
+          "titulo": "Lógica Argumentativa",
+          "descricao": "Argumentos válidos e inválidos, silogismos, falácias, análise de argumentos.",
+          "subtopicos": [],
+          "passoAPasso": [],
+          "exemplos": []
+        }
+      ]
+    },
+    {
+      "id": "tecnico-ti",
+      "nome": "Técnico de Tecnologia da Informação",
+      "icone": "🔧",
+      "topicos": [
+        {
+          "id": "tecnico-ti-1.1",
+          "numero": "1.1",
+          "titulo": "Hardware e Software",
+          "descricao": "Definição, conceitos fundamentais, componentes de um computador e suas funções.",
+          "subtopicos": [],
+          "passoAPasso": [],
+          "exemplos": []
+        },
+        {
+          "id": "tecnico-ti-1.2",
+          "numero": "1.2",
+          "titulo": "Componentes e Periféricos",
+          "descricao": "Tipos de componentes (processador, memória, disco) e periféricos de E/S.",
+          "subtopicos": [],
+          "passoAPasso": [],
+          "exemplos": []
+        },
+        {
+          "id": "tecnico-ti-1.3",
+          "numero": "1.3",
+          "titulo": "Montagem e Configuração",
+          "descricao": "Montagem de computadores, configuração de hardware e periféricos, instalação de drivers.",
+          "subtopicos": [],
+          "passoAPasso": [],
+          "exemplos": []
+        },
+        {
+          "id": "tecnico-ti-1.4",
+          "numero": "1.4",
+          "titulo": "Memória e Barramentos",
+          "descricao": "Memória interna (RAM), externa (HD/SSD), barramento do sistema, interfaces e dispositivos.",
+          "subtopicos": [],
+          "passoAPasso": [],
+          "exemplos": []
+        },
+        {
+          "id": "tecnico-ti-1.5",
+          "numero": "1.5",
+          "titulo": "CPU e Operações E/S",
+          "descricao": "Estrutura e funcionamento da CPU, operações de entrada e saída, ciclos de instrução.",
+          "subtopicos": [],
+          "passoAPasso": [],
+          "exemplos": []
+        },
+        {
+          "id": "tecnico-ti-1.6",
+          "numero": "1.6",
+          "titulo": "Arquitetura RISC",
+          "descricao": "Computadores com Conjunto Reduzido de Instruções (RISC) vs CISC, vantagens e aplicações.",
+          "subtopicos": [],
+          "passoAPasso": [],
+          "exemplos": []
+        },
+        {
+          "id": "tecnico-ti-2.1",
+          "numero": "2.1",
+          "titulo": "Fundamentos de Lógica de Programação",
+          "descricao": "Algoritmos, estruturação de código, pseudocódigo, fluxogramas, boas práticas.",
+          "subtopicos": [],
+          "passoAPasso": [],
+          "exemplos": []
+        },
+        {
+          "id": "tecnico-ti-2.2",
+          "numero": "2.2",
+          "titulo": "Tipos de Dados e Operadores",
+          "descricao": "Tipos de dados (inteiro, real, string, booleano), operadores aritméticos, lógicos, relacionais.",
+          "subtopicos": [],
+          "passoAPasso": [],
+          "exemplos": []
+        },
+        {
+          "id": "tecnico-ti-2.3",
+          "numero": "2.3",
+          "titulo": "Manipulação de Arquivos",
+          "descricao": "Leitura e escrita de arquivos, operações com texto, tratamento de dados em arquivos.",
+          "subtopicos": [],
+          "passoAPasso": [],
+          "exemplos": []
+        },
+        {
+          "id": "tecnico-ti-2.4",
+          "numero": "2.4",
+          "titulo": "Programação Orientada a Objetos",
+          "descricao": "Classes, objetos, herança, polimorfismo, encapsulamento, abstração, interfaces.",
+          "subtopicos": [],
+          "passoAPasso": [],
+          "exemplos": []
+        },
+        {
+          "id": "tecnico-ti-2.5",
+          "numero": "2.5",
+          "titulo": "Linguagem Python",
+          "descricao": "Sintaxe Python, estruturas de controle, funções, módulos, bibliotecas principais.",
+          "subtopicos": [],
+          "passoAPasso": [],
+          "exemplos": []
+        },
+        {
+          "id": "tecnico-ti-3.1",
+          "numero": "3.1",
+          "titulo": "Desenvolvimento Web (HTML, CSS, JavaScript)",
+          "descricao": "HTML5 para estrutura, CSS3 para estilo, JavaScript para interatividade e DOM.",
+          "subtopicos": [],
+          "passoAPasso": [],
+          "exemplos": []
+        },
+        {
+          "id": "tecnico-ti-3.2",
+          "numero": "3.2",
+          "titulo": "Estruturação de Layouts",
+          "descricao": "Flexbox, CSS Grid, responsividade, layouts modernos, design responsivo.",
+          "subtopicos": [],
+          "passoAPasso": [],
+          "exemplos": []
+        },
+        {
+          "id": "tecnico-ti-3.3",
+          "numero": "3.3",
+          "titulo": "Formulários Web",
+          "descricao": "Entrada de dados, validação de formulários, tipos de inputs, envio de dados.",
+          "subtopicos": [],
+          "passoAPasso": [],
+          "exemplos": []
+        },
+        {
+          "id": "tecnico-ti-3.4",
+          "numero": "3.4",
+          "titulo": "Frameworks Web",
+          "descricao": "Bootstrap, Tailwind CSS, frameworks para estrutura e estilo de páginas.",
+          "subtopicos": [],
+          "passoAPasso": [],
+          "exemplos": []
+        },
+        {
+          "id": "tecnico-ti-4.1",
+          "numero": "4.1",
+          "titulo": "Orientação a Objetos Avançada",
+          "descricao": "Padrões de design, SOLID, princípios de OOP, modelagem de sistemas.",
+          "subtopicos": [],
+          "passoAPasso": [],
+          "exemplos": []
+        },
+        {
+          "id": "tecnico-ti-4.2",
+          "numero": "4.2",
+          "titulo": "Plataformas para Desenvolvimento Web",
+          "descricao": "Node.js, PHP, Python/Django, Java, plataformas e servidores web.",
+          "subtopicos": [],
+          "passoAPasso": [],
+          "exemplos": []
+        },
+        {
+          "id": "tecnico-ti-4.3",
+          "numero": "4.3",
+          "titulo": "Aplicações Dinâmicas para Web",
+          "descricao": "Processamento no servidor, renderização de views, comunicação cliente-servidor.",
+          "subtopicos": [],
+          "passoAPasso": [],
+          "exemplos": []
+        },
+        {
+          "id": "tecnico-ti-4.4",
+          "numero": "4.4",
+          "titulo": "Engenharia de Software Básica",
+          "descricao": "Conceitos, fases do desenvolvimento, ciclo de vida do software, modelos.",
+          "subtopicos": [],
+          "passoAPasso": [],
+          "exemplos": []
+        },
+        {
+          "id": "tecnico-ti-4.5",
+          "numero": "4.5",
+          "titulo": "Processos de Desenvolvimento",
+          "descricao": "Waterfall, iterativo, ágil, V-Model, escolha do processo apropriado.",
+          "subtopicos": [],
+          "passoAPasso": [],
+          "exemplos": []
+        },
+        {
+          "id": "tecnico-ti-4.6",
+          "numero": "4.6",
+          "titulo": "Engenharia de Requisitos",
+          "descricao": "Levantamento de requisitos, análise, especificação, rastreabilidade de requisitos.",
+          "subtopicos": [],
+          "passoAPasso": [],
+          "exemplos": []
+        },
+        {
+          "id": "tecnico-ti-4.7",
+          "numero": "4.7",
+          "titulo": "Mapeamento Objeto-Relacional (ORM)",
+          "descricao": "Conceitos de ORM, frameworks ORM, mapeamento de classes para tabelas.",
+          "subtopicos": [],
+          "passoAPasso": [],
+          "exemplos": []
+        },
+        {
+          "id": "tecnico-ti-4.8",
+          "numero": "4.8",
+          "titulo": "Frameworks MVC",
+          "descricao": "Padrão Model-View-Controller, frameworks populares (Laravel, Django, Spring).",
+          "subtopicos": [],
+          "passoAPasso": [],
+          "exemplos": []
+        },
+        {
+          "id": "tecnico-ti-4.9",
+          "numero": "4.9",
+          "titulo": "Implantação de Sistemas",
+          "descricao": "Deploy, servidores de produção, migração de dados, planos de rollback.",
+          "subtopicos": [],
+          "passoAPasso": [],
+          "exemplos": []
+        },
+        {
+          "id": "tecnico-ti-4.10",
+          "numero": "4.10",
+          "titulo": "Metodologias Ágeis",
+          "descricao": "Scrum, Extreme Programming (XP), Kanban, Daily standups, sprints.",
+          "subtopicos": [],
+          "passoAPasso": [],
+          "exemplos": []
+        },
+        {
+          "id": "tecnico-ti-4.11",
+          "numero": "4.11",
+          "titulo": "Teste de Software",
+          "descricao": "Testes unitários, integração, sistema, aceitação, automação de testes.",
+          "subtopicos": [],
+          "passoAPasso": [],
+          "exemplos": []
+        },
+        {
+          "id": "tecnico-ti-4.12",
+          "numero": "4.12",
+          "titulo": "Documentação de Software",
+          "descricao": "Documentação de requisitos, código, arquitetura, manuais do usuário.",
+          "subtopicos": [],
+          "passoAPasso": [],
+          "exemplos": []
+        },
+        {
+          "id": "tecnico-ti-4.13",
+          "numero": "4.13",
+          "titulo": "APIs REST",
+          "descricao": "Desenvolvimento e consumo de APIs REST, HTTP methods, status codes, autenticação.",
+          "subtopicos": [],
+          "passoAPasso": [],
+          "exemplos": []
+        },
+        {
+          "id": "tecnico-ti-4.14",
+          "numero": "4.14",
+          "titulo": "Controle de Versão Git",
+          "descricao": "Git, GitHub, GitLab, branching, merging, pull requests, workflows.",
+          "subtopicos": [],
+          "passoAPasso": [],
+          "exemplos": []
+        },
+        {
+          "id": "tecnico-ti-4.15",
+          "numero": "4.15",
+          "titulo": "DevOps (CI/CD)",
+          "descricao": "Integração contínua (CI), entrega contínua (CD), automação de testes e deploy.",
+          "subtopicos": [],
+          "passoAPasso": [],
+          "exemplos": []
+        },
+        {
+          "id": "tecnico-ti-5.1",
+          "numero": "5.1",
+          "titulo": "Gerenciamento de Banco de Dados",
+          "descricao": "SGBD, tipos de bancos de dados, instalação, configuração, backup e recovery.",
+          "subtopicos": [],
+          "passoAPasso": [],
+          "exemplos": []
+        },
+        {
+          "id": "tecnico-ti-5.2",
+          "numero": "5.2",
+          "titulo": "Conceitos de Integridade",
+          "descricao": "Integridade referencial, chaves primárias e estrangeiras, restrições.",
+          "subtopicos": [],
+          "passoAPasso": [],
+          "exemplos": []
+        },
+        {
+          "id": "tecnico-ti-5.3",
+          "numero": "5.3",
+          "titulo": "Modelo Entidade-Relacionamento",
+          "descricao": "Modelagem conceitual e lógica, diagramas ER, relacionamentos.",
+          "subtopicos": [],
+          "passoAPasso": [],
+          "exemplos": []
+        },
+        {
+          "id": "tecnico-ti-5.4",
+          "numero": "5.4",
+          "titulo": "Projeto de Banco de Dados",
+          "descricao": "Normalização, formas normais, otimização, índices, desempenho.",
+          "subtopicos": [],
+          "passoAPasso": [],
+          "exemplos": []
+        },
+        {
+          "id": "tecnico-ti-5.5",
+          "numero": "5.5",
+          "titulo": "Introdução a SQL",
+          "descricao": "Sintaxe SQL, DDL, DML, DCL, comandos básicos CREATE, INSERT, UPDATE, DELETE.",
+          "subtopicos": [],
+          "passoAPasso": [],
+          "exemplos": []
+        },
+        {
+          "id": "tecnico-ti-5.6",
+          "numero": "5.6",
+          "titulo": "Consultas SQL",
+          "descricao": "SELECT, WHERE, condições, operadores lógicos, buscas avançadas.",
+          "subtopicos": [],
+          "passoAPasso": [],
+          "exemplos": []
+        },
+        {
+          "id": "tecnico-ti-5.7",
+          "numero": "5.7",
+          "titulo": "Funções Agregadas",
+          "descricao": "COUNT, SUM, AVG, MAX, MIN, aplicações e uso correto.",
+          "subtopicos": [],
+          "passoAPasso": [],
+          "exemplos": []
+        },
+        {
+          "id": "tecnico-ti-5.8",
+          "numero": "5.8",
+          "titulo": "Agrupamento (GROUP BY)",
+          "descricao": "Agrupamento de dados, GROUP BY, HAVING, análise de grupos.",
+          "subtopicos": [],
+          "passoAPasso": [],
+          "exemplos": []
+        },
+        {
+          "id": "tecnico-ti-5.9",
+          "numero": "5.9",
+          "titulo": "Ordenação de Resultados",
+          "descricao": "ORDER BY, ASC, DESC, ordenação por múltiplos campos.",
+          "subtopicos": [],
+          "passoAPasso": [],
+          "exemplos": []
+        },
+        {
+          "id": "tecnico-ti-5.10",
+          "numero": "5.10",
+          "titulo": "Junção de Tabelas (JOINs)",
+          "descricao": "INNER JOIN, LEFT JOIN, RIGHT JOIN, FULL OUTER JOIN, self-joins.",
+          "subtopicos": [],
+          "passoAPasso": [],
+          "exemplos": []
+        },
+        {
+          "id": "tecnico-ti-5.11",
+          "numero": "5.11",
+          "titulo": "União e Intersecção",
+          "descricao": "UNION, UNION ALL, INTERSECT, operações com conjuntos de resultados.",
+          "subtopicos": [],
+          "passoAPasso": [],
+          "exemplos": []
+        },
+        {
+          "id": "tecnico-ti-5.12",
+          "numero": "5.12",
+          "titulo": "Subconsultas",
+          "descricao": "Subconsultas aninhadas, subconsultas correlacionadas, IN, EXISTS.",
+          "subtopicos": [],
+          "passoAPasso": [],
+          "exemplos": []
+        },
+        {
+          "id": "tecnico-ti-6.1",
+          "numero": "6.1",
+          "titulo": "Conceitos Gerais de Redes",
+          "descricao": "Componentes de rede, tipos de rede (LAN, WAN, MAN), topologias.",
+          "subtopicos": [],
+          "passoAPasso": [],
+          "exemplos": []
+        },
+        {
+          "id": "tecnico-ti-6.2",
+          "numero": "6.2",
+          "titulo": "Cabeamento e Conectores",
+          "descricao": "Tipos de cabeamento (par trançado, coaxial, fibra óptica), conectores RJ45.",
+          "subtopicos": [],
+          "passoAPasso": [],
+          "exemplos": []
+        },
+        {
+          "id": "tecnico-ti-6.3",
+          "numero": "6.3",
+          "titulo": "Topologias de Redes",
+          "descricao": "Barramento, estrela, anel, malha, características e aplicações.",
+          "subtopicos": [],
+          "passoAPasso": [],
+          "exemplos": []
+        },
+        {
+          "id": "tecnico-ti-6.4",
+          "numero": "6.4",
+          "titulo": "Equipamentos de Rede",
+          "descricao": "Switches, roteadores, hubs, gateways, modems, access points.",
+          "subtopicos": [],
+          "passoAPasso": [],
+          "exemplos": []
+        },
+        {
+          "id": "tecnico-ti-6.5",
+          "numero": "6.5",
+          "titulo": "Modelo OSI e TCP/IP",
+          "descricao": "Camadas OSI, protocolo TCP/IP, funcionamento em camadas, protocolos principais.",
+          "subtopicos": [],
+          "passoAPasso": [],
+          "exemplos": []
+        },
+        {
+          "id": "tecnico-ti-6.6",
+          "numero": "6.6",
+          "titulo": "Configuração de Servidores",
+          "descricao": "DHCP, DNS, Web, FTP, Firewall, Proxy, instalação e configuração.",
+          "subtopicos": [],
+          "passoAPasso": [],
+          "exemplos": []
+        },
+        {
+          "id": "tecnico-ti-6.7",
+          "numero": "6.7",
+          "titulo": "Endereçamento IP e Máscaras",
+          "descricao": "Classes de IP, IPv4, IPv6, máscaras de sub-rede, CIDR.",
+          "subtopicos": [],
+          "passoAPasso": [],
+          "exemplos": []
+        },
+        {
+          "id": "tecnico-ti-6.8",
+          "numero": "6.8",
+          "titulo": "Serviços de Rede",
+          "descricao": "LDAP, SNMP, e-mail (SMTP, POP3, IMAP), servidores de aplicação.",
+          "subtopicos": [],
+          "passoAPasso": [],
+          "exemplos": []
+        },
+        {
+          "id": "tecnico-ti-6.9",
+          "numero": "6.9",
+          "titulo": "Redes Sem Fio",
+          "descricao": "WiFi, padrões (802.11), características, configuração, segurança wireless.",
+          "subtopicos": [],
+          "passoAPasso": [],
+          "exemplos": []
+        },
+        {
+          "id": "tecnico-ti-7.1",
+          "numero": "7.1",
+          "titulo": "Fundamentos de Segurança",
+          "descricao": "Finalidade, importância, objetivos de segurança da informação, confidencialidade, integridade, disponibilidade.",
+          "subtopicos": [],
+          "passoAPasso": [],
+          "exemplos": []
+        },
+        {
+          "id": "tecnico-ti-7.2",
+          "numero": "7.2",
+          "titulo": "Malwares e Ataques",
+          "descricao": "Vírus, worms, ransomware, spyware, rootkit, engenharia social, tipos de ataques.",
+          "subtopicos": [],
+          "passoAPasso": [],
+          "exemplos": []
+        },
+        {
+          "id": "tecnico-ti-7.6",
+          "numero": "7.6",
+          "titulo": "Ferramentas de Segurança",
+          "descricao": "Antivírus, firewalls, antispyware, IDS, IPS, scanners de vulnerabilidade.",
+          "subtopicos": [],
+          "passoAPasso": [],
+          "exemplos": []
+        },
+        {
+          "id": "tecnico-ti-7.7",
+          "numero": "7.7",
+          "titulo": "Riscos e Vulnerabilidades",
+          "descricao": "Identificação de riscos, ameaças, pontos vulneráveis, análise de segurança.",
+          "subtopicos": [],
+          "passoAPasso": [],
+          "exemplos": []
+        },
+        {
+          "id": "tecnico-ti-7.8",
+          "numero": "7.8",
+          "titulo": "Políticas de Segurança",
+          "descricao": "Política de senhas, acesso, uso aceitável, conformidade, implementação.",
+          "subtopicos": [],
+          "passoAPasso": [],
+          "exemplos": []
+        },
+        {
+          "id": "tecnico-ti-7.9",
+          "numero": "7.9",
+          "titulo": "Normas de Segurança",
+          "descricao": "LGPD, ISO/IEC 27001, ISO/IEC 27002, compliance, conformidade regulatória.",
+          "subtopicos": [],
+          "passoAPasso": [],
+          "exemplos": []
+        },
+        {
+          "id": "tecnico-ti-7.10",
+          "numero": "7.10",
+          "titulo": "Assinatura e Certificação Digital",
+          "descricao": "Criptografia, chave pública/privada, certificados digitais, autenticação.",
+          "subtopicos": [],
+          "passoAPasso": [],
+          "exemplos": []
+        },
+        {
+          "id": "tecnico-ti-7.11",
+          "numero": "7.11",
+          "titulo": "Segurança no Desenvolvimento",
+          "descricao": "OWASP Top 10, validação de entrada, prevenção de injeção, secure coding.",
+          "subtopicos": [],
+          "passoAPasso": [],
+          "exemplos": []
+        },
+        {
+          "id": "tecnico-ti-7.12",
+          "numero": "7.12",
+          "titulo": "Segurança de Infraestrutura",
+          "descricao": "Firewall, IPS/IDS, VPN, webproxy, segmentação de rede, monitoramento.",
+          "subtopicos": [],
+          "passoAPasso": [],
+          "exemplos": []
+        }
+      ]
+    }
+  ]
+}

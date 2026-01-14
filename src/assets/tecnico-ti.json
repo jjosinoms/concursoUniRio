@@ -1,0 +1,2069 @@
+{
+  "disciplina": {
+    "id": "tecnico-ti",
+    "nome": "Técnico de Tecnologia da Informação",
+    "icone": "🔧"
+  },
+  "topicos": [
+    {
+      "id": "tecnico-ti-5.5",
+      "numero": "5.5",
+      "titulo": "Introdução a SQL",
+      "descricao": "Sintaxe SQL, DDL, DML, DCL, comandos básicos CREATE, INSERT, UPDATE, DELETE.",
+      "subtopicos": [],
+      "passoAPasso": [
+        {
+          "id": "tecnico-ti-5.5-passo-1",
+          "ordem": 1,
+          "titulo": "Entender os tipos de comandos SQL",
+          "descricao": "SQL possui três categorias principais: DDL (Data Definition Language) - CREATE, ALTER, DROP; DML (Data Manipulation Language) - SELECT, INSERT, UPDATE, DELETE; DCL (Data Control Language) - GRANT, REVOKE. Cada categoria tem funções específicas.",
+          "situacao": "Fundamental para entender a estrutura e organização dos comandos SQL."
+        },
+        {
+          "id": "tecnico-ti-5.5-passo-2",
+          "ordem": 2,
+          "titulo": "Aprender o comando CREATE TABLE",
+          "descricao": "O comando CREATE TABLE é usado para criar tabelas. Sintaxe básica: CREATE TABLE nome_tabela (coluna1 tipo, coluna2 tipo, ...). Exemplo: CREATE TABLE usuarios (id INT PRIMARY KEY, nome VARCHAR(100), email VARCHAR(255)).",
+          "situacao": "Primeiro passo para criar estruturas de banco de dados."
+        },
+        {
+          "id": "tecnico-ti-5.5-passo-3",
+          "ordem": 3,
+          "titulo": "Dominar comandos INSERT, UPDATE e DELETE",
+          "descricao": "INSERT: adiciona novos registros (INSERT INTO tabela VALUES (...)). UPDATE: modifica registros existentes (UPDATE tabela SET coluna = valor WHERE condição). DELETE: remove registros (DELETE FROM tabela WHERE condição). Sempre use WHERE em UPDATE e DELETE para evitar modificar todos os registros.",
+          "situacao": "Essencial para manipular dados em bancos de dados."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "tecnico-ti-5.5-exemplo-1",
+          "titulo": "Exemplo de CREATE TABLE",
+          "descricao": "Como criar uma tabela de usuários.",
+          "codigo": "CREATE TABLE usuarios (\n    id INT PRIMARY KEY AUTO_INCREMENT,\n    nome VARCHAR(100) NOT NULL,\n    email VARCHAR(255) UNIQUE NOT NULL,\n    idade INT,\n    data_cadastro DATE DEFAULT CURRENT_DATE\n);",
+          "explicacao": "Este comando cria uma tabela 'usuarios' com colunas: id (chave primária auto-incrementada), nome (obrigatório), email (único e obrigatório), idade (opcional), e data_cadastro (com valor padrão da data atual)."
+        },
+        {
+          "id": "tecnico-ti-5.5-exemplo-2",
+          "titulo": "Exemplo de INSERT, UPDATE e DELETE",
+          "descricao": "Como inserir, atualizar e deletar registros.",
+          "codigo": "-- Inserir um novo usuário\nINSERT INTO usuarios (nome, email, idade)\nVALUES ('João Silva', 'joao@email.com', 30);\n\n-- Atualizar idade do usuário\nUPDATE usuarios\nSET idade = 31\nWHERE email = 'joao@email.com';\n\n-- Deletar usuário\nDELETE FROM usuarios\nWHERE email = 'joao@email.com';",
+          "explicacao": "INSERT adiciona um novo registro. UPDATE modifica o registro que atende à condição WHERE. DELETE remove o registro que atende à condição WHERE. Sempre use WHERE em UPDATE e DELETE para evitar modificar todos os registros."
+        }
+      ]
+    },
+    {
+      "id": "tecnico-ti-5.6",
+      "numero": "5.6",
+      "titulo": "Consultas SQL",
+      "descricao": "SELECT, WHERE, condições, operadores lógicos, buscas avançadas.",
+      "subtopicos": [],
+      "passoAPasso": [
+        {
+          "id": "tecnico-ti-5.6-passo-1",
+          "ordem": 1,
+          "titulo": "Aprender a sintaxe básica do SELECT",
+          "descricao": "O comando SELECT é usado para consultar dados. Sintaxe básica: SELECT colunas FROM tabela WHERE condição. Use * para selecionar todas as colunas. Exemplo: SELECT nome, email FROM usuarios WHERE idade > 18.",
+          "situacao": "Fundamental para fazer consultas em bancos de dados."
+        },
+        {
+          "id": "tecnico-ti-5.6-passo-2",
+          "ordem": 2,
+          "titulo": "Usar operadores lógicos (AND, OR, NOT)",
+          "descricao": "AND: ambas condições devem ser verdadeiras. OR: pelo menos uma condição deve ser verdadeira. NOT: inverte a condição. Exemplo: SELECT * FROM usuarios WHERE idade > 18 AND cidade = 'São Paulo' OR cidade = 'Rio de Janeiro'.",
+          "situacao": "Necessário para criar consultas mais complexas e específicas."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "tecnico-ti-5.6-exemplo-1",
+          "titulo": "Exemplo de SELECT com WHERE",
+          "descricao": "Consulta básica com condições.",
+          "codigo": "-- Selecionar todos os usuários maiores de 18 anos\nSELECT nome, email, idade\nFROM usuarios\nWHERE idade > 18\nORDER BY nome ASC;\n\n-- Selecionar usuários de uma cidade específica\nSELECT *\nFROM usuarios\nWHERE cidade = 'São Paulo'\nAND ativo = 1;",
+          "explicacao": "A primeira consulta retorna nome, email e idade de usuários com mais de 18 anos, ordenados alfabeticamente. A segunda retorna todos os campos (*) de usuários ativos de São Paulo."
+        },
+        {
+          "id": "tecnico-ti-5.6-exemplo-2",
+          "titulo": "Exemplo de SELECT com operadores lógicos",
+          "descricao": "Consultas com múltiplas condições.",
+          "codigo": "-- Usuários com idade entre 18 e 65 anos\nSELECT nome, idade\nFROM usuarios\nWHERE idade >= 18 AND idade <= 65;\n\n-- Usuários de São Paulo ou Rio de Janeiro\nSELECT nome, cidade\nFROM usuarios\nWHERE cidade = 'São Paulo' OR cidade = 'Rio de Janeiro';\n\n-- Usuários que NÃO são de São Paulo\nSELECT nome, cidade\nFROM usuarios\nWHERE NOT cidade = 'São Paulo';",
+          "explicacao": "AND combina condições (ambas devem ser verdadeiras). OR permite uma ou outra condição. NOT inverte a condição. Use parênteses para agrupar condições complexas."
+        }
+      ]
+    },
+    {
+      "id": "tecnico-ti-5.10",
+      "numero": "5.10",
+      "titulo": "Junção de Tabelas (JOINs)",
+      "descricao": "INNER JOIN, LEFT JOIN, RIGHT JOIN, FULL OUTER JOIN, self-joins.",
+      "subtopicos": [],
+      "passoAPasso": [
+        {
+          "id": "tecnico-ti-5.10-passo-1",
+          "ordem": 1,
+          "titulo": "Entender o conceito de relacionamento entre tabelas",
+          "descricao": "Tabelas se relacionam através de chaves: chave primária (PK) em uma tabela e chave estrangeira (FK) em outra. JOINs permitem combinar dados de múltiplas tabelas relacionadas. Exemplo: tabela 'usuarios' com PK 'id' e tabela 'pedidos' com FK 'usuario_id'.",
+          "situacao": "Base para entender como unir dados de diferentes tabelas."
+        },
+        {
+          "id": "tecnico-ti-5.10-passo-2",
+          "ordem": 2,
+          "titulo": "Aprender os tipos de JOIN",
+          "descricao": "INNER JOIN: retorna apenas registros que têm correspondência em ambas tabelas. LEFT JOIN: retorna todos os registros da tabela esquerda e correspondências da direita. RIGHT JOIN: retorna todos da direita e correspondências da esquerda. FULL OUTER JOIN: retorna todos registros de ambas tabelas.",
+          "situacao": "Essencial para escolher o tipo correto de JOIN conforme a necessidade."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "tecnico-ti-5.10-exemplo-1",
+          "titulo": "Exemplo de INNER JOIN",
+          "descricao": "Como fazer join entre duas tabelas.",
+          "codigo": "SELECT u.nome, u.email, p.titulo, p.valor\nFROM usuarios u\nINNER JOIN pedidos p ON u.id = p.usuario_id\nWHERE u.ativo = 1;",
+          "explicacao": "Este INNER JOIN retorna nome e email dos usuários junto com título e valor dos pedidos, apenas para usuários ativos que têm pedidos. Usuários sem pedidos não aparecem."
+        },
+        {
+          "id": "tecnico-ti-5.10-exemplo-2",
+          "titulo": "Exemplo de LEFT JOIN",
+          "descricao": "Como incluir todos os registros de uma tabela.",
+          "codigo": "SELECT u.nome, COUNT(p.id) as total_pedidos\nFROM usuarios u\nLEFT JOIN pedidos p ON u.id = p.usuario_id\nGROUP BY u.id, u.nome;",
+          "explicacao": "Este LEFT JOIN retorna todos os usuários, mesmo aqueles sem pedidos. Usuários sem pedidos terão total_pedidos = 0. Útil para ver quem não fez pedidos ainda."
+        }
+      ]
+    },
+    {
+      "id": "tecnico-ti-1.1",
+      "numero": "1.1",
+      "titulo": "Hardware e Software",
+      "descricao": "Definição, conceitos fundamentais, componentes de um computador e suas funções.",
+      "subtopicos": [],
+      "passoAPasso": [
+        {
+          "id": "tecnico-ti-1.1-passo-1",
+          "ordem": 1,
+          "titulo": "Distinguir hardware e software",
+          "descricao": "Hardware: componentes físicos tangíveis (CPU, memória, disco, placa-mãe, periféricos). Software: programas e dados intangíveis (sistema operacional, aplicativos, dados). Hardware executa instruções do software.",
+          "situacao": "Base fundamental para entender computadores."
+        },
+        {
+          "id": "tecnico-ti-1.1-passo-2",
+          "ordem": 2,
+          "titulo": "Identificar componentes principais",
+          "descricao": "CPU: processa instruções. RAM: memória temporária rápida. Disco: armazenamento permanente. Placa-mãe: conecta componentes. Fonte: fornece energia. Cada componente tem função específica no sistema.",
+          "situacao": "Essencial para montagem e manutenção."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "tecnico-ti-1.1-exemplo-1",
+          "titulo": "Exemplo de Hardware vs Software",
+          "descricao": "Diferença prática entre hardware e software.",
+          "codigo": "HARDWARE (físico):\n✓ CPU (processador)\n✓ Memória RAM\n✓ Disco rígido (HD/SSD)\n✓ Placa-mãe\n✓ Teclado, mouse, monitor\n\nSOFTWARE (lógico):\n✓ Windows, Linux (SO)\n✓ Word, Excel (aplicativos)\n✓ Dados, arquivos\n✓ Programas\n\nANALOGIA:\nHardware = corpo físico\nSoftware = mente/pensamentos",
+          "explicacao": "Hardware você pode tocar. Software são instruções e dados que fazem o hardware funcionar. Ambos são necessários."
+        }
+      ]
+    },
+    {
+      "id": "tecnico-ti-1.2",
+      "numero": "1.2",
+      "titulo": "Componentes e Periféricos",
+      "descricao": "Tipos de componentes (processador, memória, disco) e periféricos de E/S.",
+      "subtopicos": [],
+      "passoAPasso": [
+        {
+          "id": "tecnico-ti-1.2-passo-1",
+          "ordem": 1,
+          "titulo": "Identificar componentes internos",
+          "descricao": "Componentes principais: CPU (processa dados), RAM (memória temporária), HD/SSD (armazenamento), placa-mãe (conecta tudo), fonte (energia), placa de vídeo (gráficos). Esses ficam dentro do gabinete.",
+          "situacao": "Base para entender arquitetura do computador."
+        },
+        {
+          "id": "tecnico-ti-1.2-passo-2",
+          "ordem": 2,
+          "titulo": "Reconhecer periféricos",
+          "descricao": "Periféricos de entrada: teclado, mouse, scanner, webcam (enviam dados). Periféricos de saída: monitor, impressora, caixas de som (exibem/produzem dados). Periféricos de armazenamento: pendrive, HD externo.",
+          "situacao": "Essencial para expandir funcionalidades."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "tecnico-ti-1.2-exemplo-1",
+          "titulo": "Exemplo de Componentes e Periféricos",
+          "descricao": "Classificação de componentes.",
+          "codigo": "COMPONENTES INTERNOS:\n✓ CPU (processador)\n✓ RAM (memória)\n✓ HD/SSD (disco)\n✓ Placa-mãe\n✓ Fonte de alimentação\n✓ Placa de vídeo\n\nPERIFÉRICOS DE ENTRADA:\n✓ Teclado\n✓ Mouse\n✓ Scanner\n✓ Webcam\n✓ Microfone\n\nPERIFÉRICOS DE SAÍDA:\n✓ Monitor\n✓ Impressora\n✓ Caixas de som\n✓ Projetor",
+          "explicacao": "Componentes ficam dentro do gabinete. Periféricos conectam externamente para entrada/saída de dados."
+        }
+      ]
+    },
+    {
+      "id": "tecnico-ti-1.3",
+      "numero": "1.3",
+      "titulo": "Montagem e Configuração",
+      "descricao": "Montagem de computadores, configuração de hardware e periféricos, instalação de drivers.",
+      "subtopicos": [],
+      "passoAPasso": [
+        {
+          "id": "tecnico-ti-1.3-passo-1",
+          "ordem": 1,
+          "titulo": "Montar hardware corretamente",
+          "descricao": "Passos: 1) Instalar CPU na placa-mãe, 2) Instalar cooler do processador, 3) Instalar RAM nos slots, 4) Instalar placa-mãe no gabinete, 5) Conectar fonte, 6) Instalar HD/SSD, 7) Conectar cabos. Use antiestático.",
+          "situacao": "Base para montar computador do zero."
+        },
+        {
+          "id": "tecnico-ti-1.3-passo-2",
+          "ordem": 2,
+          "titulo": "Instalar drivers",
+          "descricao": "Drivers são software que permite SO comunicar com hardware. Instale: drivers da placa-mãe, placa de vídeo, áudio, rede. Use CD/DVD que vem com hardware ou baixe do site do fabricante. Windows Update instala muitos automaticamente.",
+          "situacao": "Necessário para hardware funcionar corretamente."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "tecnico-ti-1.3-exemplo-1",
+          "titulo": "Exemplo de Sequência de Montagem",
+          "descricao": "Ordem correta para montar PC.",
+          "codigo": "ORDEM DE MONTAGEM:\n\n1. Preparar área (antiestática)\n2. Instalar CPU na placa-mãe\n3. Aplicar pasta térmica\n4. Instalar cooler do CPU\n5. Instalar RAM (verificar posição)\n6. Instalar placa-mãe no gabinete\n7. Conectar fonte de alimentação\n8. Instalar HD/SSD\n9. Conectar cabos (SATA, energia)\n10. Conectar periféricos\n11. Ligar e instalar SO\n12. Instalar drivers",
+          "explicacao": "Siga a ordem para evitar problemas. CPU e RAM primeiro na placa-mãe, depois instale tudo no gabinete. Sempre use pulseira antiestática."
+        }
+      ]
+    },
+    {
+      "id": "tecnico-ti-1.4",
+      "numero": "1.4",
+      "titulo": "Memória e Barramentos",
+      "descricao": "Memória interna (RAM), externa (HD/SSD), barramento do sistema, interfaces e dispositivos.",
+      "subtopicos": [],
+      "passoAPasso": [
+        {
+          "id": "tecnico-ti-1.4-passo-1",
+          "ordem": 1,
+          "titulo": "Distinguir tipos de memória",
+          "descricao": "RAM (Random Access Memory): memória volátil, rápida, temporária (dados se perdem ao desligar). ROM (Read Only Memory): memória permanente, não volátil. Cache: memória muito rápida dentro do processador. HD/SSD: armazenamento permanente.",
+          "situacao": "Base para entender hierarquia de memória."
+        },
+        {
+          "id": "tecnico-ti-1.4-passo-2",
+          "ordem": 2,
+          "titulo": "Entender barramentos",
+          "descricao": "Barramento é caminho de comunicação entre componentes. Tipos: barramento de dados (transfere dados), barramento de endereços (localiza dados), barramento de controle (sinais de controle). Velocidade do barramento limita desempenho.",
+          "situacao": "Importante para entender comunicação interna."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "tecnico-ti-1.4-exemplo-1",
+          "titulo": "Exemplo de Hierarquia de Memória",
+          "descricao": "Velocidade e capacidade de cada tipo.",
+          "codigo": "HIERARQUIA (mais rápido → mais lento):\n\n1. Cache L1/L2/L3 (CPU)\n   - Velocidade: Muito rápida\n   - Capacidade: KB/MB\n   - Custo: Muito alto\n\n2. RAM\n   - Velocidade: Rápida\n   - Capacidade: GB (4-32GB)\n   - Custo: Médio\n\n3. SSD\n   - Velocidade: Média\n   - Capacidade: GB/TB\n   - Custo: Médio-alto\n\n4. HD\n   - Velocidade: Lenta\n   - Capacidade: TB\n   - Custo: Baixo",
+          "explicacao": "Memórias mais rápidas são menores e mais caras. Sistema usa hierarquia: dados frequentes em cache/RAM, permanentes em disco."
+        }
+      ]
+    },
+    {
+      "id": "tecnico-ti-1.5",
+      "numero": "1.5",
+      "titulo": "CPU e Operações E/S",
+      "descricao": "Estrutura e funcionamento da CPU, operações de entrada e saída, ciclos de instrução.",
+      "subtopicos": [],
+      "passoAPasso": [
+        {
+          "id": "tecnico-ti-1.5-passo-1",
+          "ordem": 1,
+          "titulo": "Entender estrutura da CPU",
+          "descricao": "CPU tem: UC (Unidade de Controle - coordena operações), ULA (Unidade Lógica e Aritmética - faz cálculos), registradores (armazenam dados temporários), cache (memória rápida). CPU executa instruções do programa.",
+          "situacao": "Base para entender como processador funciona."
+        },
+        {
+          "id": "tecnico-ti-1.5-passo-2",
+          "ordem": 2,
+          "titulo": "Compreender ciclo de instrução",
+          "descricao": "Ciclo: 1) Buscar instrução da memória, 2) Decodificar instrução, 3) Executar (ULA processa), 4) Armazenar resultado. CPU repete esse ciclo milhões de vezes por segundo. Clock (GHz) indica velocidade do ciclo.",
+          "situacao": "Essencial para entender desempenho."
+        },
+        {
+          "id": "tecnico-ti-1.5-passo-3",
+          "ordem": 3,
+          "titulo": "Gerenciar operações E/S",
+          "descricao": "E/S (Entrada/Saída): comunicação com periféricos. CPU pode fazer E/S programada (CPU espera), E/S por interrupção (CPU é avisada quando pronto), DMA (acesso direto à memória, sem CPU). DMA é mais eficiente.",
+          "situacao": "Importante para otimização de sistema."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "tecnico-ti-1.5-exemplo-1",
+          "titulo": "Exemplo de Ciclo de Instrução",
+          "descricao": "Como CPU processa instruções.",
+          "codigo": "CICLO DE INSTRUÇÃO:\n\n1. BUSCAR (Fetch)\n   CPU busca instrução da RAM\n\n2. DECODIFICAR (Decode)\n   CPU entende o que fazer\n\n3. EXECUTAR (Execute)\n   ULA realiza operação\n\n4. ARMAZENAR (Store)\n   Resultado vai para registrador/memória\n\nEXEMPLO:\nInstrução: somar 5 + 3\n1. Buscar: 'ADD 5, 3'\n2. Decodificar: operação de soma\n3. Executar: 5 + 3 = 8\n4. Armazenar: resultado = 8",
+          "explicacao": "Cada instrução passa por essas 4 etapas. CPU moderno faz bilhões de ciclos por segundo (GHz)."
+        }
+      ]
+    },
+    {
+      "id": "tecnico-ti-1.6",
+      "numero": "1.6",
+      "titulo": "Arquitetura RISC",
+      "descricao": "Computadores com Conjunto Reduzido de Instruções (RISC) vs CISC, vantagens e aplicações.",
+      "subtopicos": [],
+      "passoAPasso": [
+        {
+          "id": "tecnico-ti-1.6-passo-1",
+          "ordem": 1,
+          "titulo": "Entender diferença RISC vs CISC",
+          "descricao": "RISC (Reduced Instruction Set Computer): poucas instruções simples, execução rápida, hardware mais simples. CISC (Complex Instruction Set Computer): muitas instruções complexas, uma instrução faz muito, hardware mais complexo. RISC é mais comum hoje (ARM, MIPS).",
+          "situacao": "Base para entender arquiteturas de processadores."
+        },
+        {
+          "id": "tecnico-ti-1.6-passo-2",
+          "ordem": 2,
+          "titulo": "Identificar aplicações",
+          "descricao": "RISC: smartphones (ARM), tablets, servidores modernos, dispositivos embarcados. CISC: PCs Intel/AMD (x86/x64), servidores legados. RISC é mais eficiente em energia, CISC tem mais compatibilidade.",
+          "situacao": "Importante para escolher hardware adequado."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "tecnico-ti-1.6-exemplo-1",
+          "titulo": "Comparação RISC vs CISC",
+          "descricao": "Vantagens e desvantagens de cada arquitetura.",
+          "codigo": "RISC (Reduced Instruction Set):\n✓ Instruções simples\n✓ Execução rápida\n✓ Hardware simples\n✓ Baixo consumo\n✓ Pipeline eficiente\n✗ Mais instruções para tarefa complexa\n\nCISC (Complex Instruction Set):\n✓ Instruções poderosas\n✓ Menos instruções por tarefa\n✓ Compatibilidade\n✗ Hardware complexo\n✗ Maior consumo\n✗ Execução mais lenta\n\nEXEMPLOS:\nRISC: ARM (smartphones), MIPS\nCISC: x86 (Intel/AMD PCs)",
+          "explicacao": "RISC prioriza simplicidade e velocidade. CISC prioriza poder por instrução. RISC domina dispositivos móveis e modernos."
+        }
+      ]
+    },
+    {
+      "id": "tecnico-ti-2.1",
+      "numero": "2.1",
+      "titulo": "Fundamentos de Lógica de Programação",
+      "descricao": "Algoritmos, estruturação de código, pseudocódigo, fluxogramas, boas práticas.",
+      "subtopicos": [],
+      "passoAPasso": [
+        {
+          "id": "tecnico-ti-2.1-passo-1",
+          "ordem": 1,
+          "titulo": "Entender o conceito de algoritmo",
+          "descricao": "Algoritmo é sequência lógica e finita de passos para resolver um problema. Deve ser: claro, preciso, finito, eficiente. Exemplo: receita de bolo é um algoritmo. Em programação, algoritmos são implementados em código.",
+          "situacao": "Base fundamental para programação."
+        },
+        {
+          "id": "tecnico-ti-2.1-passo-2",
+          "ordem": 2,
+          "titulo": "Usar estruturas de controle",
+          "descricao": "Estruturas básicas: sequência (execução linear), seleção (if/else - decisão), repetição (for/while - loops). Essas três estruturas são suficientes para resolver qualquer problema computacional (teorema de Böhm-Jacopini).",
+          "situacao": "Essencial para criar lógica de programas."
+        },
+        {
+          "id": "tecnico-ti-2.1-passo-3",
+          "ordem": 3,
+          "titulo": "Representar algoritmos",
+          "descricao": "Pseudocódigo: linguagem natural estruturada. Fluxograma: diagrama com símbolos (início/fim, processo, decisão, entrada/saída). Código: implementação em linguagem de programação. Escolha a representação conforme a necessidade.",
+          "situacao": "Importante para planejar antes de programar."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "tecnico-ti-2.1-exemplo-1",
+          "titulo": "Exemplo de Algoritmo em Pseudocódigo",
+          "descricao": "Como escrever um algoritmo simples.",
+          "codigo": "ALGORITMO: Calcular média de duas notas\n\nINÍCIO\n  LEIA nota1\n  LEIA nota2\n  media = (nota1 + nota2) / 2\n  SE media >= 7 ENTÃO\n    ESCREVA \"Aprovado\"\n  SENÃO\n    ESCREVA \"Reprovado\"\n  FIM SE\nFIM",
+          "explicacao": "Pseudocódigo usa linguagem natural estruturada, facilitando o entendimento antes de implementar em código real."
+        }
+      ]
+    },
+    {
+      "id": "tecnico-ti-2.2",
+      "numero": "2.2",
+      "titulo": "Tipos de Dados e Operadores",
+      "descricao": "Tipos de dados (inteiro, real, string, booleano), operadores aritméticos, lógicos, relacionais.",
+      "subtopicos": [],
+      "passoAPasso": [
+        {
+          "id": "tecnico-ti-2.2-passo-1",
+          "ordem": 1,
+          "titulo": "Identificar tipos de dados básicos",
+          "descricao": "Inteiro (int): números inteiros (1, -5, 100). Real/float: números decimais (3.14, -2.5). String: texto ('Olá', '123'). Booleano (bool): verdadeiro/falso (true, false). Cada tipo tem operações específicas.",
+          "situacao": "Base para trabalhar com dados em programação."
+        },
+        {
+          "id": "tecnico-ti-2.2-passo-2",
+          "ordem": 2,
+          "titulo": "Usar operadores aritméticos",
+          "descricao": "Operadores: + (soma), - (subtração), * (multiplicação), / (divisão), % (módulo/resto), ** ou ^ (potência). Exemplo: 10 + 5 = 15, 10 / 3 = 3.33, 10 % 3 = 1 (resto).",
+          "situacao": "Essencial para cálculos em programas."
+        },
+        {
+          "id": "tecnico-ti-2.2-passo-3",
+          "ordem": 3,
+          "titulo": "Aplicar operadores lógicos e relacionais",
+          "descricao": "Relacionais: == (igual), != (diferente), < > <= >= (comparações). Lógicos: && ou AND (e), || ou OR (ou), ! ou NOT (não). Exemplo: (idade >= 18) && (temCNH == true).",
+          "situacao": "Necessário para condições e decisões."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "tecnico-ti-2.2-exemplo-1",
+          "titulo": "Exemplos de Tipos e Operadores",
+          "descricao": "Como usar tipos e operadores.",
+          "codigo": "TIPOS:\nint idade = 25\nfloat preco = 19.99\nstring nome = \"João\"\nbool ativo = true\n\nOPERADORES ARITMÉTICOS:\n10 + 5 = 15\n10 - 3 = 7\n10 * 2 = 20\n10 / 3 = 3.33\n10 % 3 = 1 (resto)\n2 ** 3 = 8 (potência)\n\nOPERADORES RELACIONAIS:\n5 == 5 → true\n5 != 3 → true\n5 > 3 → true\n5 < 10 → true\n\nOPERADORES LÓGICOS:\n(5 > 3) && (2 < 4) → true\n(5 > 10) || (2 < 4) → true\n!(5 > 10) → true",
+          "explicacao": "Tipos definem que tipo de dado pode ser armazenado. Operadores permitem manipular e comparar esses dados."
+        }
+      ]
+    },
+    {
+      "id": "tecnico-ti-2.3",
+      "numero": "2.3",
+      "titulo": "Manipulação de Arquivos",
+      "descricao": "Leitura e escrita de arquivos, operações com texto, tratamento de dados em arquivos.",
+      "subtopicos": [],
+      "passoAPasso": [
+        {
+          "id": "tecnico-ti-2.3-passo-1",
+          "ordem": 1,
+          "titulo": "Abrir e fechar arquivos",
+          "descricao": "Sempre abra arquivo antes de usar. Modos: leitura (r), escrita (w), anexar (a), leitura+escrita (r+). Sempre feche arquivo após uso para liberar recursos. Use try/finally ou 'with' para garantir fechamento.",
+          "situacao": "Base para trabalhar com arquivos."
+        },
+        {
+          "id": "tecnico-ti-2.3-passo-2",
+          "ordem": 2,
+          "titulo": "Ler e escrever dados",
+          "descricao": "Leitura: read() (tudo), readline() (uma linha), readlines() (todas linhas). Escrita: write() (texto), writelines() (múltiplas linhas). Para texto: use modo texto. Para binário: use modo binário (rb, wb).",
+          "situacao": "Essencial para processar arquivos."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "tecnico-ti-2.3-exemplo-1",
+          "titulo": "Exemplo Python - Manipulação de Arquivos",
+          "descricao": "Como ler e escrever arquivos em Python.",
+          "codigo": "# Ler arquivo\nwith open('dados.txt', 'r') as arquivo:\n    conteudo = arquivo.read()\n    # ou\n    linha = arquivo.readline()\n    # ou\n    linhas = arquivo.readlines()\n\n# Escrever arquivo\nwith open('saida.txt', 'w') as arquivo:\n    arquivo.write('Texto')\n    arquivo.writelines(['linha1\\n', 'linha2'])\n\n# Anexar\nwith open('log.txt', 'a') as arquivo:\n    arquivo.write('Nova entrada\\n')",
+          "explicacao": "Use 'with' para garantir fechamento automático. 'r' para ler, 'w' para escrever (sobrescreve), 'a' para anexar."
+        }
+      ]
+    },
+    {
+      "id": "tecnico-ti-2.4",
+      "numero": "2.4",
+      "titulo": "Programação Orientada a Objetos",
+      "descricao": "Classes, objetos, herança, polimorfismo, encapsulamento, abstração, interfaces.",
+      "subtopicos": [],
+      "passoAPasso": [
+        {
+          "id": "tecnico-ti-2.4-passo-1",
+          "ordem": 1,
+          "titulo": "Entender classes e objetos",
+          "descricao": "Classe é um molde/template (ex: 'Carro'). Objeto é instância da classe (ex: 'meuCarro', 'seuCarro'). Classe define atributos (propriedades) e métodos (ações). Objeto tem valores específicos para esses atributos.",
+          "situacao": "Base fundamental da OOP."
+        },
+        {
+          "id": "tecnico-ti-2.4-passo-2",
+          "ordem": 2,
+          "titulo": "Aplicar os pilares da OOP",
+          "descricao": "Encapsulamento: esconder detalhes internos, expor apenas interface. Herança: classe filha herda de classe pai. Polimorfismo: mesmo método, comportamentos diferentes. Abstração: focar no essencial, ignorar detalhes.",
+          "situacao": "Essencial para programação orientada a objetos."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "tecnico-ti-2.4-exemplo-1",
+          "titulo": "Exemplo de Classe e Objeto",
+          "descricao": "Como criar classes e objetos.",
+          "codigo": "CLASSE (molde):\nclass Carro {\n  String marca;\n  String modelo;\n  int ano;\n  \n  void acelerar() {\n    // código\n  }\n}\n\nOBJETOS (instâncias):\nCarro meuCarro = new Carro();\nmeuCarro.marca = \"Toyota\";\nmeuCarro.modelo = \"Corolla\";\nmeuCarro.ano = 2020;\n\nCarro seuCarro = new Carro();\nseuCarro.marca = \"Honda\";\nseuCarro.modelo = \"Civic\";\nseuCarro.ano = 2021;",
+          "explicacao": "Classe é o template. Objetos são instâncias específicas da classe, cada uma com seus próprios valores de atributos."
+        }
+      ]
+    },
+    {
+      "id": "tecnico-ti-2.5",
+      "numero": "2.5",
+      "titulo": "Linguagem Python",
+      "descricao": "Sintaxe Python, estruturas de controle, funções, módulos, bibliotecas principais.",
+      "subtopicos": [],
+      "passoAPasso": [
+        {
+          "id": "tecnico-ti-2.5-passo-1",
+          "ordem": 1,
+          "titulo": "Dominar sintaxe básica do Python",
+          "descricao": "Python usa indentação (espaços/tabs) para blocos, não chaves. Variáveis não precisam declaração de tipo. Comentários: # para linha única. Print: print('texto'). Input: nome = input('Digite: ').",
+          "situacao": "Base para programar em Python."
+        },
+        {
+          "id": "tecnico-ti-2.5-passo-2",
+          "ordem": 2,
+          "titulo": "Usar estruturas de controle",
+          "descricao": "If/elif/else: condições. For: loops com range ou iteráveis. While: loops condicionais. Funções: def nome_funcao():. Listas: [1, 2, 3]. Dicionários: {'chave': 'valor'}.",
+          "situacao": "Essencial para criar lógica em Python."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "tecnico-ti-2.5-exemplo-1",
+          "titulo": "Exemplo de Código Python",
+          "descricao": "Sintaxe básica do Python.",
+          "codigo": "# Variáveis\nnome = \"João\"\nidade = 25\n\n# Condição\nif idade >= 18:\n    print(\"Maior de idade\")\nelse:\n    print(\"Menor de idade\")\n\n# Loop\nfor i in range(5):\n    print(i)  # 0, 1, 2, 3, 4\n\n# Função\ndef somar(a, b):\n    return a + b\n\nresultado = somar(3, 5)  # 8\n\n# Lista\nnumeros = [1, 2, 3, 4, 5]",
+          "explicacao": "Python tem sintaxe simples e legível. Indentação define blocos. Não precisa ponto e vírgula. Tipagem é dinâmica."
+        }
+      ]
+    },
+    {
+      "id": "tecnico-ti-3.1",
+      "numero": "3.1",
+      "titulo": "Desenvolvimento Web (HTML, CSS, JavaScript)",
+      "descricao": "HTML5 para estrutura, CSS3 para estilo, JavaScript para interatividade e DOM.",
+      "subtopicos": [],
+      "passoAPasso": [
+        {
+          "id": "tecnico-ti-3.1-passo-1",
+          "ordem": 1,
+          "titulo": "Estruturar página com HTML",
+          "descricao": "HTML define estrutura: <html>, <head>, <body>, <header>, <nav>, <main>, <footer>. Use tags semânticas HTML5. Atributos: id, class, src, href. Estrutura básica: DOCTYPE, html, head (meta, title), body (conteúdo).",
+          "situacao": "Base para qualquer página web."
+        },
+        {
+          "id": "tecnico-ti-3.1-passo-2",
+          "ordem": 2,
+          "titulo": "Estilizar com CSS",
+          "descricao": "CSS define aparência: seletores (elemento, classe, id), propriedades (color, font-size, margin, padding), valores. Use classes para reutilização. CSS pode ser inline, interno (<style>) ou externo (<link>).",
+          "situacao": "Essencial para design visual."
+        },
+        {
+          "id": "tecnico-ti-3.1-passo-3",
+          "ordem": 3,
+          "titulo": "Adicionar interatividade com JavaScript",
+          "descricao": "JavaScript adiciona comportamento: eventos (click, load), manipulação DOM (getElementById, querySelector), funções, variáveis. Use para: validar formulários, animações, requisições AJAX, interações dinâmicas.",
+          "situacao": "Necessário para páginas interativas."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "tecnico-ti-3.1-exemplo-1",
+          "titulo": "Exemplo de HTML Básico",
+          "descricao": "Estrutura básica de uma página HTML.",
+          "codigo": "<!DOCTYPE html>\n<html>\n<head>\n    <meta charset=\"UTF-8\">\n    <title>Minha Página</title>\n    <link rel=\"stylesheet\" href=\"style.css\">\n</head>\n<body>\n    <header>\n        <h1>Título</h1>\n    </header>\n    <main>\n        <p>Conteúdo da página</p>\n        <button id=\"btn\">Clique</button>\n    </main>\n    <script src=\"script.js\"></script>\n</body>\n</html>",
+          "explicacao": "HTML estrutura o conteúdo. Use tags semânticas para melhor organização e acessibilidade."
+        },
+        {
+          "id": "tecnico-ti-3.1-exemplo-2",
+          "titulo": "Exemplo de CSS e JavaScript",
+          "descricao": "Como estilizar e adicionar interatividade.",
+          "codigo": "CSS (style.css):\n.button {\n    background-color: blue;\n    color: white;\n    padding: 10px;\n    border: none;\n}\n\nJavaScript (script.js):\ndocument.getElementById('btn')\n    .addEventListener('click', function() {\n        alert('Botão clicado!');\n    });",
+          "explicacao": "CSS estiliza elementos. JavaScript adiciona comportamento através de eventos e manipulação do DOM."
+        }
+      ]
+    },
+    {
+      "id": "tecnico-ti-3.2",
+      "numero": "3.2",
+      "titulo": "Estruturação de Layouts",
+      "descricao": "Flexbox, CSS Grid, responsividade, layouts modernos, design responsivo.",
+      "subtopicos": [],
+      "passoAPasso": [
+        {
+          "id": "tecnico-ti-3.2-passo-1",
+          "ordem": 1,
+          "titulo": "Usar Flexbox para layouts",
+          "descricao": "Flexbox organiza itens em linha ou coluna. Container: display: flex. Propriedades: flex-direction (row/column), justify-content (alinhamento horizontal), align-items (alinhamento vertical), flex-wrap (quebra de linha).",
+          "situacao": "Essencial para layouts modernos e responsivos."
+        },
+        {
+          "id": "tecnico-ti-3.2-passo-2",
+          "ordem": 2,
+          "titulo": "Aplicar CSS Grid",
+          "descricao": "Grid cria layouts em grade bidimensional. Container: display: grid. Defina: grid-template-columns (colunas), grid-template-rows (linhas), gap (espaçamento). Itens: grid-column, grid-row (posicionamento).",
+          "situacao": "Ideal para layouts complexos em duas dimensões."
+        },
+        {
+          "id": "tecnico-ti-3.2-passo-3",
+          "ordem": 3,
+          "titulo": "Criar design responsivo",
+          "descricao": "Use media queries (@media) para diferentes tamanhos de tela. Viewport meta tag: <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">. Unidades relativas: %, em, rem, vw, vh. Teste em diferentes dispositivos.",
+          "situacao": "Crítico para sites funcionarem em mobile."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "tecnico-ti-3.2-exemplo-1",
+          "titulo": "Exemplo de Flexbox",
+          "descricao": "Como criar layout com Flexbox.",
+          "codigo": ".container {\n    display: flex;\n    flex-direction: row;\n    justify-content: center;\n    align-items: center;\n    gap: 20px;\n}\n\n.item {\n    flex: 1; /* cresce igualmente */\n}\n\n/* Responsivo */\n@media (max-width: 768px) {\n    .container {\n        flex-direction: column;\n    }\n}",
+          "explicacao": "Flexbox facilita alinhamento e distribuição de espaço. justify-content alinha no eixo principal, align-items no eixo cruzado."
+        },
+        {
+          "id": "tecnico-ti-3.2-exemplo-2",
+          "titulo": "Exemplo de CSS Grid",
+          "descricao": "Como criar layout em grade.",
+          "codigo": ".container {\n    display: grid;\n    grid-template-columns: 1fr 2fr 1fr;\n    grid-template-rows: auto;\n    gap: 20px;\n}\n\n.item1 {\n    grid-column: 1 / 3; /* ocupa 2 colunas */\n}\n\n/* Responsivo */\n@media (max-width: 768px) {\n    .container {\n        grid-template-columns: 1fr;\n    }\n}",
+          "explicacao": "Grid permite layouts complexos em duas dimensões. fr é unidade flexível que divide espaço disponível."
+        }
+      ]
+    },
+    {
+      "id": "tecnico-ti-3.3",
+      "numero": "3.3",
+      "titulo": "Formulários Web",
+      "descricao": "Entrada de dados, validação de formulários, tipos de inputs, envio de dados.",
+      "subtopicos": [],
+      "passoAPasso": [
+        {
+          "id": "tecnico-ti-3.3-passo-1",
+          "ordem": 1,
+          "titulo": "Criar estrutura de formulário",
+          "descricao": "Use <form> com action (URL destino) e method (GET/POST). Inputs: text, email, password, number, date, checkbox, radio, select, textarea. Use <label> para acessibilidade. Atributo name identifica campo.",
+          "situacao": "Base para coletar dados do usuário."
+        },
+        {
+          "id": "tecnico-ti-3.3-passo-2",
+          "ordem": 2,
+          "titulo": "Validar formulários",
+          "descricao": "Validação HTML5: required (obrigatório), type=\"email\" (formato email), pattern (regex), min/max (valores). Validação JavaScript: verificar antes de enviar. Validação servidor: sempre validar no backend também.",
+          "situacao": "Crítico para segurança e qualidade de dados."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "tecnico-ti-3.3-exemplo-1",
+          "titulo": "Exemplo de Formulário HTML",
+          "descricao": "Formulário completo com validação.",
+          "codigo": "<form action=\"/enviar\" method=\"POST\">\n    <label for=\"nome\">Nome:</label>\n    <input type=\"text\" id=\"nome\" name=\"nome\" required>\n    \n    <label for=\"email\">Email:</label>\n    <input type=\"email\" id=\"email\" name=\"email\" required>\n    \n    <label for=\"idade\">Idade:</label>\n    <input type=\"number\" id=\"idade\" name=\"idade\" min=\"18\" max=\"100\">\n    \n    <label for=\"senha\">Senha:</label>\n    <input type=\"password\" id=\"senha\" name=\"senha\" required minlength=\"8\">\n    \n    <button type=\"submit\">Enviar</button>\n</form>",
+          "explicacao": "Atributos HTML5 validam automaticamente. required torna campo obrigatório. type=\"email\" valida formato. min/max limita valores numéricos."
+        }
+      ]
+    },
+    {
+      "id": "tecnico-ti-3.4",
+      "numero": "3.4",
+      "titulo": "Frameworks Web",
+      "descricao": "Bootstrap, Tailwind CSS, frameworks para estrutura e estilo de páginas.",
+      "subtopicos": [],
+      "passoAPasso": [
+        {
+          "id": "tecnico-ti-3.4-passo-1",
+          "ordem": 1,
+          "titulo": "Usar Bootstrap",
+          "descricao": "Bootstrap fornece classes CSS prontas. Inclua via CDN: <link> para CSS, <script> para JS. Use classes: container, row, col, btn, card, navbar. Sistema de grid 12 colunas. Componentes prontos: botões, formulários, modais.",
+          "situacao": "Rápido para criar interfaces profissionais."
+        },
+        {
+          "id": "tecnico-ti-3.4-passo-2",
+          "ordem": 2,
+          "titulo": "Aplicar Tailwind CSS",
+          "descricao": "Tailwind é framework utilitário: classes pequenas e específicas. Exemplo: bg-blue-500 (fundo azul), p-4 (padding), flex (display flex). Mais controle, menos classes pré-definidas. Use via CDN ou instalação npm.",
+          "situacao": "Ideal para design customizado rápido."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "tecnico-ti-3.4-exemplo-1",
+          "titulo": "Exemplo Bootstrap vs Tailwind",
+          "descricao": "Diferença entre os frameworks.",
+          "codigo": "BOOTSTRAP (componentes prontos):\n<button class=\"btn btn-primary\">\n    Clique\n</button>\n\n<div class=\"container\">\n    <div class=\"row\">\n        <div class=\"col-md-6\">Coluna</div>\n    </div>\n</div>\n\nTAILWIND (utilitário):\n<button class=\"bg-blue-500 text-white px-4 py-2 rounded\">\n    Clique\n</button>\n\n<div class=\"container mx-auto\">\n    <div class=\"flex\">\n        <div class=\"w-1/2\">Coluna</div>\n    </div>\n</div>",
+          "explicacao": "Bootstrap oferece componentes completos. Tailwind oferece utilitários para construir componentes customizados. Escolha conforme necessidade."
+        }
+      ]
+    },
+    {
+      "id": "tecnico-ti-4.1",
+      "numero": "4.1",
+      "titulo": "Orientação a Objetos Avançada",
+      "descricao": "Padrões de design, SOLID, princípios de OOP, modelagem de sistemas.",
+      "subtopicos": [],
+      "passoAPasso": [
+        {
+          "id": "tecnico-ti-4.1-passo-1",
+          "ordem": 1,
+          "titulo": "Aplicar princípios SOLID",
+          "descricao": "SOLID: S (Single Responsibility - uma classe, uma responsabilidade), O (Open/Closed - aberto para extensão, fechado para modificação), L (Liskov Substitution - subtipos substituíveis), I (Interface Segregation - interfaces específicas), D (Dependency Inversion - depender de abstrações).",
+          "situacao": "Base para código limpo e manutenível."
+        },
+        {
+          "id": "tecnico-ti-4.1-passo-2",
+          "ordem": 2,
+          "titulo": "Usar padrões de design",
+          "descricao": "Padrões comuns: Singleton (uma instância), Factory (criar objetos), Observer (notificações), Strategy (algoritmos intercambiáveis), MVC (separação de responsabilidades). Padrões resolvem problemas recorrentes de design.",
+          "situacao": "Essencial para arquitetura de software."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "tecnico-ti-4.1-exemplo-1",
+          "titulo": "Exemplo de Princípio SOLID",
+          "descricao": "Single Responsibility Principle.",
+          "codigo": "RUIM (múltiplas responsabilidades):\nclass Usuario {\n    void salvar() { }\n    void enviarEmail() { }\n    void validar() { }\n    void calcularImposto() { }\n}\n\nBOM (responsabilidade única):\nclass Usuario {\n    void salvar() { }\n}\n\nclass EmailService {\n    void enviarEmail() { }\n}\n\nclass Validador {\n    void validar() { }\n}",
+          "explicacao": "Cada classe deve ter uma única responsabilidade. Isso facilita manutenção, teste e reutilização."
+        }
+      ]
+    },
+    {
+      "id": "tecnico-ti-4.2",
+      "numero": "4.2",
+      "titulo": "Plataformas para Desenvolvimento Web",
+      "descricao": "Node.js, PHP, Python/Django, Java, plataformas e servidores web.",
+      "subtopicos": [],
+      "passoAPasso": [
+        {
+          "id": "tecnico-ti-4.2-passo-1",
+          "ordem": 1,
+          "titulo": "Escolher plataforma adequada",
+          "descricao": "Node.js: JavaScript no servidor, assíncrono, bom para APIs. PHP: popular, fácil, muitos hosts. Python/Django: rápido desenvolvimento, bom para dados. Java: robusto, enterprise. Escolha conforme projeto e equipe.",
+          "situacao": "Base para desenvolvimento backend."
+        },
+        {
+          "id": "tecnico-ti-4.2-passo-2",
+          "ordem": 2,
+          "titulo": "Configurar servidor web",
+          "descricao": "Servidores: Apache, Nginx, IIS. Configure: porta (80 HTTP, 443 HTTPS), virtual hosts, SSL/TLS. Use servidor de aplicação (Tomcat para Java, PM2 para Node.js) ou servidor integrado para desenvolvimento.",
+          "situacao": "Necessário para hospedar aplicações."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "tecnico-ti-4.2-exemplo-1",
+          "titulo": "Exemplo Node.js - Servidor Simples",
+          "descricao": "Como criar servidor web com Node.js.",
+          "codigo": "const http = require('http');\n\nconst server = http.createServer((req, res) => {\n    res.writeHead(200, {'Content-Type': 'text/html'});\n    res.end('<h1>Olá Mundo!</h1>');\n});\n\nserver.listen(3000, () => {\n    console.log('Servidor rodando na porta 3000');\n});\n\n// Com Express (framework):\nconst express = require('express');\nconst app = express();\n\napp.get('/', (req, res) => {\n    res.send('Olá Mundo!');\n});\n\napp.listen(3000);",
+          "explicacao": "Node.js permite criar servidores web com JavaScript. Use módulo http nativo ou frameworks como Express para facilitar."
+        }
+      ]
+    },
+    {
+      "id": "tecnico-ti-4.3",
+      "numero": "4.3",
+      "titulo": "Aplicações Dinâmicas para Web",
+      "descricao": "Processamento no servidor, renderização de views, comunicação cliente-servidor.",
+      "subtopicos": [],
+      "passoAPasso": [
+        {
+          "id": "tecnico-ti-4.3-passo-1",
+          "ordem": 1,
+          "titulo": "Processar dados no servidor",
+          "descricao": "Servidor recebe requisição, processa (acessa banco, faz cálculos), gera resposta (HTML, JSON, XML). Vantagens: segurança (lógica no servidor), compatibilidade (não depende do cliente).",
+          "situacao": "Base para aplicações web dinâmicas."
+        },
+        {
+          "id": "tecnico-ti-4.3-passo-2",
+          "ordem": 2,
+          "titulo": "Renderizar views dinamicamente",
+          "descricao": "Views são templates com variáveis. Servidor substitui variáveis por dados e envia HTML final. Exemplo: template 'Olá {{nome}}' + dados {nome: 'João'} = 'Olá João'. Use engines: EJS, Handlebars, Pug.",
+          "situacao": "Essencial para páginas dinâmicas."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "tecnico-ti-4.3-exemplo-1",
+          "titulo": "Exemplo de Aplicação Dinâmica",
+          "descricao": "Como servidor processa e renderiza.",
+          "codigo": "SERVIDOR (Node.js + Express):\napp.get('/usuario/:id', (req, res) => {\n    const id = req.params.id;\n    const usuario = buscarUsuario(id);\n    res.render('usuario', { usuario });\n});\n\nTEMPLATE (EJS):\n<h1>Bem-vindo, <%= usuario.nome %>!</h1>\n<p>Email: <%= usuario.email %></p>\n\nRESULTADO HTML:\n<h1>Bem-vindo, João!</h1>\n<p>Email: joao@email.com</p>",
+          "explicacao": "Servidor busca dados, passa para template, template renderiza HTML com dados inseridos, servidor envia HTML final ao cliente."
+        }
+      ]
+    },
+    {
+      "id": "tecnico-ti-4.4",
+      "numero": "4.4",
+      "titulo": "Engenharia de Software Básica",
+      "descricao": "Conceitos, fases do desenvolvimento, ciclo de vida do software, modelos.",
+      "subtopicos": [],
+      "passoAPasso": [
+        {
+          "id": "tecnico-ti-4.4-passo-1",
+          "ordem": 1,
+          "titulo": "Entender ciclo de vida do software",
+          "descricao": "Fases: requisitos (o que fazer), análise (entender problema), design (como fazer), implementação (codificar), teste (verificar), manutenção (corrigir/evoluir). Ciclo se repete em iterações.",
+          "situacao": "Base para desenvolvimento organizado."
+        },
+        {
+          "id": "tecnico-ti-4.4-passo-2",
+          "ordem": 2,
+          "titulo": "Aplicar modelos de processo",
+          "descricao": "Waterfall: sequencial, fases completas. Iterativo: ciclos repetidos. Ágil: iterações curtas, adaptável. Escolha modelo conforme projeto: waterfall para projetos bem definidos, ágil para projetos que mudam.",
+          "situacao": "Importante para gerenciar desenvolvimento."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "tecnico-ti-4.4-exemplo-1",
+          "titulo": "Exemplo de Ciclo de Vida",
+          "descricao": "Fases do desenvolvimento.",
+          "codigo": "CICLO DE VIDA:\n\n1. REQUISITOS\n   - O que o sistema deve fazer?\n   - Documentar necessidades\n\n2. ANÁLISE\n   - Entender problema\n   - Modelar sistema\n\n3. DESIGN\n   - Arquitetura\n   - Interfaces\n   - Banco de dados\n\n4. IMPLEMENTAÇÃO\n   - Codificar\n   - Seguir design\n\n5. TESTE\n   - Verificar funcionamento\n   - Corrigir erros\n\n6. MANUTENÇÃO\n   - Corrigir bugs\n   - Adicionar features\n   - Melhorar performance",
+          "explicacao": "Ciclo de vida organiza desenvolvimento em fases. Cada fase tem entregas específicas. Processo pode ser iterativo ou sequencial."
+        }
+      ]
+    },
+    {
+      "id": "tecnico-ti-4.5",
+      "numero": "4.5",
+      "titulo": "Processos de Desenvolvimento",
+      "descricao": "Waterfall, iterativo, ágil, V-Model, escolha do processo apropriado.",
+      "subtopicos": [],
+      "passoAPasso": [
+        {
+          "id": "tecnico-ti-4.5-passo-1",
+          "ordem": 1,
+          "titulo": "Entender modelo Waterfall",
+          "descricao": "Waterfall (cascata): fases sequenciais, uma após outra. Vantagens: bem documentado, previsível. Desvantagens: pouco flexível, mudanças difíceis. Use para projetos com requisitos bem definidos e estáveis.",
+          "situacao": "Base para entender processos tradicionais."
+        },
+        {
+          "id": "tecnico-ti-4.5-passo-2",
+          "ordem": 2,
+          "titulo": "Aplicar modelo ágil",
+          "descricao": "Ágil: iterações curtas (sprints), adaptável a mudanças, entrega contínua de valor. Metodologias: Scrum, XP, Kanban. Vantagens: flexível, feedback rápido. Use para projetos que mudam frequentemente.",
+          "situacao": "Essencial para desenvolvimento moderno."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "tecnico-ti-4.5-exemplo-1",
+          "titulo": "Comparação de Modelos",
+          "descricao": "Diferenças entre Waterfall e Ágil.",
+          "codigo": "WATERFALL (sequencial):\nRequisitos → Design → Código → Teste → Deploy\n\n✓ Previsível\n✓ Bem documentado\n✗ Pouco flexível\n✗ Mudanças difíceis\n\nÁGIL (iterativo):\nSprint 1: Requisitos + Design + Código + Teste\nSprint 2: Requisitos + Design + Código + Teste\n...\n\n✓ Flexível\n✓ Adaptável\n✓ Feedback rápido\n✗ Requer disciplina\n\nESCOLHA:\nWaterfall: projetos estáveis, bem definidos\nÁgil: projetos que mudam, inovação",
+          "explicacao": "Waterfall é linear e sequencial. Ágil é iterativo e adaptável. Escolha conforme características do projeto."
+        }
+      ]
+    },
+    {
+      "id": "tecnico-ti-4.6",
+      "numero": "4.6",
+      "titulo": "Engenharia de Requisitos",
+      "descricao": "Levantamento de requisitos, análise, especificação, rastreabilidade de requisitos.",
+      "subtopicos": [],
+      "passoAPasso": [
+        {
+          "id": "tecnico-ti-4.6-passo-1",
+          "ordem": 1,
+          "titulo": "Levantar requisitos",
+          "descricao": "Técnicas: entrevistas, questionários, observação, workshops. Tipos: funcionais (o que sistema faz), não-funcionais (qualidade: performance, segurança). Documente claramente: descrição, prioridade, origem.",
+          "situacao": "Base para definir o que construir."
+        },
+        {
+          "id": "tecnico-ti-4.6-passo-2",
+          "ordem": 2,
+          "titulo": "Especificar e rastrear requisitos",
+          "descricao": "Especificação: documento claro e completo. Use formato padrão: ID, título, descrição, critérios de aceite. Rastreabilidade: ligue requisitos a código, testes, documentação. Facilita mudanças e manutenção.",
+          "situacao": "Essencial para gerenciar mudanças."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "tecnico-ti-4.6-exemplo-1",
+          "titulo": "Exemplo de Especificação de Requisito",
+          "descricao": "Como documentar requisitos.",
+          "codigo": "REQ-001: Login de Usuário\n\nTipo: Funcional\nPrioridade: Alta\nOrigem: Cliente\n\nDescrição:\nO sistema deve permitir que usuários façam login usando email e senha.\n\nCritérios de Aceite:\n✓ Usuário pode inserir email e senha\n✓ Sistema valida credenciais\n✓ Usuário é redirecionado após login\n✓ Mensagem de erro se credenciais inválidas\n\nRastreabilidade:\n- Código: AuthController.java\n- Teste: LoginTest.java\n- Documentação: Manual do Usuário",
+          "explicacao": "Requisitos bem documentados facilitam desenvolvimento, teste e manutenção. Rastreabilidade liga requisito a implementação."
+        }
+      ]
+    },
+    {
+      "id": "tecnico-ti-4.7",
+      "numero": "4.7",
+      "titulo": "Mapeamento Objeto-Relacional (ORM)",
+      "descricao": "Conceitos de ORM, frameworks ORM, mapeamento de classes para tabelas.",
+      "subtopicos": [],
+      "passoAPasso": [
+        {
+          "id": "tecnico-ti-4.7-passo-1",
+          "ordem": 1,
+          "titulo": "Entender conceito de ORM",
+          "descricao": "ORM (Object-Relational Mapping) mapeia objetos (classes) para tabelas (banco relacional). Permite trabalhar com objetos ao invés de SQL direto. Vantagens: menos código SQL, mais produtivo. Desvantagens: pode ser mais lento que SQL otimizado.",
+          "situacao": "Base para usar frameworks ORM."
+        },
+        {
+          "id": "tecnico-ti-4.7-passo-2",
+          "ordem": 2,
+          "titulo": "Usar frameworks ORM",
+          "descricao": "Frameworks: Hibernate (Java), Entity Framework (.NET), Sequelize (Node.js), Django ORM (Python), Eloquent (PHP). Configure conexão, defina modelos (classes), use métodos para CRUD. ORM gera SQL automaticamente.",
+          "situacao": "Essencial para desenvolvimento rápido."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "tecnico-ti-4.7-exemplo-1",
+          "titulo": "Exemplo de ORM - Sequelize (Node.js)",
+          "descricao": "Como usar ORM para trabalhar com banco.",
+          "codigo": "SEM ORM (SQL direto):\nconst sql = 'SELECT * FROM usuarios WHERE id = ?';\ndb.query(sql, [1], callback);\n\nCOM ORM (Sequelize):\nconst Usuario = sequelize.define('Usuario', {\n    nome: DataTypes.STRING,\n    email: DataTypes.STRING\n});\n\n// Buscar\nUsuario.findByPk(1);\n\n// Criar\nUsuario.create({ nome: 'João', email: 'joao@email.com' });\n\n// Atualizar\nusuario.update({ nome: 'João Silva' });\n\n// Deletar\nusuario.destroy();",
+          "explicacao": "ORM abstrai SQL, permitindo trabalhar com objetos. Código fica mais legível e menos propenso a erros SQL."
+        }
+      ]
+    },
+    {
+      "id": "tecnico-ti-4.8",
+      "numero": "4.8",
+      "titulo": "Frameworks MVC",
+      "descricao": "Padrão Model-View-Controller, frameworks populares (Laravel, Django, Spring).",
+      "subtopicos": [],
+      "passoAPasso": [
+        {
+          "id": "tecnico-ti-4.8-passo-1",
+          "ordem": 1,
+          "titulo": "Entender padrão MVC",
+          "descricao": "MVC separa em 3 partes: Model (dados, lógica de negócio), View (interface, apresentação), Controller (coordena, recebe input, chama model/view). Separação facilita manutenção e teste.",
+          "situacao": "Base para arquitetura de aplicações web."
+        },
+        {
+          "id": "tecnico-ti-4.8-passo-2",
+          "ordem": 2,
+          "titulo": "Usar frameworks MVC",
+          "descricao": "Frameworks: Laravel (PHP), Django (Python), Spring (Java), Ruby on Rails (Ruby), ASP.NET MVC (.NET). Eles fornecem estrutura, rotas, ORM, autenticação. Aprenda um framework bem para aplicar conceitos em outros.",
+          "situacao": "Essencial para desenvolvimento profissional."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "tecnico-ti-4.8-exemplo-1",
+          "titulo": "Exemplo de MVC",
+          "descricao": "Como MVC separa responsabilidades.",
+          "codigo": "MODEL (dados):\nclass Usuario {\n    static buscarPorId(id) {\n        return db.query('SELECT * FROM usuarios WHERE id = ?', [id]);\n    }\n}\n\nVIEW (interface):\n<h1>Perfil do Usuário</h1>\n<p>Nome: <%= usuario.nome %></p>\n\nCONTROLLER (coordena):\napp.get('/usuario/:id', (req, res) => {\n    const usuario = Usuario.buscarPorId(req.params.id);\n    res.render('usuario', { usuario });\n});\n\nFLUXO:\nRequest → Controller → Model → Controller → View → Response",
+          "explicacao": "Controller recebe requisição, chama Model para buscar dados, passa dados para View, View renderiza resposta. Separação clara de responsabilidades."
+        }
+      ]
+    },
+    {
+      "id": "tecnico-ti-4.9",
+      "numero": "4.9",
+      "titulo": "Implantação de Sistemas",
+      "descricao": "Deploy, servidores de produção, migração de dados, planos de rollback.",
+      "subtopicos": [],
+      "passoAPasso": [
+        {
+          "id": "tecnico-ti-4.9-passo-1",
+          "ordem": 1,
+          "titulo": "Preparar ambiente de produção",
+          "descricao": "Servidor: escolha (cloud AWS/Azure/GCP, VPS, servidor próprio). Configure: SO, servidor web (Nginx/Apache), banco de dados, SSL/TLS, firewall. Ambiente deve ser igual ao de desenvolvimento (ou próximo).",
+          "situacao": "Base para deploy seguro."
+        },
+        {
+          "id": "tecnico-ti-4.9-passo-2",
+          "ordem": 2,
+          "titulo": "Fazer deploy e migração",
+          "descricao": "Deploy: copie código, instale dependências, configure variáveis de ambiente, execute migrações de banco. Migração de dados: exporte de origem, importe em destino, valide integridade. Sempre faça backup antes.",
+          "situacao": "Crítico para colocar sistema no ar."
+        },
+        {
+          "id": "tecnico-ti-4.9-passo-3",
+          "ordem": 3,
+          "titulo": "Ter plano de rollback",
+          "descricao": "Rollback: voltar versão anterior se algo der errado. Mantenha versões anteriores, backup de banco, script de rollback. Teste rollback antes de precisar. Monitore sistema após deploy.",
+          "situacao": "Essencial para minimizar riscos."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "tecnico-ti-4.9-exemplo-1",
+          "titulo": "Exemplo de Processo de Deploy",
+          "descricao": "Passos para fazer deploy.",
+          "codigo": "PROCESSO DE DEPLOY:\n\n1. PREPARAÇÃO\n   - Backup do banco atual\n   - Backup do código atual\n   - Testar em ambiente de staging\n\n2. DEPLOY\n   git pull origin main\n   npm install\n   npm run build\n   npm run migrate\n   pm2 restart app\n\n3. VALIDAÇÃO\n   - Testar funcionalidades principais\n   - Verificar logs\n   - Monitorar performance\n\n4. ROLLBACK (se necessário)\n   git checkout versao_anterior\n   npm run migrate:rollback\n   pm2 restart app",
+          "explicacao": "Deploy deve ser processo controlado com backup, teste e plano de rollback. Automatize o que for possível."
+        }
+      ]
+    },
+    {
+      "id": "tecnico-ti-4.10",
+      "numero": "4.10",
+      "titulo": "Metodologias Ágeis",
+      "descricao": "Scrum, Extreme Programming (XP), Kanban, Daily standups, sprints.",
+      "subtopicos": [],
+      "passoAPasso": [
+        {
+          "id": "tecnico-ti-4.10-passo-1",
+          "ordem": 1,
+          "titulo": "Aplicar Scrum",
+          "descricao": "Scrum: sprints (iterações de 1-4 semanas), Product Owner (define prioridades), Scrum Master (facilita), time de desenvolvimento. Cerimônias: Sprint Planning, Daily Standup, Sprint Review, Retrospectiva.",
+          "situacao": "Base para desenvolvimento ágil estruturado."
+        },
+        {
+          "id": "tecnico-ti-4.10-passo-2",
+          "ordem": 2,
+          "titulo": "Usar Kanban",
+          "descricao": "Kanban: visualiza trabalho em colunas (To Do, Doing, Done). Limite de trabalho em progresso (WIP). Foco em fluxo contínuo. Mais flexível que Scrum, sem sprints fixos.",
+          "situacao": "Ideal para trabalho contínuo e manutenção."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "tecnico-ti-4.10-exemplo-1",
+          "titulo": "Exemplo de Sprint Scrum",
+          "descricao": "Como funciona um sprint.",
+          "codigo": "SPRINT (2 semanas):\n\nSPRINT PLANNING:\n- Escolher itens do backlog\n- Estimar esforço\n- Definir objetivo do sprint\n\nDAILY STANDUP (diário, 15min):\n- O que fiz ontem?\n- O que farei hoje?\n- Algum impedimento?\n\nSPRINT REVIEW:\n- Demonstrar o que foi feito\n- Feedback do cliente\n\nRETROSPECTIVA:\n- O que funcionou bem?\n- O que melhorar?\n- Ações para próximo sprint",
+          "explicacao": "Scrum organiza trabalho em sprints curtos com entregas frequentes. Daily standup mantém time alinhado. Retrospectiva melhora continuamente."
+        }
+      ]
+    },
+    {
+      "id": "tecnico-ti-4.11",
+      "numero": "4.11",
+      "titulo": "Teste de Software",
+      "descricao": "Testes unitários, integração, sistema, aceitação, automação de testes.",
+      "subtopicos": [],
+      "passoAPasso": [
+        {
+          "id": "tecnico-ti-4.11-passo-1",
+          "ordem": 1,
+          "titulo": "Escrever testes unitários",
+          "descricao": "Teste unitário: testa função/método isoladamente. Use frameworks: JUnit (Java), Jest (JavaScript), pytest (Python). Padrão AAA: Arrange (preparar), Act (executar), Assert (verificar). Cobertura: teste caminhos principais e casos extremos.",
+          "situacao": "Base para garantir qualidade de código."
+        },
+        {
+          "id": "tecnico-ti-4.11-passo-2",
+          "ordem": 2,
+          "titulo": "Aplicar testes de integração e sistema",
+          "descricao": "Teste de integração: testa interação entre componentes. Teste de sistema: testa sistema completo. Teste de aceitação: valida requisitos do usuário. Automatize testes repetitivos.",
+          "situacao": "Essencial para validar sistema completo."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "tecnico-ti-4.11-exemplo-1",
+          "titulo": "Exemplo de Teste Unitário - Jest",
+          "descricao": "Como escrever teste unitário.",
+          "codigo": "// função a testar\nfunction somar(a, b) {\n    return a + b;\n}\n\n// teste\ndescribe('somar', () => {\n    test('deve somar dois números', () => {\n        // Arrange\n        const a = 2;\n        const b = 3;\n        \n        // Act\n        const resultado = somar(a, b);\n        \n        // Assert\n        expect(resultado).toBe(5);\n    });\n    \n    test('deve somar números negativos', () => {\n        expect(somar(-2, -3)).toBe(-5);\n    });\n});",
+          "explicacao": "Teste unitário verifica se função funciona corretamente. Padrão AAA organiza teste. Teste casos normais e extremos."
+        }
+      ]
+    },
+    {
+      "id": "tecnico-ti-4.12",
+      "numero": "4.12",
+      "titulo": "Documentação de Software",
+      "descricao": "Documentação de requisitos, código, arquitetura, manuais do usuário.",
+      "subtopicos": [],
+      "passoAPasso": [
+        {
+          "id": "tecnico-ti-4.12-passo-1",
+          "ordem": 1,
+          "titulo": "Documentar código",
+          "descricao": "Comentários: explique 'por quê', não 'o quê'. JSDoc/JavaDoc: documente funções, parâmetros, retornos. Nomes descritivos são melhor que comentários. Mantenha documentação atualizada.",
+          "situacao": "Base para código legível e manutenível."
+        },
+        {
+          "id": "tecnico-ti-4.12-passo-2",
+          "ordem": 2,
+          "titulo": "Criar documentação de arquitetura e usuário",
+          "descricao": "Arquitetura: diagramas, decisões técnicas, estrutura. Manual do usuário: como usar sistema, passo a passo, screenshots. README: instalação, configuração, uso básico. Mantenha simples e atualizado.",
+          "situacao": "Essencial para onboarding e manutenção."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "tecnico-ti-4.12-exemplo-1",
+          "titulo": "Exemplo de Documentação de Código",
+          "descricao": "Como documentar funções.",
+          "codigo": "/**\n * Calcula o desconto baseado no valor e tipo de cliente\n * @param {number} valor - Valor da compra\n * @param {string} tipoCliente - Tipo: 'VIP', 'Regular', 'Novo'\n * @returns {number} Valor do desconto calculado\n * @throws {Error} Se tipoCliente for inválido\n */\nfunction calcularDesconto(valor, tipoCliente) {\n    if (!['VIP', 'Regular', 'Novo'].includes(tipoCliente)) {\n        throw new Error('Tipo de cliente inválido');\n    }\n    \n    const descontos = {\n        'VIP': 0.15,\n        'Regular': 0.05,\n        'Novo': 0.10\n    };\n    \n    return valor * descontos[tipoCliente];\n}",
+          "explicacao": "JSDoc documenta parâmetros, retorno e exceções. Facilita uso da função e gera documentação automática."
+        }
+      ]
+    },
+    {
+      "id": "tecnico-ti-4.13",
+      "numero": "4.13",
+      "titulo": "APIs REST",
+      "descricao": "Desenvolvimento e consumo de APIs REST, HTTP methods, status codes, autenticação.",
+      "subtopicos": [],
+      "passoAPasso": [
+        {
+          "id": "tecnico-ti-4.13-passo-1",
+          "ordem": 1,
+          "titulo": "Usar métodos HTTP corretamente",
+          "descricao": "GET: buscar dados (não modifica). POST: criar recurso. PUT: atualizar completo. PATCH: atualizar parcial. DELETE: remover. Use métodos semânticos: GET /usuarios (lista), GET /usuarios/1 (busca), POST /usuarios (cria).",
+          "situacao": "Base para APIs RESTful."
+        },
+        {
+          "id": "tecnico-ti-4.13-passo-2",
+          "ordem": 2,
+          "titulo": "Aplicar status codes HTTP",
+          "descricao": "200 OK (sucesso), 201 Created (criado), 400 Bad Request (erro cliente), 401 Unauthorized (não autenticado), 403 Forbidden (sem permissão), 404 Not Found (não encontrado), 500 Server Error (erro servidor). Use corretamente.",
+          "situacao": "Essencial para comunicação clara."
+        },
+        {
+          "id": "tecnico-ti-4.13-passo-3",
+          "ordem": 3,
+          "titulo": "Implementar autenticação",
+          "descricao": "Métodos: Basic Auth (usuário/senha), Token (JWT), OAuth. Use HTTPS sempre. Token no header Authorization: 'Bearer token'. Valide token em cada requisição protegida.",
+          "situacao": "Crítico para segurança."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "tecnico-ti-4.13-exemplo-1",
+          "titulo": "Exemplo de API REST",
+          "descricao": "Como criar endpoints RESTful.",
+          "codigo": "GET /api/usuarios\n→ Retorna lista de usuários\nStatus: 200 OK\n\nGET /api/usuarios/1\n→ Retorna usuário com id 1\nStatus: 200 OK (ou 404 se não existir)\n\nPOST /api/usuarios\nBody: { \"nome\": \"João\", \"email\": \"joao@email.com\" }\n→ Cria novo usuário\nStatus: 201 Created\n\nPUT /api/usuarios/1\nBody: { \"nome\": \"João Silva\" }\n→ Atualiza usuário 1\nStatus: 200 OK\n\nDELETE /api/usuarios/1\n→ Remove usuário 1\nStatus: 200 OK (ou 204 No Content)",
+          "explicacao": "REST usa métodos HTTP para operações CRUD. URLs são recursos, não ações. Status codes indicam resultado da operação."
+        }
+      ]
+    },
+    {
+      "id": "tecnico-ti-4.14",
+      "numero": "4.14",
+      "titulo": "Controle de Versão Git",
+      "descricao": "Git, GitHub, GitLab, branching, merging, pull requests, workflows.",
+      "subtopicos": [],
+      "passoAPasso": [
+        {
+          "id": "tecnico-ti-4.14-passo-1",
+          "ordem": 1,
+          "titulo": "Inicializar repositório Git",
+          "descricao": "git init: cria repositório local. git clone URL: clona repositório remoto. git status: verifica status dos arquivos. git add .: adiciona arquivos ao staging. git commit -m 'mensagem': salva alterações.",
+          "situacao": "Base para usar Git."
+        },
+        {
+          "id": "tecnico-ti-4.14-passo-2",
+          "ordem": 2,
+          "titulo": "Trabalhar com branches",
+          "descricao": "git branch: lista branches. git branch nome: cria branch. git checkout nome: muda para branch. git merge nome: mescla branch. git push: envia para remoto. git pull: baixa do remoto.",
+          "situacao": "Essencial para trabalho colaborativo."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "tecnico-ti-4.14-exemplo-1",
+          "titulo": "Exemplos de Comandos Git",
+          "descricao": "Comandos Git essenciais.",
+          "codigo": "# Inicializar\ngit init\n\n# Adicionar arquivos\ngit add .\ngit commit -m \"Primeiro commit\"\n\n# Criar e mudar branch\ngit branch feature-nova\ngit checkout feature-nova\n\n# Fazer alterações e commitar\ngit add .\ngit commit -m \"Adiciona nova feature\"\n\n# Voltar para main e mesclar\ngit checkout main\ngit merge feature-nova\n\n# Enviar para remoto\ngit push origin main",
+          "explicacao": "Git permite versionar código, trabalhar em branches separadas e colaborar. Comandos básicos cobrem a maioria das necessidades."
+        }
+      ]
+    },
+    {
+      "id": "tecnico-ti-4.15",
+      "numero": "4.15",
+      "titulo": "DevOps (CI/CD)",
+      "descricao": "Integração contínua (CI), entrega contínua (CD), automação de testes e deploy.",
+      "subtopicos": [],
+      "passoAPasso": [
+        {
+          "id": "tecnico-ti-4.15-passo-1",
+          "ordem": 1,
+          "titulo": "Implementar CI (Continuous Integration)",
+          "descricao": "CI: integra código automaticamente. Ao fazer commit, sistema: baixa código, instala dependências, executa testes, verifica qualidade. Se tudo passar, código é integrado. Use: GitHub Actions, Jenkins, GitLab CI.",
+          "situacao": "Base para integração automática."
+        },
+        {
+          "id": "tecnico-ti-4.15-passo-2",
+          "ordem": 2,
+          "titulo": "Aplicar CD (Continuous Deployment)",
+          "descricao": "CD: deploy automático após CI passar. Pipeline: código → testes → build → deploy. Automatize tudo: testes, build, deploy. Reduz erros manuais, acelera entrega.",
+          "situacao": "Essencial para entrega rápida e confiável."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "tecnico-ti-4.15-exemplo-1",
+          "titulo": "Exemplo de Pipeline CI/CD",
+          "descricao": "Como configurar pipeline.",
+          "codigo": "PIPELINE CI/CD:\n\n1. TRIGGER\n   git push → inicia pipeline\n\n2. BUILD\n   npm install\n   npm run build\n\n3. TEST\n   npm run test\n   npm run lint\n\n4. DEPLOY (se testes passarem)\n   npm run deploy\n   ou\n   docker build\n   docker push\n   kubectl apply\n\nEXEMPLO GitHub Actions:\nname: CI/CD\non: [push]\njobs:\n  build:\n    runs-on: ubuntu-latest\n    steps:\n      - uses: actions/checkout@v2\n      - run: npm install\n      - run: npm test\n      - run: npm run deploy",
+          "explicacao": "Pipeline automatiza processo completo: ao fazer commit, código é testado e deployado automaticamente se tudo passar. Reduz erros e acelera entrega."
+        }
+      ]
+    },
+    {
+      "id": "tecnico-ti-5.1",
+      "numero": "5.1",
+      "titulo": "Gerenciamento de Banco de Dados",
+      "descricao": "SGBD, tipos de bancos de dados, instalação, configuração, backup e recovery.",
+      "subtopicos": [],
+      "passoAPasso": [
+        {
+          "id": "tecnico-ti-5.1-passo-1",
+          "ordem": 1,
+          "titulo": "Entender SGBD e tipos de bancos",
+          "descricao": "SGBD (Sistema Gerenciador de Banco de Dados) é software que gerencia bancos: MySQL, PostgreSQL, SQL Server, Oracle. Tipos: relacional (tabelas), NoSQL (documentos, chave-valor), orientado a objetos. Escolha conforme necessidade.",
+          "situacao": "Base para trabalhar com bancos de dados."
+        },
+        {
+          "id": "tecnico-ti-5.1-passo-2",
+          "ordem": 2,
+          "titulo": "Realizar backup e recovery",
+          "descricao": "Backup: cópia de segurança dos dados. Tipos: completo, incremental, diferencial. Recovery: restaurar dados de backup. Faça backups regulares. Teste restauração periodicamente. Mantenha backups em locais seguros.",
+          "situacao": "Crítico para proteção de dados."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "tecnico-ti-5.1-exemplo-1",
+          "titulo": "Exemplo de Backup SQL",
+          "descricao": "Como fazer backup de banco de dados.",
+          "codigo": "BACKUP MySQL:\nmysqldump -u usuario -p nome_banco > backup.sql\n\nRESTAURAR:\nmysql -u usuario -p nome_banco < backup.sql\n\nBACKUP PostgreSQL:\npg_dump -U usuario nome_banco > backup.sql\n\nRESTAURAR:\npsql -U usuario nome_banco < backup.sql\n\nBACKUP SQL Server:\nBACKUP DATABASE nome_banco\nTO DISK = 'C:\\backup.bak'",
+          "explicacao": "Cada SGBD tem comandos específicos para backup e restore. Sempre teste a restauração para garantir que o backup está funcionando."
+        }
+      ]
+    },
+    {
+      "id": "tecnico-ti-5.2",
+      "numero": "5.2",
+      "titulo": "Conceitos de Integridade",
+      "descricao": "Integridade referencial, chaves primárias e estrangeiras, restrições.",
+      "subtopicos": [],
+      "passoAPasso": [
+        {
+          "id": "tecnico-ti-5.2-passo-1",
+          "ordem": 1,
+          "titulo": "Usar chaves primárias",
+          "descricao": "Chave primária (PK) identifica unicamente cada linha: não pode ser NULL, não pode repetir. Exemplo: id INT PRIMARY KEY. Uma tabela tem uma PK. Use para garantir unicidade.",
+          "situacao": "Base para integridade de dados."
+        },
+        {
+          "id": "tecnico-ti-5.2-passo-2",
+          "ordem": 2,
+          "titulo": "Aplicar chaves estrangeiras",
+          "descricao": "Chave estrangeira (FK) referencia PK de outra tabela. Garante integridade referencial: não permite inserir valor que não existe na tabela referenciada. Exemplo: usuario_id INT REFERENCES usuarios(id).",
+          "situacao": "Essencial para relacionar tabelas corretamente."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "tecnico-ti-5.2-exemplo-1",
+          "titulo": "Exemplo de Chaves Primárias e Estrangeiras",
+          "descricao": "Como usar chaves para integridade.",
+          "codigo": "TABELA usuarios:\nCREATE TABLE usuarios (\n    id INT PRIMARY KEY,\n    nome VARCHAR(100)\n);\n\nTABELA pedidos:\nCREATE TABLE pedidos (\n    id INT PRIMARY KEY,\n    usuario_id INT,\n    valor DECIMAL(10,2),\n    FOREIGN KEY (usuario_id)\n        REFERENCES usuarios(id)\n);\n\nINTEGRIDADE:\n✓ Inserir pedido com usuario_id existente\n✗ Inserir pedido com usuario_id inexistente\n✗ Deletar usuario que tem pedidos",
+          "explicacao": "Chave primária identifica unicamente. Chave estrangeira garante que referências sejam válidas, mantendo integridade referencial."
+        }
+      ]
+    },
+    {
+      "id": "tecnico-ti-5.3",
+      "numero": "5.3",
+      "titulo": "Modelo Entidade-Relacionamento",
+      "descricao": "Modelagem conceitual e lógica, diagramas ER, relacionamentos.",
+      "subtopicos": [],
+      "passoAPasso": [
+        {
+          "id": "tecnico-ti-5.3-passo-1",
+          "ordem": 1,
+          "titulo": "Identificar entidades e atributos",
+          "descricao": "Entidade: objeto do mundo real (Cliente, Produto, Pedido). Atributo: propriedade da entidade (nome, preço, data). Represente entidades como retângulos, atributos como elipses. Chave primária sublinhada.",
+          "situacao": "Base para modelagem de banco de dados."
+        },
+        {
+          "id": "tecnico-ti-5.3-passo-2",
+          "ordem": 2,
+          "titulo": "Definir relacionamentos",
+          "descricao": "Relacionamentos: 1:1 (um para um), 1:N (um para muitos), N:N (muitos para muitos). Exemplo: Cliente 1:N Pedido (um cliente faz muitos pedidos). Represente como losangos no diagrama ER.",
+          "situacao": "Essencial para modelar relações entre dados."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "tecnico-ti-5.3-exemplo-1",
+          "titulo": "Exemplo de Diagrama ER",
+          "descricao": "Como modelar relacionamentos.",
+          "codigo": "ENTIDADES:\n[Cliente]\n  - id (PK)\n  - nome\n  - email\n\n[Pedido]\n  - id (PK)\n  - data\n  - valor\n  - cliente_id (FK)\n\nRELACIONAMENTO:\nCliente ----<faz>---- Pedido\n(1 cliente faz N pedidos)\n\nNOTAÇÃO:\n1:1 = um para um\n1:N = um para muitos\nN:N = muitos para muitos",
+          "explicacao": "Diagrama ER visualiza estrutura do banco. Entidades são objetos, relacionamentos mostram como se conectam. 1:N é o mais comum."
+        }
+      ]
+    },
+    {
+      "id": "tecnico-ti-5.4",
+      "numero": "5.4",
+      "titulo": "Projeto de Banco de Dados",
+      "descricao": "Normalização, formas normais, otimização, índices, desempenho.",
+      "subtopicos": [],
+      "passoAPasso": [
+        {
+          "id": "tecnico-ti-5.4-passo-1",
+          "ordem": 1,
+          "titulo": "Aplicar normalização",
+          "descricao": "Normalização reduz redundância. 1FN: cada coluna tem valor atômico (não listas). 2FN: depende completamente da PK. 3FN: não depende de não-chave. Normalize até 3FN geralmente. Desnormalize se performance exigir.",
+          "situacao": "Base para banco bem estruturado."
+        },
+        {
+          "id": "tecnico-ti-5.4-passo-2",
+          "ordem": 2,
+          "titulo": "Otimizar com índices",
+          "descricao": "Índice acelera buscas. Crie em colunas usadas em WHERE, JOIN, ORDER BY. Não crie demais (lentidão em INSERT/UPDATE). Monitore queries lentas, adicione índices conforme necessário.",
+          "situacao": "Essencial para performance."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "tecnico-ti-5.4-exemplo-1",
+          "titulo": "Exemplo de Normalização",
+          "descricao": "Como normalizar tabela.",
+          "codigo": "ANTES (não normalizado):\npedidos:\nid | cliente | produto1 | produto2 | produto3\n1  | João    | Caneta   | Lápis    | NULL\n\nDEPOIS (normalizado):\npedidos:\nid | cliente_id\n1  | 1\n\nitens_pedido:\nid | pedido_id | produto_id | quantidade\n1  | 1         | 1          | 1\n2  | 1         | 2          | 1\n\nÍNDICES:\nCREATE INDEX idx_cliente ON pedidos(cliente_id);\nCREATE INDEX idx_pedido ON itens_pedido(pedido_id);",
+          "explicacao": "Normalização elimina redundância e facilita manutenção. Índices aceleram buscas em colunas frequentemente consultadas."
+        }
+      ]
+    },
+    {
+      "id": "tecnico-ti-5.7",
+      "numero": "5.7",
+      "titulo": "Funções Agregadas",
+      "descricao": "COUNT, SUM, AVG, MAX, MIN, aplicações e uso correto.",
+      "subtopicos": [],
+      "passoAPasso": [
+        {
+          "id": "tecnico-ti-5.7-passo-1",
+          "ordem": 1,
+          "titulo": "Entender o conceito de funções agregadas",
+          "descricao": "Funções agregadas realizam cálculos em um conjunto de linhas e retornam um único valor. As principais são: COUNT (conta registros), SUM (soma valores), AVG (média), MAX (valor máximo), MIN (valor mínimo). Elas ignoram valores NULL, exceto COUNT(*).",
+          "situacao": "Base para fazer análises e estatísticas em bancos de dados."
+        },
+        {
+          "id": "tecnico-ti-5.7-passo-2",
+          "ordem": 2,
+          "titulo": "Usar COUNT para contar registros",
+          "descricao": "COUNT(*) conta todas as linhas, incluindo NULL. COUNT(coluna) conta apenas linhas não-nulas da coluna. Exemplo: COUNT(*) retorna total de registros, COUNT(email) retorna quantos têm email preenchido.",
+          "situacao": "Essencial para contar registros em consultas."
+        },
+        {
+          "id": "tecnico-ti-5.7-passo-3",
+          "ordem": 3,
+          "titulo": "Aplicar SUM, AVG, MAX e MIN",
+          "descricao": "SUM: soma valores numéricos. AVG: calcula média. MAX: retorna maior valor. MIN: retorna menor valor. Todas funcionam apenas com valores numéricos (exceto MAX/MIN que também funcionam com datas e textos).",
+          "situacao": "Necessário para cálculos estatísticos e análises de dados."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "tecnico-ti-5.7-exemplo-1",
+          "titulo": "Exemplos de Funções Agregadas",
+          "descricao": "Como usar cada função agregada.",
+          "codigo": "-- Contar total de usuários\nSELECT COUNT(*) as total_usuarios\nFROM usuarios;\n\n-- Soma de salários\nSELECT SUM(salario) as total_salarios\nFROM funcionarios;\n\n-- Média de idades\nSELECT AVG(idade) as media_idade\nFROM usuarios;\n\n-- Maior e menor salário\nSELECT MAX(salario) as maior_salario,\n       MIN(salario) as menor_salario\nFROM funcionarios;",
+          "explicacao": "COUNT conta registros, SUM soma valores, AVG calcula média, MAX e MIN retornam valores extremos. Essas funções são fundamentais para análises estatísticas."
+        },
+        {
+          "id": "tecnico-ti-5.7-exemplo-2",
+          "titulo": "Diferença entre COUNT(*) e COUNT(coluna)",
+          "descricao": "Quando usar cada variação do COUNT.",
+          "codigo": "Tabela usuarios:\nid | nome | email\n1  | João | joao@email.com\n2  | Maria| NULL\n3  | Pedro| pedro@email.com\n\n-- COUNT(*) conta todas as linhas\nSELECT COUNT(*) FROM usuarios;\nResultado: 3\n\n-- COUNT(email) conta apenas emails não-nulos\nSELECT COUNT(email) FROM usuarios;\nResultado: 2\n\n-- COUNT(DISTINCT email) conta emails únicos\nSELECT COUNT(DISTINCT email) FROM usuarios;\nResultado: 2",
+          "explicacao": "COUNT(*) sempre conta todas as linhas. COUNT(coluna) ignora valores NULL. COUNT(DISTINCT coluna) conta valores únicos, ignorando duplicatas."
+        }
+      ]
+    },
+    {
+      "id": "tecnico-ti-5.8",
+      "numero": "5.8",
+      "titulo": "Agrupamento (GROUP BY)",
+      "descricao": "Agrupamento de dados, GROUP BY, HAVING, análise de grupos.",
+      "subtopicos": [],
+      "passoAPasso": [
+        {
+          "id": "tecnico-ti-5.8-passo-1",
+          "ordem": 1,
+          "titulo": "Entender o conceito de agrupamento",
+          "descricao": "GROUP BY agrupa linhas que têm o mesmo valor em uma ou mais colunas. É usado com funções agregadas para fazer cálculos por grupo. Exemplo: agrupar vendas por vendedor para calcular total de cada vendedor.",
+          "situacao": "Fundamental para análises por categoria ou grupo."
+        },
+        {
+          "id": "tecnico-ti-5.8-passo-2",
+          "ordem": 2,
+          "titulo": "Usar GROUP BY com funções agregadas",
+          "descricao": "Quando usar GROUP BY, todas as colunas no SELECT devem estar no GROUP BY ou ser funções agregadas. Exemplo: SELECT cidade, COUNT(*) FROM usuarios GROUP BY cidade. Isso conta usuários por cidade.",
+          "situacao": "Essencial para fazer estatísticas por grupos."
+        },
+        {
+          "id": "tecnico-ti-5.8-passo-3",
+          "ordem": 3,
+          "titulo": "Aplicar HAVING para filtrar grupos",
+          "descricao": "HAVING filtra grupos após o agrupamento, enquanto WHERE filtra linhas antes do agrupamento. Use HAVING com funções agregadas. Exemplo: SELECT cidade, COUNT(*) FROM usuarios GROUP BY cidade HAVING COUNT(*) > 10 (cidades com mais de 10 usuários).",
+          "situacao": "Necessário para filtrar resultados de agrupamentos."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "tecnico-ti-5.8-exemplo-1",
+          "titulo": "Exemplo de GROUP BY",
+          "descricao": "Como agrupar dados e calcular totais por grupo.",
+          "codigo": "-- Total de vendas por vendedor\nSELECT vendedor, SUM(valor) as total_vendas\nFROM vendas\nGROUP BY vendedor;\n\n-- Média de salário por departamento\nSELECT departamento, AVG(salario) as media_salario\nFROM funcionarios\nGROUP BY departamento;\n\n-- Contar usuários por cidade\nSELECT cidade, COUNT(*) as total_usuarios\nFROM usuarios\nGROUP BY cidade;",
+          "explicacao": "GROUP BY agrupa linhas por valores iguais e permite calcular estatísticas para cada grupo. Muito útil para relatórios e análises."
+        },
+        {
+          "id": "tecnico-ti-5.8-exemplo-2",
+          "titulo": "Exemplo de HAVING",
+          "descricao": "Como filtrar grupos com HAVING.",
+          "codigo": "-- Vendedores com mais de R$ 10.000 em vendas\nSELECT vendedor, SUM(valor) as total\nFROM vendas\nGROUP BY vendedor\nHAVING SUM(valor) > 10000;\n\n-- Departamentos com média salarial acima de R$ 5.000\nSELECT departamento, AVG(salario) as media\nFROM funcionarios\nGROUP BY departamento\nHAVING AVG(salario) > 5000;\n\n-- Diferença: WHERE vs HAVING\n-- WHERE filtra ANTES do agrupamento\n-- HAVING filtra DEPOIS do agrupamento",
+          "explicacao": "HAVING é usado para filtrar grupos baseado em funções agregadas. WHERE não pode usar funções agregadas, por isso usamos HAVING após GROUP BY."
+        }
+      ]
+    },
+    {
+      "id": "tecnico-ti-5.9",
+      "numero": "5.9",
+      "titulo": "Ordenação de Resultados",
+      "descricao": "ORDER BY, ASC, DESC, ordenação por múltiplos campos.",
+      "subtopicos": [],
+      "passoAPasso": [
+        {
+          "id": "tecnico-ti-5.9-passo-1",
+          "ordem": 1,
+          "titulo": "Usar ORDER BY para ordenar",
+          "descricao": "ORDER BY ordena resultados: ASC (crescente, padrão), DESC (decrescente). Sintaxe: SELECT * FROM tabela ORDER BY coluna ASC. Use sempre no final da consulta.",
+          "situacao": "Essencial para apresentar dados ordenados."
+        },
+        {
+          "id": "tecnico-ti-5.9-passo-2",
+          "ordem": 2,
+          "titulo": "Ordenar por múltiplos campos",
+          "descricao": "Ordene por várias colunas: ORDER BY coluna1 ASC, coluna2 DESC. Primeiro ordena por coluna1, depois por coluna2 (quando coluna1 tem valores iguais).",
+          "situacao": "Útil para ordenações complexas."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "tecnico-ti-5.9-exemplo-1",
+          "titulo": "Exemplos de ORDER BY",
+          "descricao": "Como ordenar resultados.",
+          "codigo": "-- Ordenar por nome (crescente)\nSELECT nome, idade\nFROM usuarios\nORDER BY nome ASC;\n\n-- Ordenar por idade (decrescente)\nSELECT nome, idade\nFROM usuarios\nORDER BY idade DESC;\n\n-- Ordenar por múltiplos campos\nSELECT nome, departamento, salario\nFROM funcionarios\nORDER BY departamento ASC, salario DESC;\n\n-- Primeiro por departamento (A-Z)\n-- Depois por salário (maior-menor)",
+          "explicacao": "ORDER BY organiza resultados. ASC é crescente (padrão), DESC é decrescente. Múltiplos campos ordenam sequencialmente."
+        }
+      ]
+    },
+    {
+      "id": "tecnico-ti-5.11",
+      "numero": "5.11",
+      "titulo": "União e Intersecção",
+      "descricao": "UNION, UNION ALL, INTERSECT, operações com conjuntos de resultados.",
+      "subtopicos": [],
+      "passoAPasso": [
+        {
+          "id": "tecnico-ti-5.11-passo-1",
+          "ordem": 1,
+          "titulo": "Usar UNION e UNION ALL",
+          "descricao": "UNION: combina resultados de duas queries, remove duplicatas. UNION ALL: combina sem remover duplicatas (mais rápido). Ambas queries devem ter mesmo número de colunas e tipos compatíveis.",
+          "situacao": "Base para combinar resultados de queries."
+        },
+        {
+          "id": "tecnico-ti-5.11-passo-2",
+          "ordem": 2,
+          "titulo": "Aplicar INTERSECT",
+          "descricao": "INTERSECT: retorna linhas que aparecem em ambas queries (interseção). EXCEPT/MINUS: retorna linhas da primeira query que não estão na segunda (diferença).",
+          "situacao": "Útil para operações de conjunto."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "tecnico-ti-5.11-exemplo-1",
+          "titulo": "Exemplos de UNION e INTERSECT",
+          "descricao": "Como usar operações de conjunto.",
+          "codigo": "-- UNION (remove duplicatas)\nSELECT nome FROM clientes\nUNION\nSELECT nome FROM fornecedores;\n\n-- UNION ALL (mantém duplicatas)\nSELECT nome FROM clientes\nUNION ALL\nSELECT nome FROM fornecedores;\n\n-- INTERSECT (apenas comuns)\nSELECT nome FROM clientes\nINTERSECT\nSELECT nome FROM fornecedores;\n\n-- EXCEPT (apenas na primeira)\nSELECT nome FROM clientes\nEXCEPT\nSELECT nome FROM fornecedores;",
+          "explicacao": "UNION combina resultados. UNION ALL é mais rápido mas mantém duplicatas. INTERSECT retorna apenas valores comuns. EXCEPT retorna apenas valores únicos da primeira query."
+        }
+      ]
+    },
+    {
+      "id": "tecnico-ti-5.12",
+      "numero": "5.12",
+      "titulo": "Subconsultas",
+      "descricao": "Subconsultas aninhadas, subconsultas correlacionadas, IN, EXISTS.",
+      "subtopicos": [],
+      "passoAPasso": [
+        {
+          "id": "tecnico-ti-5.12-passo-1",
+          "ordem": 1,
+          "titulo": "Usar subconsultas simples",
+          "descricao": "Subconsulta é query dentro de outra query. Use em WHERE: WHERE coluna IN (SELECT ...). Use em SELECT: SELECT (SELECT ...) AS alias. Subconsulta retorna um valor ou lista de valores.",
+          "situacao": "Base para consultas complexas."
+        },
+        {
+          "id": "tecnico-ti-5.12-passo-2",
+          "ordem": 2,
+          "titulo": "Aplicar subconsultas correlacionadas",
+          "descricao": "Subconsulta correlacionada referencia coluna da query externa. Executada para cada linha da query externa. Mais lenta que subconsulta simples, mas necessária em alguns casos.",
+          "situacao": "Essencial para consultas avançadas."
+        },
+        {
+          "id": "tecnico-ti-5.12-passo-3",
+          "ordem": 3,
+          "titulo": "Usar IN e EXISTS",
+          "descricao": "IN: verifica se valor está na lista retornada pela subconsulta. EXISTS: verifica se subconsulta retorna pelo menos uma linha (mais eficiente que IN em muitos casos). NOT IN e NOT EXISTS para negação.",
+          "situacao": "Necessário para filtros complexos."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "tecnico-ti-5.12-exemplo-1",
+          "titulo": "Exemplos de Subconsultas",
+          "descricao": "Como usar subconsultas.",
+          "codigo": "-- Subconsulta com IN\nSELECT nome\nFROM usuarios\nWHERE id IN (\n    SELECT usuario_id\n    FROM pedidos\n    WHERE valor > 100\n);\n\n-- Subconsulta correlacionada\nSELECT nome, (\n    SELECT COUNT(*)\n    FROM pedidos\n    WHERE pedidos.usuario_id = usuarios.id\n) AS total_pedidos\nFROM usuarios;\n\n-- EXISTS (mais eficiente)\nSELECT nome\nFROM usuarios u\nWHERE EXISTS (\n    SELECT 1\n    FROM pedidos p\n    WHERE p.usuario_id = u.id\n    AND p.valor > 100\n);",
+          "explicacao": "Subconsultas permitem consultas complexas. IN verifica se valor está na lista. EXISTS verifica se há resultados. Correlacionadas referenciam query externa."
+        }
+      ]
+    },
+    {
+      "id": "tecnico-ti-6.1",
+      "numero": "6.1",
+      "titulo": "Conceitos Gerais de Redes",
+      "descricao": "Componentes de rede, tipos de rede (LAN, WAN, MAN), topologias.",
+      "subtopicos": [],
+      "passoAPasso": [
+        {
+          "id": "tecnico-ti-6.1-passo-1",
+          "ordem": 1,
+          "titulo": "Identificar tipos de rede",
+          "descricao": "LAN (Local Area Network): rede local, pequena área (casa, escritório). WAN (Wide Area Network): rede ampla, longas distâncias (Internet). MAN (Metropolitan Area Network): rede metropolitana, cidade. Cada tipo tem características e usos específicos.",
+          "situacao": "Base para entender arquitetura de redes."
+        },
+        {
+          "id": "tecnico-ti-6.1-passo-2",
+          "ordem": 2,
+          "titulo": "Reconhecer componentes de rede",
+          "descricao": "Componentes principais: roteador (conecta redes), switch (conecta dispositivos na mesma rede), hub (repetidor simples), modem (converte sinais), cabo de rede (meio físico), access point (WiFi). Cada componente tem função específica.",
+          "situacao": "Essencial para montar e entender redes."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "tecnico-ti-6.1-exemplo-1",
+          "titulo": "Exemplo de Tipos de Rede",
+          "descricao": "Características de cada tipo.",
+          "codigo": "LAN (Local Area Network):\n- Escritório, casa\n- Alcance: até 100m\n- Velocidade: alta\n- Custo: baixo\n\nMAN (Metropolitan Area Network):\n- Cidade inteira\n- Alcance: até 50km\n- Velocidade: média-alta\n\nWAN (Wide Area Network):\n- Países, continentes\n- Alcance: ilimitado\n- Velocidade: variável\n- Internet é uma WAN",
+          "explicacao": "LAN é local, MAN é metropolitana, WAN é ampla. Internet é a maior WAN do mundo."
+        }
+      ]
+    },
+    {
+      "id": "tecnico-ti-6.2",
+      "numero": "6.2",
+      "titulo": "Cabeamento e Conectores",
+      "descricao": "Tipos de cabeamento (par trançado, coaxial, fibra óptica), conectores RJ45.",
+      "subtopicos": [],
+      "passoAPasso": [
+        {
+          "id": "tecnico-ti-6.2-passo-1",
+          "ordem": 1,
+          "titulo": "Identificar tipos de cabo",
+          "descricao": "Par trançado (UTP/STP): mais comum, RJ45, até 100m, categorias (Cat5e, Cat6, Cat7). Coaxial: TV a cabo, menos comum em redes. Fibra óptica: maior velocidade/distância, mais caro, imune a interferência.",
+          "situacao": "Base para escolher cabeamento adequado."
+        },
+        {
+          "id": "tecnico-ti-6.2-passo-2",
+          "ordem": 2,
+          "titulo": "Crimpar cabo RJ45",
+          "descricao": "Padrões: T568A e T568B (use um consistentemente). Ordem: 1-branco/verde, 2-verde, 3-branco/laranja, 4-azul, 5-branco/azul, 6-laranja, 7-branco/marrom, 8-marrom. Use crimpador para conectar. Teste com testador de cabo.",
+          "situacao": "Essencial para fazer cabos de rede."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "tecnico-ti-6.2-exemplo-1",
+          "titulo": "Padrão T568B (mais comum)",
+          "descricao": "Ordem dos fios no conector RJ45.",
+          "codigo": "PADRÃO T568B (vista de frente):\n\n1. Branco/Laranja\n2. Laranja\n3. Branco/Verde\n4. Azul\n5. Branco/Azul\n6. Verde\n7. Branco/Marrom\n8. Marrom\n\nTIPOS DE CABO:\n- Par trançado Cat5e: até 1 Gbps, 100m\n- Par trançado Cat6: até 10 Gbps, 100m\n- Fibra óptica: até 100 Gbps, km\n\nCABO DIRETO:\nMesmo padrão nas duas pontas\n(PC → Switch)\n\nCABO CROSSOVER:\nT568B em uma ponta, T568A na outra\n(PC → PC, antigamente)",
+          "explicacao": "Padrão T568B é o mais usado. Ordem dos fios é crítica para funcionamento. Cabo direto conecta dispositivos diferentes, crossover conecta dispositivos iguais (hoje raro, switches fazem auto-MDIX)."
+        }
+      ]
+    },
+    {
+      "id": "tecnico-ti-6.3",
+      "numero": "6.3",
+      "titulo": "Topologias de Redes",
+      "descricao": "Barramento, estrela, anel, malha, características e aplicações.",
+      "subtopicos": [],
+      "passoAPasso": [
+        {
+          "id": "tecnico-ti-6.3-passo-1",
+          "ordem": 1,
+          "titulo": "Identificar topologia estrela",
+          "descricao": "Estrela: todos dispositivos conectados a um hub/switch central. Vantagens: fácil manutenção, falha de um não afeta outros. Desvantagem: falha do central derruba rede. Mais comum hoje.",
+          "situacao": "Base para entender topologias."
+        },
+        {
+          "id": "tecnico-ti-6.3-passo-2",
+          "ordem": 2,
+          "titulo": "Reconhecer outras topologias",
+          "descricao": "Barramento: todos em um cabo único (obsoleta). Anel: dispositivos em círculo (Token Ring, rara). Malha: cada dispositivo conectado a vários outros (alta redundância, caro). Híbrida: combina topologias.",
+          "situacao": "Importante para escolher arquitetura."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "tecnico-ti-6.3-exemplo-1",
+          "titulo": "Comparação de Topologias",
+          "descricao": "Características de cada topologia.",
+          "codigo": "ESTRELA (mais comum):\n    [PC1]\n      |\n[PC2]--[Switch]--[PC3]\n      |\n    [PC4]\n✓ Fácil manutenção\n✓ Falha isolada\n✗ Depende do central\n\nBARramento (obsoleta):\n[PC1]--[PC2]--[PC3]--[PC4]\n✗ Falha afeta todos\n✗ Difícil diagnóstico\n\nANEL:\n[PC1]→[PC2]→[PC3]→[PC4]→[PC1]\n✓ Ordem definida\n✗ Falha quebra anel\n\nMALHA:\nCada PC conectado a vários\n✓ Alta redundância\n✓ Alta confiabilidade\n✗ Muito caro",
+          "explicacao": "Topologia estrela é padrão atual (switch central). Outras topologias têm usos específicos. Escolha conforme necessidade de confiabilidade e custo."
+        }
+      ]
+    },
+    {
+      "id": "tecnico-ti-6.4",
+      "numero": "6.4",
+      "titulo": "Equipamentos de Rede",
+      "descricao": "Switches, roteadores, hubs, gateways, modems, access points.",
+      "subtopicos": [],
+      "passoAPasso": [
+        {
+          "id": "tecnico-ti-6.4-passo-1",
+          "ordem": 1,
+          "titulo": "Distinguir switch, hub e roteador",
+          "descricao": "Hub: repete sinal para todos (obsoleto, desperdiça banda). Switch: encaminha apenas para destino (mais eficiente, camada 2). Roteador: conecta redes diferentes, roteia entre redes (camada 3).",
+          "situacao": "Base para entender equipamentos."
+        },
+        {
+          "id": "tecnico-ti-6.4-passo-2",
+          "ordem": 2",
+          "titulo": "Usar modems e access points",
+          "descricao": "Modem: converte sinal digital/analógico (ADSL, cabo). Gateway: porta de entrada/saída de rede. Access Point: cria rede WiFi, conecta dispositivos sem fio à rede cabeada.",
+          "situacao": "Essencial para conexão e WiFi."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "tecnico-ti-6.4-exemplo-1",
+          "titulo": "Função de Cada Equipamento",
+          "descricao": "Como cada equipamento funciona.",
+          "codigo": "HUB (obsoleto):\n- Repete para todos\n- Camada 1 (física)\n- Desperdiça banda\n\nSWITCH:\n- Encaminha para destino\n- Camada 2 (enlace)\n- Aprende endereços MAC\n- Eficiente\n\nROTEADOR:\n- Conecta redes diferentes\n- Camada 3 (rede)\n- Roteia por IP\n- NAT (traduz IPs)\n\nMODEM:\n- Converte digital/analógico\n- Conecta à Internet\n\nACCESS POINT:\n- Cria rede WiFi\n- Conecta sem fio\n- Bridge WiFi ↔ Ethernet",
+          "explicacao": "Cada equipamento tem função específica. Switch para rede local, roteador para conectar redes, modem para Internet, access point para WiFi."
+        }
+      ]
+    },
+    {
+      "id": "tecnico-ti-6.5",
+      "numero": "6.5",
+      "titulo": "Modelo OSI e TCP/IP",
+      "descricao": "Camadas OSI, protocolo TCP/IP, funcionamento em camadas, protocolos principais.",
+      "subtopicos": [],
+      "passoAPasso": [
+        {
+          "id": "tecnico-ti-6.5-passo-1",
+          "ordem": 1,
+          "titulo": "Entender modelo OSI (7 camadas)",
+          "descricao": "7. Aplicação (HTTP, FTP, SMTP), 6. Apresentação (formatação), 5. Sessão (sessões), 4. Transporte (TCP, UDP), 3. Rede (IP, roteamento), 2. Enlace (Ethernet, MAC), 1. Física (cabo, sinal).",
+          "situacao": "Base para entender comunicação em rede."
+        },
+        {
+          "id": "tecnico-ti-6.5-passo-2",
+          "ordem": 2,
+          "titulo": "Aplicar modelo TCP/IP (4 camadas)",
+          "descricao": "4. Aplicação (HTTP, FTP, DNS), 3. Transporte (TCP confiável, UDP rápido), 2. Internet (IP, roteamento), 1. Acesso à rede (Ethernet, WiFi). TCP/IP é modelo prático usado na Internet.",
+          "situacao": "Essencial para entender Internet."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "tecnico-ti-6.5-exemplo-1",
+          "titulo": "Modelo OSI vs TCP/IP",
+          "descricao": "Comparação dos modelos.",
+          "codigo": "OSI (7 camadas):\n7. Aplicação    → HTTP, FTP\n6. Apresentação → Formatação\n5. Sessão       → Sessões\n4. Transporte   → TCP, UDP\n3. Rede         → IP\n2. Enlace       → Ethernet\n1. Física       → Cabo\n\nTCP/IP (4 camadas):\n4. Aplicação    → HTTP, FTP, DNS\n3. Transporte   → TCP, UDP\n2. Internet     → IP, ICMP\n1. Acesso        → Ethernet, WiFi\n\nMAPEAMENTO:\nOSI 7,6,5 → TCP/IP Aplicação\nOSI 4     → TCP/IP Transporte\nOSI 3     → TCP/IP Internet\nOSI 2,1   → TCP/IP Acesso",
+          "explicacao": "OSI é modelo teórico (7 camadas). TCP/IP é modelo prático usado na Internet (4 camadas). TCP/IP mapeia múltiplas camadas OSI em uma."
+        }
+      ]
+    },
+    {
+      "id": "tecnico-ti-6.6",
+      "numero": "6.6",
+      "titulo": "Configuração de Servidores",
+      "descricao": "DHCP, DNS, Web, FTP, Firewall, Proxy, instalação e configuração.",
+      "subtopicos": [],
+      "passoAPasso": [
+        {
+          "id": "tecnico-ti-6.6-passo-1",
+          "ordem": 1,
+          "titulo": "Configurar servidor DHCP",
+          "descricao": "DHCP atribui IPs automaticamente. Configure: range de IPs (ex: 192.168.1.100-200), gateway, DNS, máscara. Clientes recebem configuração automaticamente. Facilita gerenciamento de rede.",
+          "situacao": "Base para rede automática."
+        },
+        {
+          "id": "tecnico-ti-6.6-passo-2",
+          "ordem": 2,
+          "titulo": "Configurar servidor DNS",
+          "descricao": "DNS traduz nomes (google.com) para IPs (8.8.8.8). Configure zonas (domínios), registros A (nome→IP), CNAME (alias), MX (email). Use servidores DNS públicos (8.8.8.8, 1.1.1.1) ou próprio.",
+          "situacao": "Essencial para resolução de nomes."
+        },
+        {
+          "id": "tecnico-ti-6.6-passo-3",
+          "ordem": 3,
+          "titulo": "Configurar firewall e proxy",
+          "descricao": "Firewall: bloqueia/permite tráfego por regras (porta, IP, protocolo). Proxy: intermediário, cache, filtro. Configure regras: permitir HTTP (80), HTTPS (443), bloquear portas perigosas.",
+          "situacao": "Crítico para segurança."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "tecnico-ti-6.6-exemplo-1",
+          "titulo": "Exemplo de Configuração DHCP",
+          "descricao": "Como configurar servidor DHCP.",
+          "codigo": "CONFIGURAÇÃO DHCP:\n\nRange de IPs: 192.168.1.100 - 192.168.1.200\nGateway: 192.168.1.1\nDNS: 8.8.8.8, 8.8.4.4\nMáscara: 255.255.255.0\nTempo de lease: 24 horas\n\nCONFIGURAÇÃO DNS:\n\nZona: exemplo.com\nRegistro A: www → 192.168.1.10\nRegistro CNAME: ftp → www\nRegistro MX: mail → 192.168.1.20\n\nFIREWALL:\n✓ Permitir: 80 (HTTP), 443 (HTTPS)\n✗ Bloquear: 22 (SSH público), 3389 (RDP)",
+          "explicacao": "DHCP automatiza configuração de rede. DNS resolve nomes. Firewall protege controlando tráfego. Configure conforme necessidades de segurança."
+        }
+      ]
+    },
+    {
+      "id": "tecnico-ti-6.7",
+      "numero": "6.7",
+      "titulo": "Endereçamento IP e Máscaras",
+      "descricao": "Classes de IP, IPv4, IPv6, máscaras de sub-rede, CIDR.",
+      "subtopicos": [],
+      "passoAPasso": [
+        {
+          "id": "tecnico-ti-6.7-passo-1",
+          "ordem": 1,
+          "titulo": "Entender IPv4 e classes",
+          "descricao": "IPv4: 32 bits, formato xxx.xxx.xxx.xxx. Classes: A (1-126, /8), B (128-191, /16), C (192-223, /24), D (multicast), E (reservado). Hoje usa CIDR (sem classes). IPs privados: 10.x.x.x, 172.16-31.x.x, 192.168.x.x.",
+          "situacao": "Base para endereçamento."
+        },
+        {
+          "id": "tecnico-ti-6.7-passo-2",
+          "ordem": 2,
+          "titulo": "Usar máscaras e CIDR",
+          "descricao": "Máscara define rede/host. /24 = 255.255.255.0 (254 hosts). /16 = 255.255.0.0 (65534 hosts). CIDR: 192.168.1.0/24 significa rede 192.168.1.0 com máscara /24. Calcule hosts: 2^(32-bits_rede) - 2.",
+          "situacao": "Essencial para sub-redes."
+        },
+        {
+          "id": "tecnico-ti-6.7-passo-3",
+          "ordem": 3,
+          "titulo": "Conhecer IPv6",
+          "descricao": "IPv6: 128 bits, formato hexadecimal (2001:0db8::1). Resolve esgotamento IPv4. Notação: :: comprime zeros. Endereços: unicast (um destino), multicast (grupo), anycast (qualquer de grupo).",
+          "situacao": "Importante para futuro."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "tecnico-ti-6.7-exemplo-1",
+          "titulo": "Exemplos de Endereçamento",
+          "descricao": "Como calcular redes e hosts.",
+          "codigo": "IPv4:\n192.168.1.0/24\nRede: 192.168.1.0\nMáscara: 255.255.255.0\nHosts: 192.168.1.1 - 192.168.1.254 (254 hosts)\nBroadcast: 192.168.1.255\n\n10.0.0.0/16\nRede: 10.0.0.0\nMáscara: 255.255.0.0\nHosts: 10.0.0.1 - 10.0.255.254 (65534 hosts)\n\nCIDR:\n/24 = 255.255.255.0 = 254 hosts\n/25 = 255.255.255.128 = 126 hosts\n/26 = 255.255.255.192 = 62 hosts\n\nIPv6:\n2001:0db8:0000:0000:0000:0000:0000:0001\n2001:0db8::1 (forma comprimida)",
+          "explicacao": "Máscara define quantos bits são rede e quantos são host. CIDR simplifica notação. IPv6 resolve limitação de endereços IPv4."
+        }
+      ]
+    },
+    {
+      "id": "tecnico-ti-6.8",
+      "numero": "6.8",
+      "titulo": "Serviços de Rede",
+      "descricao": "LDAP, SNMP, e-mail (SMTP, POP3, IMAP), servidores de aplicação.",
+      "subtopicos": [],
+      "passoAPasso": [
+        {
+          "id": "tecnico-ti-6.8-passo-1",
+          "ordem": 1,
+          "titulo": "Configurar servidor de email",
+          "descricao": "SMTP (porta 25/587): envia emails. POP3 (porta 110/995): baixa emails, remove do servidor. IMAP (porta 143/993): sincroniza emails, mantém no servidor. Configure autenticação, SSL/TLS para segurança.",
+          "situacao": "Base para sistema de email."
+        },
+        {
+          "id": "tecnico-ti-6.8-passo-2",
+          "ordem": 2,
+          "titulo": "Usar LDAP e SNMP",
+          "descricao": "LDAP (porta 389/636): diretório, autenticação centralizada, Active Directory usa LDAP. SNMP (porta 161): monitoramento de rede, coleta informações de dispositivos. Configure conforme necessidade.",
+          "situacao": "Importante para gerenciamento."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "tecnico-ti-6.8-exemplo-1",
+          "titulo": "Protocolos de Email",
+          "descricao": "Como funcionam protocolos de email.",
+          "codigo": "SMTP (Simple Mail Transfer Protocol):\n- Envia emails\n- Porta 25 (sem SSL) ou 587 (TLS)\n- Cliente → Servidor → Servidor → Cliente\n\nPOP3 (Post Office Protocol):\n- Baixa emails do servidor\n- Porta 110 (sem SSL) ou 995 (SSL)\n- Remove emails do servidor após baixar\n- Offline\n\nIMAP (Internet Message Access Protocol):\n- Sincroniza emails\n- Porta 143 (sem SSL) ou 993 (SSL)\n- Mantém emails no servidor\n- Online, múltiplos dispositivos\n\nFLUXO:\nEnviar: Cliente → SMTP → Servidor → SMTP → Destino\nReceber: Servidor → POP3/IMAP → Cliente",
+          "explicacao": "SMTP envia, POP3/IMAP recebem. POP3 baixa e remove, IMAP sincroniza e mantém. Use IMAP para múltiplos dispositivos."
+        }
+      ]
+    },
+    {
+      "id": "tecnico-ti-6.9",
+      "numero": "6.9",
+      "titulo": "Redes Sem Fio",
+      "descricao": "WiFi, padrões (802.11), características, configuração, segurança wireless.",
+      "subtopicos": [],
+      "passoAPasso": [
+        {
+          "id": "tecnico-ti-6.9-passo-1",
+          "ordem": 1,
+          "titulo": "Entender padrões WiFi",
+          "descricao": "802.11n (WiFi 4): 2.4/5 GHz, até 600 Mbps. 802.11ac (WiFi 5): 5 GHz, até 1.3 Gbps. 802.11ax (WiFi 6): 2.4/5/6 GHz, até 9.6 Gbps. Frequências: 2.4 GHz (maior alcance, mais interferência), 5 GHz (mais rápido, menor alcance).",
+          "situacao": "Base para escolher equipamento WiFi."
+        },
+        {
+          "id": "tecnico-ti-6.9-passo-2",
+          "ordem": 2,
+          "titulo": "Configurar segurança WiFi",
+          "descricao": "WEP: inseguro, não use. WPA: melhor que WEP. WPA2: padrão atual, seguro. WPA3: mais recente, mais seguro. Use senha forte (mínimo 12 caracteres). Desative WPS (vulnerável). Oculte SSID se necessário.",
+          "situacao": "Crítico para proteger rede."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "tecnico-ti-6.9-exemplo-1",
+          "titulo": "Padrões WiFi e Segurança",
+          "descricao": "Comparação de padrões e segurança.",
+          "codigo": "PADRÕES:\n802.11n (WiFi 4):\n- 2.4/5 GHz\n- Até 600 Mbps\n- Alcance: médio\n\n802.11ac (WiFi 5):\n- 5 GHz\n- Até 1.3 Gbps\n- Alcance: menor\n\n802.11ax (WiFi 6):\n- 2.4/5/6 GHz\n- Até 9.6 Gbps\n- Melhor em áreas densas\n\nSEGURANÇA:\n✗ WEP: inseguro\n✓ WPA: aceitável\n✓✓ WPA2: recomendado\n✓✓✓ WPA3: melhor\n\nCONFIGURAÇÃO:\n- SSID único\n- Senha forte (12+ caracteres)\n- WPA2 ou WPA3\n- Desativar WPS\n- Filtro MAC (opcional)",
+          "explicacao": "Padrões mais recentes são mais rápidos. WPA2 é mínimo seguro, WPA3 é melhor. Configure sempre com segurança adequada."
+        }
+      ]
+    },
+    {
+      "id": "tecnico-ti-7.1",
+      "numero": "7.1",
+      "titulo": "Fundamentos de Segurança",
+      "descricao": "Finalidade, importância, objetivos de segurança da informação, confidencialidade, integridade, disponibilidade.",
+      "subtopicos": [],
+      "passoAPasso": [
+        {
+          "id": "tecnico-ti-7.1-passo-1",
+          "ordem": 1,
+          "titulo": "Compreender a tríade CIA",
+          "descricao": "Confidencialidade: informações acessíveis apenas a autorizados. Integridade: informações não alteradas indevidamente. Disponibilidade: informações acessíveis quando necessário. Esses três pilares são fundamentais da segurança.",
+          "situacao": "Base para toda segurança da informação."
+        },
+        {
+          "id": "tecnico-ti-7.1-passo-2",
+          "ordem": 2,
+          "titulo": "Aplicar medidas de segurança",
+          "descricao": "Para confidencialidade: criptografia, controle de acesso. Para integridade: checksums, assinaturas digitais, backups. Para disponibilidade: redundância, backups, monitoramento. Equilibre os três aspectos.",
+          "situacao": "Necessário para proteger informações adequadamente."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "tecnico-ti-7.1-exemplo-1",
+          "titulo": "Exemplo da Tríade CIA",
+          "descricao": "Como aplicar cada princípio.",
+          "codigo": "CONFIDENCIALIDADE:\n✓ Criptografia de dados\n✓ Controle de acesso\n✓ Senhas fortes\n✓ Autenticação\n\nINTEGRIDADE:\n✓ Checksums (verificar alterações)\n✓ Assinaturas digitais\n✓ Controle de versão\n✓ Backups\n\nDISPONIBILIDADE:\n✓ Redundância de servidores\n✓ Backups regulares\n✓ Monitoramento 24/7\n✓ Plano de recuperação\n\nEXEMPLO PRÁTICO:\nSistema bancário precisa:\n- Confidencialidade (dados criptografados)\n- Integridade (transações verificadas)\n- Disponibilidade (sempre online)",
+          "explicacao": "A tríade CIA é o fundamento da segurança. Todos os três aspectos devem ser considerados para segurança adequada."
+        }
+      ]
+    },
+    {
+      "id": "tecnico-ti-7.2",
+      "numero": "7.2",
+      "titulo": "Malwares e Ataques",
+      "descricao": "Vírus, worms, ransomware, spyware, rootkit, engenharia social, tipos de ataques.",
+      "subtopicos": [],
+      "passoAPasso": [
+        {
+          "id": "tecnico-ti-7.2-passo-1",
+          "ordem": 1,
+          "titulo": "Identificar tipos de malware",
+          "descricao": "Vírus: se replica, precisa de ação do usuário. Worm: se replica sozinho, via rede. Ransomware: criptografa dados, pede resgate. Spyware: espiona atividades. Rootkit: esconde presença no sistema. Trojans: disfarçados de software legítimo.",
+          "situacao": "Base para reconhecer ameaças."
+        },
+        {
+          "id": "tecnico-ti-7.2-passo-2",
+          "ordem": 2,
+          "titulo": "Prevenir engenharia social",
+          "descricao": "Engenharia social: manipula pessoas para obter informações. Técnicas: phishing (email falso), vishing (telefone), baiting (isca), pretexting (pretexto). Prevenção: educação, desconfiança, verificação, políticas.",
+          "situacao": "Crítico para segurança humana."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "tecnico-ti-7.2-exemplo-1",
+          "titulo": "Tipos de Malware",
+          "descricao": "Características de cada tipo.",
+          "codigo": "VÍRUS:\n- Precisa de ação do usuário\n- Se replica anexando a arquivos\n- Exemplo: abrir anexo infectado\n\nWORM:\n- Se replica sozinho\n- Via rede, sem ação do usuário\n- Exemplo: WannaCry\n\nRANSOMWARE:\n- Criptografa dados\n- Pede resgate (bitcoin)\n- Exemplo: Locky, Ryuk\n\nSPYWARE:\n- Espiona atividades\n- Rouba senhas, dados\n- Exemplo: keyloggers\n\nROOTKIT:\n- Esconde presença\n- Acesso privilegiado\n- Difícil detectar\n\nPREVENÇÃO:\n✓ Antivírus atualizado\n✓ Não abrir anexos suspeitos\n✓ Backup regular\n✓ Educação do usuário",
+          "explicacao": "Cada tipo de malware tem características específicas. Prevenção combina tecnologia (antivírus) e educação (usuários). Backup é essencial contra ransomware."
+        }
+      ]
+    },
+    {
+      "id": "tecnico-ti-7.6",
+      "numero": "7.6",
+      "titulo": "Ferramentas de Segurança",
+      "descricao": "Antivírus, firewalls, antispyware, IDS, IPS, scanners de vulnerabilidade.",
+      "subtopicos": [],
+      "passoAPasso": [
+        {
+          "id": "tecnico-ti-7.6-passo-1",
+          "ordem": 1,
+          "titulo": "Usar antivírus e antispyware",
+          "descricao": "Antivírus: detecta e remove malware, escaneia arquivos, atualiza assinaturas. Antispyware: foca em spyware. Mantenha atualizado, escaneie regularmente, configure proteção em tempo real.",
+          "situacao": "Base para proteção contra malware."
+        },
+        {
+          "id": "tecnico-ti-7.6-passo-2",
+          "ordem": 2,
+          "titulo": "Configurar IDS/IPS",
+          "descricao": "IDS (Intrusion Detection System): detecta intrusões, alerta. IPS (Intrusion Prevention System): detecta e bloqueia. Monitore tráfego, configure regras, analise logs. Use junto com firewall.",
+          "situacao": "Essencial para detectar ataques."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "tecnico-ti-7.6-exemplo-1",
+          "titulo": "Ferramentas de Segurança",
+          "descricao": "Como cada ferramenta protege.",
+          "codigo": "ANTIVÍRUS:\n✓ Escaneia arquivos\n✓ Proteção em tempo real\n✓ Atualiza assinaturas\n✓ Quarentena/remove malware\n\nFIREWALL:\n✓ Bloqueia tráfego não autorizado\n✓ Regras de entrada/saída\n✓ Filtra por porta, IP, protocolo\n\nIDS (Detection):\n✓ Monitora tráfego\n✓ Detecta padrões suspeitos\n✓ Alerta administrador\n✗ Não bloqueia\n\nIPS (Prevention):\n✓ Monitora tráfego\n✓ Detecta e bloqueia\n✓ Proteção ativa\n\nSCANNER DE VULNERABILIDADE:\n✓ Identifica fraquezas\n✓ Testa sistema\n✓ Relatório de riscos",
+          "explicacao": "Cada ferramenta tem função específica. Use em conjunto: antivírus + firewall + IDS/IPS + scanner. Defesa em camadas é mais eficaz."
+        }
+      ]
+    },
+    {
+      "id": "tecnico-ti-7.7",
+      "numero": "7.7",
+      "titulo": "Riscos e Vulnerabilidades",
+      "descricao": "Identificação de riscos, ameaças, pontos vulneráveis, análise de segurança.",
+      "subtopicos": [],
+      "passoAPasso": [
+        {
+          "id": "tecnico-ti-7.7-passo-1",
+          "ordem": 1,
+          "titulo": "Identificar vulnerabilidades",
+          "descricao": "Vulnerabilidade: fraqueza que pode ser explorada. Tipos: software desatualizado, senhas fracas, configuração incorreta, falta de patches. Use scanners, auditorias, testes de penetração.",
+          "situacao": "Base para segurança proativa."
+        },
+        {
+          "id": "tecnico-ti-7.7-passo-2",
+          "ordem": 2,
+          "titulo": "Avaliar riscos",
+          "descricao": "Risco = Ameaça × Vulnerabilidade × Impacto. Classifique: baixo, médio, alto, crítico. Priorize correções por risco. Documente: vulnerabilidade, impacto, probabilidade, mitigação.",
+          "situacao": "Essencial para gerenciar segurança."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "tecnico-ti-7.7-exemplo-1",
+          "titulo": "Análise de Risco",
+          "descricao": "Como avaliar riscos.",
+          "codigo": "VULNERABILIDADE:\n- Software desatualizado\n- Senha padrão\n- Porta aberta desnecessária\n- Falta de criptografia\n\nAMEAÇA:\n- Ataque externo\n- Malware\n- Engenharia social\n- Erro humano\n\nIMPACTO:\n- Baixo: inconveniente\n- Médio: perda de dados\n- Alto: paralisação\n- Crítico: perda financeira\n\nRISCO = Ameaça × Vulnerabilidade × Impacto\n\nMITIGAÇÃO:\n- Atualizar software\n- Senhas fortes\n- Fechar portas\n- Criptografar dados",
+          "explicacao": "Identifique vulnerabilidades, avalie ameaças e impactos, calcule risco, priorize correções. Mitigue riscos altos primeiro."
+        }
+      ]
+    },
+    {
+      "id": "tecnico-ti-7.8",
+      "numero": "7.8",
+      "titulo": "Políticas de Segurança",
+      "descricao": "Política de senhas, acesso, uso aceitável, conformidade, implementação.",
+      "subtopicos": [],
+      "passoAPasso": [
+        {
+          "id": "tecnico-ti-7.8-passo-1",
+          "ordem": 1,
+          "titulo": "Criar política de senhas",
+          "descricao": "Requisitos: mínimo 12 caracteres, maiúsculas, minúsculas, números, símbolos. Troca periódica (90 dias), não reutilizar últimas 5. Bloqueio após tentativas falhas. Use gerenciador de senhas.",
+          "situacao": "Base para autenticação segura."
+        },
+        {
+          "id": "tecnico-ti-7.8-passo-2",
+          "ordem": 2,
+          "titulo": "Definir política de acesso",
+          "descricao": "Princípio do menor privilégio: acesso mínimo necessário. Controle de acesso: baseado em função (RBAC). Auditoria de acessos. Política de uso aceitável: o que pode/não pode fazer.",
+          "situacao": "Essencial para controle de acesso."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "tecnico-ti-7.8-exemplo-1",
+          "titulo": "Exemplo de Política de Senhas",
+          "descricao": "Requisitos de senha segura.",
+          "codigo": "POLÍTICA DE SENHAS:\n\n✓ Mínimo 12 caracteres\n✓ Maiúsculas e minúsculas\n✓ Números\n✓ Símbolos (!@#$%)\n✓ Não usar palavras comuns\n✓ Não usar informações pessoais\n✓ Trocar a cada 90 dias\n✓ Não reutilizar últimas 5 senhas\n✓ Bloqueio após 5 tentativas\n✓ Timeout de sessão (15 min)\n\nEXEMPLOS:\n✗ senha123\n✗ 12345678\n✗ password\n✓ P@ssw0rd!2024\n✓ Tr0ub@d0ur&3\n\nGERENCIADOR:\nUse gerenciador de senhas\n(LastPass, 1Password, Bitwarden)",
+          "explicacao": "Senhas fortes são primeira linha de defesa. Política clara e aplicação consistente protegem contra ataques de força bruta."
+        }
+      ]
+    },
+    {
+      "id": "tecnico-ti-7.9",
+      "numero": "7.9",
+      "titulo": "Normas de Segurança",
+      "descricao": "LGPD, ISO/IEC 27001, ISO/IEC 27002, compliance, conformidade regulatória.",
+      "subtopicos": [],
+      "passoAPasso": [
+        {
+          "id": "tecnico-ti-7.9-passo-1",
+          "ordem": 1,
+          "titulo": "Aplicar LGPD",
+          "descricao": "LGPD (Lei Geral de Proteção de Dados): protege dados pessoais. Princípios: finalidade, adequação, necessidade, transparência, segurança. Direitos: acesso, correção, exclusão, portabilidade. Implemente: consentimento, privacidade por design, relatório de impacto.",
+          "situacao": "Obrigatório no Brasil para dados pessoais."
+        },
+        {
+          "id": "tecnico-ti-7.9-passo-2",
+          "ordem": 2,
+          "titulo": "Implementar ISO 27001",
+          "descricao": "ISO/IEC 27001: sistema de gestão de segurança da informação. ISO 27002: controles de segurança. Processo: planejar, implementar, monitorar, melhorar. Certificação demonstra compromisso com segurança.",
+          "situacao": "Padrão internacional de segurança."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "tecnico-ti-7.9-exemplo-1",
+          "titulo": "LGPD - Princípios e Direitos",
+          "descricao": "Como aplicar LGPD.",
+          "codigo": "PRINCÍPIOS LGPD:\n✓ Finalidade: uso específico\n✓ Adequação: compatível\n✓ Necessidade: mínimo necessário\n✓ Transparência: informar uso\n✓ Segurança: proteger dados\n✓ Prevenção: evitar danos\n✓ Não discriminação\n✓ Responsabilização\n\nDIREITOS DO TITULAR:\n✓ Acesso aos dados\n✓ Correção\n✓ Exclusão\n✓ Portabilidade\n✓ Revogar consentimento\n✓ Informação sobre compartilhamento\n\nIMPLEMENTAÇÃO:\n- Consentimento explícito\n- Política de privacidade\n- Segurança de dados\n- Relatório de impacto (RIPD)\n- DPO (Encarregado de Dados)",
+          "explicacao": "LGPD protege dados pessoais. Organizações devem seguir princípios, respeitar direitos e implementar controles. Não conformidade resulta em multas."
+        }
+      ]
+    },
+    {
+      "id": "tecnico-ti-7.10",
+      "numero": "7.10",
+      "titulo": "Assinatura e Certificação Digital",
+      "descricao": "Criptografia, chave pública/privada, certificados digitais, autenticação.",
+      "subtopicos": [],
+      "passoAPasso": [
+        {
+          "id": "tecnico-ti-7.10-passo-1",
+          "ordem": 1,
+          "titulo": "Entender criptografia assimétrica",
+          "descricao": "Chave pública: compartilhada, criptografa dados. Chave privada: secreta, descriptografa. Dados criptografados com pública só descriptografam com privada. Usado para: criptografia, assinatura digital, autenticação.",
+          "situacao": "Base para segurança digital."
+        },
+        {
+          "id": "tecnico-ti-7.10-passo-2",
+          "ordem": 2,
+          "titulo": "Usar certificados digitais",
+          "descricao": "Certificado digital: vincula identidade a chave pública, emitido por CA (Autoridade Certificadora). Contém: identidade, chave pública, validade, assinatura da CA. Usado para: HTTPS, assinatura digital, autenticação.",
+          "situacao": "Essencial para confiança digital."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "tecnico-ti-7.10-exemplo-1",
+          "titulo": "Criptografia Assimétrica",
+          "descricao": "Como funciona chave pública/privada.",
+          "codigo": "CRIPTOGRAFIA ASSIMÉTRICA:\n\nChave Pública: compartilhada\nChave Privada: secreta\n\nCRIPTOGRAFAR:\nDados + Chave Pública → Criptografado\n\nDESCRIPTOGRAFAR:\nCriptografado + Chave Privada → Dados\n\nASSINATURA DIGITAL:\n1. Hash do documento\n2. Criptografa hash com chave privada\n3. Anexa ao documento\n\nVERIFICAÇÃO:\n1. Descriptografa hash com chave pública\n2. Calcula hash do documento\n3. Compara: se iguais, válido\n\nCERTIFICADO DIGITAL:\n- Vincula identidade a chave pública\n- Emitido por CA confiável\n- Validade limitada\n- Usado em HTTPS, assinaturas",
+          "explicacao": "Criptografia assimétrica usa par de chaves. Pública criptografa, privada descriptografa. Certificado garante identidade. Base para segurança moderna."
+        }
+      ]
+    },
+    {
+      "id": "tecnico-ti-7.11",
+      "numero": "7.11",
+      "titulo": "Segurança no Desenvolvimento",
+      "descricao": "OWASP Top 10, validação de entrada, prevenção de injeção, secure coding.",
+      "subtopicos": [],
+      "passoAPasso": [
+        {
+          "id": "tecnico-ti-7.11-passo-1",
+          "ordem": 1,
+          "titulo": "Prevenir OWASP Top 10",
+          "descricao": "Top 10: injeção (SQL, comandos), autenticação quebrada, exposição de dados sensíveis, XML externo, controle de acesso quebrado, configuração incorreta, XSS, deserialização insegura, componentes vulneráveis, logging insuficiente.",
+          "situacao": "Base para desenvolvimento seguro."
+        },
+        {
+          "id": "tecnico-ti-7.11-passo-2",
+          "ordem": 2,
+          "titulo": "Validar entrada e prevenir injeção",
+          "descricao": "Valide toda entrada: tipo, formato, tamanho, range. Use prepared statements para SQL (previne SQL injection). Escape output (previne XSS). Sanitize dados. Nunca confie em entrada do usuário.",
+          "situacao": "Crítico para prevenir ataques."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "tecnico-ti-7.11-exemplo-1",
+          "titulo": "Prevenção de SQL Injection",
+          "descricao": "Como prevenir injeção SQL.",
+          "codigo": "RUIM (vulnerável):\nquery = \"SELECT * FROM usuarios WHERE id = \" + id;\n// Se id = \"1 OR 1=1\", retorna todos\n\nBOM (prepared statement):\nquery = \"SELECT * FROM usuarios WHERE id = ?\";\nstmt.setInt(1, id);\n// Parâmetro é tratado como dado, não código\n\nVALIDAÇÃO:\n✓ Verificar tipo (número, string)\n✓ Verificar formato (email, telefone)\n✓ Verificar tamanho\n✓ Verificar range (1-100)\n✓ Sanitizar (remover caracteres perigosos)\n\nESCAPE OUTPUT:\n✓ HTML entities (< → &lt;)\n✓ URL encoding\n✓ JSON encoding",
+          "explicacao": "SQL injection é um dos ataques mais comuns. Use prepared statements sempre. Valide e sanitize toda entrada. Escape output para prevenir XSS."
+        }
+      ]
+    },
+    {
+      "id": "tecnico-ti-7.12",
+      "numero": "7.12",
+      "titulo": "Segurança de Infraestrutura",
+      "descricao": "Firewall, IPS/IDS, VPN, webproxy, segmentação de rede, monitoramento.",
+      "subtopicos": [],
+      "passoAPasso": [
+        {
+          "id": "tecnico-ti-7.12-passo-1",
+          "ordem": 1,
+          "titulo": "Implementar defesa em camadas",
+          "descricao": "Firewall: primeira linha, bloqueia tráfego não autorizado. IPS/IDS: detecta/bloqueia ataques. VPN: túnel criptografado para acesso remoto seguro. Webproxy: filtra conteúdo, cache, anonimato. Use todos em conjunto.",
+          "situacao": "Base para infraestrutura segura."
+        },
+        {
+          "id": "tecnico-ti-7.12-passo-2",
+          "ordem": 2,
+          "titulo": "Segmentar rede e monitorar",
+          "descricao": "Segmentação: divida rede em zonas (DMZ, interna, gestão). Isola problemas, limita impacto. Monitoramento: logs, alertas, SIEM (Security Information and Event Management). Detecte anomalias rapidamente.",
+          "situacao": "Essencial para segurança proativa."
+        }
+      ],
+      "exemplos": [
+        {
+          "id": "tecnico-ti-7.12-exemplo-1",
+          "titulo": "Arquitetura de Segurança",
+          "descricao": "Como estruturar segurança de infraestrutura.",
+          "codigo": "DEFESA EM CAMADAS:\n\n1. FIREWALL (perímetro)\n   - Bloqueia tráfego não autorizado\n   - Regras de entrada/saída\n\n2. IPS/IDS (detecção)\n   - Monitora tráfego\n   - Detecta/bloqueia ataques\n\n3. VPN (acesso remoto)\n   - Túnel criptografado\n   - Autenticação forte\n\n4. WEBPROXY (filtro)\n   - Filtra conteúdo\n   - Cache\n   - Logs de acesso\n\n5. SEGMENTAÇÃO\n   - DMZ (servidores públicos)\n   - Rede interna\n   - Rede de gestão\n\n6. MONITORAMENTO\n   - Logs centralizados\n   - Alertas em tempo real\n   - SIEM",
+          "explicacao": "Segurança em camadas protege melhor que uma única ferramenta. Cada camada adiciona proteção. Segmentação limita impacto de ataques. Monitoramento detecta problemas rapidamente."
+        }
+      ]
+    }
+  ]
+}
