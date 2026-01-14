@@ -1,13 +1,13 @@
 import { Component, OnInit, signal } from '@angular/core';
 import { CommonModule } from '@angular/common';
-import { ActivatedRoute, Router } from '@angular/router';
+import { ActivatedRoute, Router, RouterLink } from '@angular/router';
 import { TopicosService } from '../../services/topicos';
 import { Topico, PassoAPasso, Exemplo } from '../../models/topico.model';
 import { PassoAPassoEditor } from '../passo-a-passo-editor/passo-a-passo-editor';
 
 @Component({
   selector: 'app-topico-detalhe',
-  imports: [CommonModule, PassoAPassoEditor],
+  imports: [CommonModule, PassoAPassoEditor, RouterLink],
   templateUrl: './topico-detalhe.html',
   styleUrl: './topico-detalhe.css',
 })

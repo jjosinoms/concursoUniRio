@@ -22,7 +22,22 @@
 
         <!-- Título e Descrição -->
         <h1 class="text-4xl font-bold text-gray-800 mb-4">{{ topico()!.titulo }}</h1>
-        <p class="text-gray-600 text-lg mb-8 leading-relaxed">{{ topico()!.descricao }}</p>
+        <p class="text-gray-600 text-lg mb-6 leading-relaxed">{{ topico()!.descricao }}</p>
+
+        <!-- Botão Flashcards -->
+        <div class="mb-8">
+          <a
+            [routerLink]="['/flashcards', topico()!.id]"
+            class="inline-flex items-center gap-3 px-6 py-4 bg-gradient-to-r from-indigo-600 to-purple-600 hover:from-indigo-700 hover:to-purple-700 text-white rounded-xl shadow-lg transition-all transform hover:scale-105 font-semibold"
+          >
+            <span class="text-2xl">🎴</span>
+            <span>Estudar com Flashcards</span>
+            <span class="text-sm opacity-90">→</span>
+          </a>
+          <p class="text-gray-500 text-sm mt-2 ml-1">
+            Memorize os pontos-chave deste tópico com flashcards interativos
+          </p>
+        </div>
 
         <!-- Subtópicos -->
         @if (topico()!.subtopicos && topico()!.subtopicos.length > 0) {

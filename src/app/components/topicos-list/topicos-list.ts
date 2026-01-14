@@ -1,12 +1,12 @@
 import { Component, OnInit, signal } from '@angular/core';
 import { CommonModule } from '@angular/common';
-import { Router } from '@angular/router';
+import { Router, RouterLink } from '@angular/router';
 import { TopicosService } from '../../services/topicos';
 import { Disciplina, Topico } from '../../models/topico.model';
 
 @Component({
   selector: 'app-topicos-list',
-  imports: [CommonModule],
+  imports: [CommonModule, RouterLink],
   templateUrl: './topicos-list.html',
   styleUrl: './topicos-list.css',
 })

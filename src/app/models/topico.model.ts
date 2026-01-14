@@ -34,3 +34,18 @@ export interface Disciplina {
 export interface DadosTopicos {
   disciplinas: Disciplina[];
 }
+
+export interface Flashcard {
+  id: string;
+  topicoId: string;
+  disciplinaId: string;
+  frente: string;        // Pergunta ou conceito
+  verso: string;        // Resposta ou explicação
+  tipo: 'conceito' | 'definicao' | 'exemplo' | 'artigo' | 'subtopic' | 'texto';
+  dificuldade: 'facil' | 'medio' | 'dificil' | 'fácil' | 'média' | 'difícil';
+  ultimaRevisao?: Date;
+  proximaRevisao?: Date;
+  acertos: number;
+  erros: number;
+  ordem?: number;       // Para manter ordem original
+}

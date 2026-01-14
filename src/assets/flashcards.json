@@ -1,0 +1,1944 @@
+{
+  "flashcards": [
+    {
+      "id": "LEG001",
+      "topicoId": "LEG1",
+      "disciplinaId": "LEG",
+      "frente": "Qual lei estabelece o Regime Jurídico dos Servidores Públicos Civis da União?",
+      "verso": "Lei nº 8.112/1990.",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 1
+    },
+    {
+      "id": "LEG002",
+      "topicoId": "LEG1",
+      "disciplinaId": "LEG",
+      "frente": "Quais são os requisitos para ingresso em cargo público segundo a Lei 8.112/1990?",
+      "verso": "Concurso público, exceto para cargos em comissão e funções de confiança.",
+      "tipo": "texto",
+      "dificuldade": "média",
+      "ordem": 2
+    },
+    {
+      "id": "LEG003",
+      "topicoId": "LEG2",
+      "disciplinaId": "LEG",
+      "frente": "Qual é a lei que regula a proteção de dados pessoais no Brasil?",
+      "verso": "Lei Geral de Proteção de Dados Pessoais (Lei nº 13.709/2018).",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 1
+    },
+    {
+      "id": "LEG004",
+      "topicoId": "LEG2",
+      "disciplinaId": "LEG",
+      "frente": "O que é o dado pessoal sensível segundo a LGPD?",
+      "verso": "Dado sobre origem racial ou étnica, convicção religiosa, opinião política, dado genético, biométrico, saúde, vida sexual, entre outros.",
+      "tipo": "texto",
+      "dificuldade": "média",
+      "ordem": 2
+    },
+    {
+      "id": "LEG005",
+      "topicoId": "LEG3",
+      "disciplinaId": "LEG",
+      "frente": "Quais são os fundamentos da República Federativa do Brasil?",
+      "verso": "Soberania, cidadania, dignidade da pessoa humana, valores sociais do trabalho, pluralismo político.",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 1
+    },
+    {
+      "id": "LEG006",
+      "topicoId": "LEG3",
+      "disciplinaId": "LEG",
+      "frente": "Quais são os princípios da Administração Pública?",
+      "verso": "Legalidade, impessoalidade, moralidade, publicidade e eficiência.",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 2
+    },
+    {
+      "id": "LEG007",
+      "topicoId": "LEG4",
+      "disciplinaId": "LEG",
+      "frente": "Qual é a Lei de Acesso à Informação?",
+      "verso": "Lei nº 12.527/2011.",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 1
+    },
+    {
+      "id": "LEG008",
+      "topicoId": "LEG5",
+      "disciplinaId": "LEG",
+      "frente": "Qual decreto aprova o Código de Ética Profissional do Servidor Público Civil do Poder Executivo Federal?",
+      "verso": "Decreto nº 1.171/1994.",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 1
+    },
+    {
+      "id": "LEG009",
+      "topicoId": "LEG6",
+      "disciplinaId": "LEG",
+      "frente": "Qual lei regula o processo administrativo no âmbito da Administração Pública Federal?",
+      "verso": "Lei 9.784/1999.",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 1
+    },
+    {
+      "id": "LEG010",
+      "topicoId": "LEG7",
+      "disciplinaId": "LEG",
+      "frente": "Qual lei dispõe sobre os atos de improbidade administrativa?",
+      "verso": "Lei 8.429/1992.",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 1
+    },
+    {
+      "id": "POR001",
+      "topicoId": "POR1",
+      "disciplinaId": "POR",
+      "frente": "O que é necessário para uma boa compreensão e interpretação de texto?",
+      "verso": "Identificar a ideia principal, o público-alvo, o contexto, as informações implícitas e a estrutura textual.",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 1
+    },
+    {
+      "id": "POR002",
+      "topicoId": "POR2",
+      "disciplinaId": "POR",
+      "frente": "Cite dois gêneros textuais narrativos.",
+      "verso": "Conto e romance.",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 1
+    },
+    {
+      "id": "POR003",
+      "topicoId": "POR3",
+      "disciplinaId": "POR",
+      "frente": "O que é uma metáfora?",
+      "verso": "Figura de linguagem que compara dois elementos sem usar conectivos, estabelecendo uma relação de semelhança.",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 1
+    },
+    {
+      "id": "POR004",
+      "topicoId": "POR6",
+      "disciplinaId": "POR",
+      "frente": "Qual a diferença entre 'mal' e 'mau'?",
+      "verso": "'Mal' é advérbio (opõe-se a 'bem') ou substantivo; 'mau' é adjetivo (opõe-se a 'bom').",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 1
+    },
+    {
+      "id": "POR005",
+      "topicoId": "POR8",
+      "disciplinaId": "POR",
+      "frente": "Quando se usa crase?",
+      "verso": "Antes de palavras femininas com artigo definido 'a', em locuções adverbiais femininas, e antes de pronomes demonstrativos 'aquele', 'aquela', etc.",
+      "tipo": "texto",
+      "dificuldade": "média",
+      "ordem": 1
+    },
+    {
+      "id": "POR006",
+      "topicoId": "POR15",
+      "disciplinaId": "POR",
+      "frente": "Qual é a regra de concordância verbal para sujeito composto posposto?",
+      "verso": "Verbo no plural.",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 1
+    },
+    {
+      "id": "INF001",
+      "topicoId": "INF1",
+      "disciplinaId": "INF",
+      "frente": "Qual a diferença entre hardware e software?",
+      "verso": "Hardware é a parte física do computador; software é a parte lógica (programas).",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 1
+    },
+    {
+      "id": "INF002",
+      "topicoId": "INF3",
+      "disciplinaId": "INF",
+      "frente": "Quais aspectos devem ser considerados ao usar ferramentas de IA?",
+      "verso": "Aspectos legais (LGPD), éticos (viés algorítmico) e técnicos (qualidade dos dados).",
+      "tipo": "texto",
+      "dificuldade": "média",
+      "ordem": 1
+    },
+    {
+      "id": "INF003",
+      "topicoId": "INF6",
+      "disciplinaId": "INF",
+      "frente": "Qual atalho no Word para salvar um documento?",
+      "verso": "Ctrl + S (Windows).",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 1
+    },
+    {
+      "id": "INF004",
+      "topicoId": "INF7",
+      "disciplinaId": "INF",
+      "frente": "O que é um navegador web?",
+      "verso": "Software para acessar e visualizar páginas na internet (ex: Chrome, Firefox).",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 1
+    },
+    {
+      "id": "RLM001",
+      "topicoId": "RLM1",
+      "disciplinaId": "RLM",
+      "frente": "Se 3/4 de um número é 120, qual é esse número?",
+      "verso": "160.",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 1
+    },
+    {
+      "id": "RLM002",
+      "topicoId": "RLM3",
+      "disciplinaId": "RLM",
+      "frente": "Quanto é 25% de 800?",
+      "verso": "200.",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 1
+    },
+    {
+      "id": "RLM003",
+      "topicoId": "RLM11",
+      "disciplinaId": "RLM",
+      "frente": "Quantas combinações de 3 elementos podem ser feitas com 10 elementos?",
+      "verso": "C(10,3) = 120.",
+      "tipo": "texto",
+      "dificuldade": "média",
+      "ordem": 1
+    },
+    {
+      "id": "RLM004",
+      "topicoId": "RLM12",
+      "disciplinaId": "RLM",
+      "frente": "Se a probabilidade de um evento é 0,25, qual a probabilidade do evento complementar?",
+      "verso": "0,75.",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 1
+    },
+    {
+      "id": "CE001",
+      "topicoId": "CE1.1",
+      "disciplinaId": "CE",
+      "frente": "Defina hardware e software.",
+      "verso": "Hardware: componentes físicos. Software: programas e instruções.",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 1
+    },
+    {
+      "id": "CE002",
+      "topicoId": "CE1.2",
+      "disciplinaId": "CE",
+      "frente": "Cite três periféricos de entrada.",
+      "verso": "Teclado, mouse, scanner.",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 1
+    },
+    {
+      "id": "CE003",
+      "topicoId": "CE2.2",
+      "disciplinaId": "CE",
+      "frente": "Quais são os operadores relacionais em programação?",
+      "verso": "Igual (==), diferente (!=), maior (>), menor (<), maior ou igual (>=), menor ou igual (<=).",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 1
+    },
+    {
+      "id": "CE004",
+      "topicoId": "CE3.1",
+      "disciplinaId": "CE",
+      "frente": "Para que serve o HTML?",
+      "verso": "Estruturar o conteúdo de uma página web.",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 1
+    },
+    {
+      "id": "CE005",
+      "topicoId": "CE4.1",
+      "disciplinaId": "CE",
+      "frente": "Quais são os pilares da Programação Orientada a Objetos?",
+      "verso": "Encapsulamento, herança, polimorfismo e abstração.",
+      "tipo": "texto",
+      "dificuldade": "média",
+      "ordem": 1
+    },
+    {
+      "id": "CE006",
+      "topicoId": "CE5.1",
+      "disciplinaId": "CE",
+      "frente": "O que é um SGBD?",
+      "verso": "Sistema de Gerenciamento de Banco de Dados (ex: MySQL, PostgreSQL).",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 1
+    },
+    {
+      "id": "CE007",
+      "topicoId": "CE6.1",
+      "disciplinaId": "CE",
+      "frente": "O que é uma rede LAN?",
+      "verso": "Rede Local (Local Area Network), que cobre uma área geográfica pequena.",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 1
+    },
+    {
+      "id": "CE008",
+      "topicoId": "CE7.1",
+      "disciplinaId": "CE",
+      "frente": "Quais são os princípios da segurança da informação?",
+      "verso": "Confidencialidade, integridade e disponibilidade (CID).",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 1
+    },
+    {
+      "id": "LEG011",
+      "topicoId": "LEG1",
+      "disciplinaId": "LEG",
+      "frente": "Quais são as formas de provimento de cargo público segundo a Lei 8.112/1990?",
+      "verso": "Nomeação, promoção, readaptação, reversão, aproveitamento, reintegração e recondução.",
+      "tipo": "texto",
+      "dificuldade": "média",
+      "ordem": 3
+    },
+    {
+      "id": "LEG012",
+      "topicoId": "LEG1",
+      "disciplinaId": "LEG",
+      "frente": "Quais são as formas de vacância de cargo público?",
+      "verso": "Exoneração, demissão, promoção, transferência, aposentadoria, falecimento, posse em outro cargo inacumulável e extinção do cargo.",
+      "tipo": "texto",
+      "dificuldade": "média",
+      "ordem": 4
+    },
+    {
+      "id": "LEG013",
+      "topicoId": "LEG1",
+      "disciplinaId": "LEG",
+      "frente": "Quais são as penalidades do regime disciplinar?",
+      "verso": "Advertência, suspensão, demissão, cassação de aposentadoria ou disponibilidade, e destituição de cargo em comissão ou função de confiança.",
+      "tipo": "texto",
+      "dificuldade": "média",
+      "ordem": 5
+    },
+    {
+      "id": "LEG014",
+      "topicoId": "LEG2",
+      "disciplinaId": "LEG",
+      "frente": "Quantos princípios fundamentais a LGPD estabelece?",
+      "verso": "10 princípios: finalidade, adequação, necessidade, livre acesso, qualidade dos dados, transparência, segurança, prevenção, não discriminação, e responsabilização e prestação de contas.",
+      "tipo": "texto",
+      "dificuldade": "média",
+      "ordem": 3
+    },
+    {
+      "id": "LEG015",
+      "topicoId": "LEG2",
+      "disciplinaId": "LEG",
+      "frente": "Quem é o encarregado de proteção de dados (DPO)?",
+      "verso": "Pessoa indicada pelo controlador para atuar como canal de comunicação entre controlador, titulares e autoridade nacional (ANPD).",
+      "tipo": "texto",
+      "dificuldade": "média",
+      "ordem": 4
+    },
+    {
+      "id": "LEG016",
+      "topicoId": "LEG3",
+      "disciplinaId": "LEG",
+      "frente": "Qual artigo da Constituição estabelece os direitos e garantias fundamentais?",
+      "verso": "Art. 5º da Constituição Federal.",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 3
+    },
+    {
+      "id": "LEG017",
+      "topicoId": "LEG3",
+      "disciplinaId": "LEG",
+      "frente": "Quais artigos da Constituição tratam da Administração Pública?",
+      "verso": "Art. 37 a 41 da Constituição Federal.",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 4
+    },
+    {
+      "id": "LEG018",
+      "topicoId": "LEG4",
+      "disciplinaId": "LEG",
+      "frente": "Qual o prazo para resposta a solicitação de informação pública segundo a LAI?",
+      "verso": "20 dias, prorrogável por mais 10 dias mediante justificativa.",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 2
+    },
+    {
+      "id": "LEG019",
+      "topicoId": "LEG4",
+      "disciplinaId": "LEG",
+      "frente": "Quais são os tipos de transparência previstos na LAI?",
+      "verso": "Transparência ativa (divulgação espontânea) e transparência passiva (resposta a solicitações).",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 3
+    },
+    {
+      "id": "LEG020",
+      "topicoId": "LEG5",
+      "disciplinaId": "LEG",
+      "frente": "Quais são os princípios fundamentais da ética pública?",
+      "verso": "Dignidade, decoro, zelo, eficácia, consciência dos princípios morais, probidade administrativa, impessoalidade, moralidade, publicidade, eficiência e legalidade.",
+      "tipo": "texto",
+      "dificuldade": "média",
+      "ordem": 2
+    },
+    {
+      "id": "LEG021",
+      "topicoId": "LEG5",
+      "disciplinaId": "LEG",
+      "frente": "Qual o papel da Comissão de Ética Pública?",
+      "verso": "Orientar, receber denúncias, investigar e aplicar sanções éticas, atuando preventivamente e corretivamente.",
+      "tipo": "texto",
+      "dificuldade": "média",
+      "ordem": 3
+    },
+    {
+      "id": "LEG022",
+      "topicoId": "LEG6",
+      "disciplinaId": "LEG",
+      "frente": "Quais são os princípios do processo administrativo?",
+      "verso": "Legalidade, finalidade, motivação, razoabilidade, proporcionalidade, moralidade, ampla defesa, contraditório, segurança jurídica, interesse público e eficiência.",
+      "tipo": "texto",
+      "dificuldade": "média",
+      "ordem": 2
+    },
+    {
+      "id": "LEG023",
+      "topicoId": "LEG6",
+      "disciplinaId": "LEG",
+      "frente": "Quais são as fases do processo administrativo?",
+      "verso": "Início, instrução, defesa, decisão e recursos (se houver).",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 3
+    },
+    {
+      "id": "LEG024",
+      "topicoId": "LEG7",
+      "disciplinaId": "LEG",
+      "frente": "Quais são os três tipos de atos de improbidade administrativa?",
+      "verso": "Atos que causam enriquecimento ilícito, atos que causam lesão ao erário, e atos que atentam contra os princípios administrativos.",
+      "tipo": "texto",
+      "dificuldade": "média",
+      "ordem": 2
+    },
+    {
+      "id": "LEG025",
+      "topicoId": "LEG7",
+      "disciplinaId": "LEG",
+      "frente": "Quais são as sanções por improbidade administrativa?",
+      "verso": "Suspensão dos direitos políticos (8 a 10 anos), perda da função pública, indisponibilidade dos bens, ressarcimento integral do dano, perda de bens ou valores acrescidos ilicitamente, e multa civil de até 3 vezes o valor do dano.",
+      "tipo": "texto",
+      "dificuldade": "difícil",
+      "ordem": 3
+    },
+    {
+      "id": "LEG026",
+      "topicoId": "LEG8",
+      "disciplinaId": "LEG",
+      "frente": "Qual o tratamento correto para Presidente da República?",
+      "verso": "Excelentíssimo Senhor Presidente da República.",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 1
+    },
+    {
+      "id": "LEG027",
+      "topicoId": "LEG8",
+      "disciplinaId": "LEG",
+      "frente": "Qual o tratamento correto para Ministro de Estado?",
+      "verso": "Excelentíssimo Senhor Ministro de Estado da [Pasta].",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 2
+    },
+    {
+      "id": "LEG028",
+      "topicoId": "LEG8",
+      "disciplinaId": "LEG",
+      "frente": "Qual decreto regulamenta as formas de tratamento e endereçamento nas comunicações oficiais?",
+      "verso": "Decreto nº 9.758/2019.",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 3
+    },
+    {
+      "id": "POR007",
+      "topicoId": "POR1",
+      "disciplinaId": "POR",
+      "frente": "O que é ideia principal de um texto?",
+      "verso": "A ideia central que resume o conteúdo do texto, geralmente expressa no título ou primeiro parágrafo.",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 2
+    },
+    {
+      "id": "POR008",
+      "topicoId": "POR2",
+      "disciplinaId": "POR",
+      "frente": "Quais são os três tipos textuais principais?",
+      "verso": "Narrativo (conta história), descritivo (descreve características) e dissertativo (argumenta e defende ponto de vista).",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 2
+    },
+    {
+      "id": "POR009",
+      "topicoId": "POR3",
+      "disciplinaId": "POR",
+      "frente": "O que é metonímia?",
+      "verso": "Figura de linguagem que substitui um termo por outro por relação de contiguidade (ex: 'ler Machado' = ler obra de Machado).",
+      "tipo": "texto",
+      "dificuldade": "média",
+      "ordem": 2
+    },
+    {
+      "id": "POR010",
+      "topicoId": "POR3",
+      "disciplinaId": "POR",
+      "frente": "O que é hipérbole?",
+      "verso": "Figura de linguagem que usa exagero para dar ênfase (ex: 'chorou rios de lágrimas').",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 3
+    },
+    {
+      "id": "POR011",
+      "topicoId": "POR4",
+      "disciplinaId": "POR",
+      "frente": "O que é denotação?",
+      "verso": "Significado literal, objetivo e dicionarizado de uma palavra.",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 1
+    },
+    {
+      "id": "POR012",
+      "topicoId": "POR4",
+      "disciplinaId": "POR",
+      "frente": "O que é conotação?",
+      "verso": "Significado figurado, subjetivo, com carga emocional ou cultural de uma palavra.",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 2
+    },
+    {
+      "id": "POR013",
+      "topicoId": "POR5",
+      "disciplinaId": "POR",
+      "frente": "O que são sinônimos?",
+      "verso": "Palavras com significado similar, mas raramente idêntico (ex: casa/residência).",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 1
+    },
+    {
+      "id": "POR014",
+      "topicoId": "POR5",
+      "disciplinaId": "POR",
+      "frente": "O que são parônimos?",
+      "verso": "Palavras com grafia e som parecidos, mas significados diferentes (ex: descrição/discrição, comprimento/cumprimento).",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 2
+    },
+    {
+      "id": "POR015",
+      "topicoId": "POR7",
+      "disciplinaId": "POR",
+      "frente": "O que são palavras oxítonas?",
+      "verso": "Palavras com sílaba tônica na última sílaba (ex: café, você, jacaré).",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 1
+    },
+    {
+      "id": "POR016",
+      "topicoId": "POR7",
+      "disciplinaId": "POR",
+      "frente": "O que são palavras proparoxítonas?",
+      "verso": "Palavras com sílaba tônica na antepenúltima sílaba (ex: médico, lâmpada). Todas são acentuadas.",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 2
+    },
+    {
+      "id": "POR017",
+      "topicoId": "POR9",
+      "disciplinaId": "POR",
+      "frente": "Quais são as classes de palavras variáveis?",
+      "verso": "Substantivo, artigo, adjetivo, pronome e verbo.",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 1
+    },
+    {
+      "id": "POR018",
+      "topicoId": "POR9",
+      "disciplinaId": "POR",
+      "frente": "Quais são as classes de palavras invariáveis?",
+      "verso": "Advérbio, preposição, conjunção e interjeição.",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 2
+    },
+    {
+      "id": "POR019",
+      "topicoId": "POR10",
+      "disciplinaId": "POR",
+      "frente": "O que é locução verbal?",
+      "verso": "Formada por verbo auxiliar + verbo principal no infinitivo, gerúndio ou particípio (ex: 'vou estudar', 'estou estudando').",
+      "tipo": "texto",
+      "dificuldade": "média",
+      "ordem": 1
+    },
+    {
+      "id": "POR020",
+      "topicoId": "POR11",
+      "disciplinaId": "POR",
+      "frente": "Quais são as funções do 'que'?",
+      "verso": "Pronome relativo, conjunção integrante, pronome interrogativo e partícula expletiva.",
+      "tipo": "texto",
+      "dificuldade": "média",
+      "ordem": 1
+    },
+    {
+      "id": "POR021",
+      "topicoId": "POR11",
+      "disciplinaId": "POR",
+      "frente": "Quais são as funções do 'se'?",
+      "verso": "Pronome reflexivo, partícula apassivadora, conjunção condicional e conjunção integrante.",
+      "tipo": "texto",
+      "dificuldade": "média",
+      "ordem": 2
+    },
+    {
+      "id": "POR022",
+      "topicoId": "POR12",
+      "disciplinaId": "POR",
+      "frente": "O que é derivação prefixal?",
+      "verso": "Formação de palavra adicionando prefixo à palavra base (ex: des-fazer, re-fazer).",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 1
+    },
+    {
+      "id": "POR023",
+      "topicoId": "POR12",
+      "disciplinaId": "POR",
+      "frente": "O que é composição por justaposição?",
+      "verso": "União de duas ou mais palavras mantendo suas formas originais (ex: guarda-chuva, passatempo).",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 2
+    },
+    {
+      "id": "POR024",
+      "topicoId": "POR13",
+      "disciplinaId": "POR",
+      "frente": "Quais são os elementos básicos da comunicação?",
+      "verso": "Emissor, receptor, mensagem, código, canal, referente e contexto.",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 1
+    },
+    {
+      "id": "POR025",
+      "topicoId": "POR14",
+      "disciplinaId": "POR",
+      "frente": "O que é período simples?",
+      "verso": "Período formado por uma única oração (ex: 'João estuda').",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 1
+    },
+    {
+      "id": "POR026",
+      "topicoId": "POR14",
+      "disciplinaId": "POR",
+      "frente": "Qual a diferença entre coordenação e subordinação?",
+      "verso": "Coordenação: orações independentes ligadas por conjunção. Subordinação: oração dependente de outra.",
+      "tipo": "texto",
+      "dificuldade": "média",
+      "ordem": 2
+    },
+    {
+      "id": "POR027",
+      "topicoId": "POR15",
+      "disciplinaId": "POR",
+      "frente": "Qual a regra de concordância verbal para sujeito composto?",
+      "verso": "Verbo no plural quando o sujeito composto vem antes do verbo. Quando vem depois, pode ser singular ou plural (plural é mais comum).",
+      "tipo": "texto",
+      "dificuldade": "média",
+      "ordem": 2
+    },
+    {
+      "id": "POR028",
+      "topicoId": "POR16",
+      "disciplinaId": "POR",
+      "frente": "O que é regência verbal?",
+      "verso": "Relação de dependência entre verbo e seu complemento, podendo exigir ou não preposição.",
+      "tipo": "texto",
+      "dificuldade": "média",
+      "ordem": 1
+    },
+    {
+      "id": "POR029",
+      "topicoId": "POR16",
+      "disciplinaId": "POR",
+      "frente": "Cite três verbos que exigem preposição 'de'.",
+      "verso": "Gostar de, precisar de, depender de.",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 2
+    },
+    {
+      "id": "POR030",
+      "topicoId": "POR17",
+      "disciplinaId": "POR",
+      "frente": "O que é próclise?",
+      "verso": "Colocação do pronome oblíquo antes do verbo (ex: 'Não me diga').",
+      "tipo": "texto",
+      "dificuldade": "média",
+      "ordem": 1
+    },
+    {
+      "id": "POR031",
+      "topicoId": "POR17",
+      "disciplinaId": "POR",
+      "frente": "O que é ênclise?",
+      "verso": "Colocação do pronome oblíquo depois do verbo (ex: 'Diga-me').",
+      "tipo": "texto",
+      "dificuldade": "média",
+      "ordem": 2
+    },
+    {
+      "id": "POR032",
+      "topicoId": "POR18",
+      "disciplinaId": "POR",
+      "frente": "Quando NÃO se usa vírgula?",
+      "verso": "Entre sujeito e predicado, nem entre verbo e complemento direto.",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 1
+    },
+    {
+      "id": "POR033",
+      "topicoId": "POR19",
+      "disciplinaId": "POR",
+      "frente": "O que são conectivos?",
+      "verso": "Palavras que ligam ideias: adição (e, além disso), oposição (mas, porém), causa (porque, pois), consequência (portanto, assim).",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 1
+    },
+    {
+      "id": "POR034",
+      "topicoId": "POR20",
+      "disciplinaId": "POR",
+      "frente": "O que é anáfora?",
+      "verso": "Referência a algo já mencionado no texto (ex: 'João chegou. Ele estava cansado' - 'ele' refere a 'João').",
+      "tipo": "texto",
+      "dificuldade": "média",
+      "ordem": 1
+    },
+    {
+      "id": "POR035",
+      "topicoId": "POR21",
+      "disciplinaId": "POR",
+      "frente": "O que são dialetos regionais?",
+      "verso": "Variações da língua por região geográfica (ex: 'mandioca' no Sul, 'aipim' no Nordeste).",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 1
+    },
+    {
+      "id": "INF005",
+      "topicoId": "INF1",
+      "disciplinaId": "INF",
+      "frente": "Cite três componentes básicos de hardware.",
+      "verso": "CPU (processador), memória RAM e disco rígido (HD/SSD).",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 2
+    },
+    {
+      "id": "INF006",
+      "topicoId": "INF2",
+      "disciplinaId": "INF",
+      "frente": "O que são compactadores de arquivos?",
+      "verso": "Programas que reduzem o tamanho de arquivos para economizar espaço e facilitar envio (ex: WinRAR, 7-Zip, ZIP).",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 1
+    },
+    {
+      "id": "INF007",
+      "topicoId": "INF2",
+      "disciplinaId": "INF",
+      "frente": "O que é servidor SMTP?",
+      "verso": "Servidor de envio de e-mails (Simple Mail Transfer Protocol).",
+      "tipo": "texto",
+      "dificuldade": "média",
+      "ordem": 2
+    },
+    {
+      "id": "INF008",
+      "topicoId": "INF3",
+      "disciplinaId": "INF",
+      "frente": "O que são LLMs?",
+      "verso": "Large Language Models - modelos de IA que processam e geram texto (ex: ChatGPT, Gemini, Claude).",
+      "tipo": "texto",
+      "dificuldade": "média",
+      "ordem": 2
+    },
+    {
+      "id": "INF009",
+      "topicoId": "INF4",
+      "disciplinaId": "INF",
+      "frente": "Cite três periféricos de entrada.",
+      "verso": "Teclado, mouse e scanner.",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 1
+    },
+    {
+      "id": "INF010",
+      "topicoId": "INF4",
+      "disciplinaId": "INF",
+      "frente": "Qual a diferença entre HD e SSD?",
+      "verso": "HD usa armazenamento magnético (mais lento, maior capacidade). SSD usa flash (mais rápido, mais caro).",
+      "tipo": "texto",
+      "dificuldade": "média",
+      "ordem": 2
+    },
+    {
+      "id": "INF011",
+      "topicoId": "INF5",
+      "disciplinaId": "INF",
+      "frente": "Qual atalho abre o Explorador de Arquivos no Windows?",
+      "verso": "Windows + E.",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 1
+    },
+    {
+      "id": "INF012",
+      "topicoId": "INF5",
+      "disciplinaId": "INF",
+      "frente": "Qual atalho abre as Configurações do Windows?",
+      "verso": "Windows + I.",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 2
+    },
+    {
+      "id": "INF013",
+      "topicoId": "INF6",
+      "disciplinaId": "INF",
+      "frente": "Qual atalho no Word para aplicar negrito?",
+      "verso": "Ctrl + B.",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 2
+    },
+    {
+      "id": "INF014",
+      "topicoId": "INF6",
+      "disciplinaId": "INF",
+      "frente": "Cite três fórmulas básicas do Excel.",
+      "verso": "SOMA, MÉDIA, MÁXIMO, MÍNIMO, SE, PROCV.",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 3
+    },
+    {
+      "id": "INF015",
+      "topicoId": "INF7",
+      "disciplinaId": "INF",
+      "frente": "O que é HTTP?",
+      "verso": "HyperText Transfer Protocol - protocolo de comunicação para navegação web.",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 2
+    },
+    {
+      "id": "INF016",
+      "topicoId": "INF7",
+      "disciplinaId": "INF",
+      "frente": "O que é HTTPS?",
+      "verso": "HTTP Secure - versão segura do HTTP com criptografia (SSL/TLS).",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 3
+    },
+    {
+      "id": "INF017",
+      "topicoId": "INF8",
+      "disciplinaId": "INF",
+      "frente": "Qual atalho abre uma nova aba no navegador?",
+      "verso": "Ctrl + T.",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 1
+    },
+    {
+      "id": "INF018",
+      "topicoId": "INF8",
+      "disciplinaId": "INF",
+      "frente": "O que é modo anônimo/privado do navegador?",
+      "verso": "Modo de navegação que não salva histórico, cookies e dados de sessão.",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 2
+    },
+    {
+      "id": "INF019",
+      "topicoId": "INF9",
+      "disciplinaId": "INF",
+      "frente": "O que é malware?",
+      "verso": "Software malicioso que inclui vírus, trojans, worms, ransomware e spyware.",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 1
+    },
+    {
+      "id": "INF020",
+      "topicoId": "INF9",
+      "disciplinaId": "INF",
+      "frente": "O que é phishing?",
+      "verso": "Tentativa fraudulenta de obter dados pessoais através de sites ou e-mails falsos que imitam organizações legítimas.",
+      "tipo": "texto",
+      "dificuldade": "média",
+      "ordem": 2
+    },
+    {
+      "id": "RLM005",
+      "topicoId": "RLM1",
+      "disciplinaId": "RLM",
+      "frente": "Como somar frações com denominadores diferentes?",
+      "verso": "Encontre o MMC dos denominadores, transforme em frações equivalentes e some os numeradores.",
+      "tipo": "texto",
+      "dificuldade": "média",
+      "ordem": 2
+    },
+    {
+      "id": "RLM006",
+      "topicoId": "RLM1",
+      "disciplinaId": "RLM",
+      "frente": "Como dividir frações?",
+      "verso": "Inverta a segunda fração e multiplique (ex: 2/3 ÷ 4/5 = 2/3 × 5/4 = 10/12 = 5/6).",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 3
+    },
+    {
+      "id": "RLM007",
+      "topicoId": "RLM2",
+      "disciplinaId": "RLM",
+      "frente": "O que é união de conjuntos?",
+      "verso": "Operação que junta todos os elementos de dois ou mais conjuntos (símbolo: ∪).",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 1
+    },
+    {
+      "id": "RLM008",
+      "topicoId": "RLM2",
+      "disciplinaId": "RLM",
+      "frente": "O que é intersecção de conjuntos?",
+      "verso": "Operação que retorna apenas os elementos comuns a dois ou mais conjuntos (símbolo: ∩).",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 2
+    },
+    {
+      "id": "RLM009",
+      "topicoId": "RLM3",
+      "disciplinaId": "RLM",
+      "frente": "Como calcular desconto percentual?",
+      "verso": "Multiplique o valor pela taxa de desconto em decimal, ou multiplique pelo complemento (1 - taxa) para obter o valor final.",
+      "tipo": "texto",
+      "dificuldade": "média",
+      "ordem": 2
+    },
+    {
+      "id": "RLM010",
+      "topicoId": "RLM4",
+      "disciplinaId": "RLM",
+      "frente": "O que é sequência aritmética?",
+      "verso": "Sequência onde cada termo é obtido somando uma constante ao termo anterior (ex: 2, 5, 8, 11... +3).",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 1
+    },
+    {
+      "id": "RLM011",
+      "topicoId": "RLM4",
+      "disciplinaId": "RLM",
+      "frente": "O que é sequência geométrica?",
+      "verso": "Sequência onde cada termo é obtido multiplicando o termo anterior por uma constante (ex: 3, 6, 12, 24... ×2).",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 2
+    },
+    {
+      "id": "RLM012",
+      "topicoId": "RLM5",
+      "disciplinaId": "RLM",
+      "frente": "Quais são os conjuntos numéricos?",
+      "verso": "Naturais (N), Inteiros (Z), Racionais (Q), Irracionais (I) e Reais (R).",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 1
+    },
+    {
+      "id": "RLM013",
+      "topicoId": "RLM5",
+      "disciplinaId": "RLM",
+      "frente": "O que são números irracionais?",
+      "verso": "Números decimais infinitos não periódicos que não podem ser escritos como fração (ex: π, √2, e).",
+      "tipo": "texto",
+      "dificuldade": "média",
+      "ordem": 2
+    },
+    {
+      "id": "RLM014",
+      "topicoId": "RLM6",
+      "disciplinaId": "RLM",
+      "frente": "O que é subconjunto?",
+      "verso": "Conjunto A é subconjunto de B (A ⊆ B) se todos os elementos de A estão em B.",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 1
+    },
+    {
+      "id": "RLM015",
+      "topicoId": "RLM7",
+      "disciplinaId": "RLM",
+      "frente": "Qual a forma geral de uma equação de 1º grau?",
+      "verso": "ax + b = 0, onde 'a' e 'b' são números reais e 'a' ≠ 0.",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 1
+    },
+    {
+      "id": "RLM016",
+      "topicoId": "RLM7",
+      "disciplinaId": "RLM",
+      "frente": "Como resolver uma equação de 1º grau?",
+      "verso": "Isole a incógnita usando operações inversas: se há adição, subtraia; se há multiplicação, divida. Faça a mesma operação nos dois lados.",
+      "tipo": "texto",
+      "dificuldade": "média",
+      "ordem": 2
+    },
+    {
+      "id": "RLM017",
+      "topicoId": "RLM8",
+      "disciplinaId": "RLM",
+      "frente": "O que é razão?",
+      "verso": "Comparação entre duas grandezas expressa como a/b ou a:b.",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 1
+    },
+    {
+      "id": "RLM018",
+      "topicoId": "RLM9",
+      "disciplinaId": "RLM",
+      "frente": "O que é proporção?",
+      "verso": "Igualdade entre duas razões: a/b = c/d ou a:b = c:d. Em proporção, produto dos meios = produto dos extremos.",
+      "tipo": "texto",
+      "dificuldade": "média",
+      "ordem": 1
+    },
+    {
+      "id": "RLM019",
+      "topicoId": "RLM10",
+      "disciplinaId": "RLM",
+      "frente": "O que é regra de três simples direta?",
+      "verso": "Quando duas grandezas são diretamente proporcionais (uma aumenta, outra aumenta). Multiplique em cruz mantendo a ordem.",
+      "tipo": "texto",
+      "dificuldade": "média",
+      "ordem": 1
+    },
+    {
+      "id": "RLM020",
+      "topicoId": "RLM10",
+      "disciplinaId": "RLM",
+      "frente": "O que é regra de três simples inversa?",
+      "verso": "Quando duas grandezas são inversamente proporcionais (uma aumenta, outra diminui). Inverta uma das grandezas antes de calcular.",
+      "tipo": "texto",
+      "dificuldade": "média",
+      "ordem": 2
+    },
+    {
+      "id": "RLM021",
+      "topicoId": "RLM11",
+      "disciplinaId": "RLM",
+      "frente": "O que é permutação?",
+      "verso": "Arranjo de todos os elementos onde a ordem importa. P(n) = n!",
+      "tipo": "texto",
+      "dificuldade": "média",
+      "ordem": 2
+    },
+    {
+      "id": "RLM022",
+      "topicoId": "RLM11",
+      "disciplinaId": "RLM",
+      "frente": "Qual a diferença entre arranjo e combinação?",
+      "verso": "Arranjo: ordem importa. Combinação: ordem não importa.",
+      "tipo": "texto",
+      "dificuldade": "média",
+      "ordem": 3
+    },
+    {
+      "id": "RLM023",
+      "topicoId": "RLM12",
+      "disciplinaId": "RLM",
+      "frente": "O que é espaço amostral?",
+      "verso": "Conjunto de todos os resultados possíveis de um experimento aleatório.",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 2
+    },
+    {
+      "id": "RLM024",
+      "topicoId": "RLM12",
+      "disciplinaId": "RLM",
+      "frente": "Qual a fórmula de probabilidade simples?",
+      "verso": "P(A) = número de casos favoráveis / número de casos possíveis.",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 3
+    },
+    {
+      "id": "RLM025",
+      "topicoId": "RLM13",
+      "disciplinaId": "RLM",
+      "frente": "Qual a fórmula de juros simples?",
+      "verso": "J = C × i × t, onde J = juros, C = capital, i = taxa (decimal), t = tempo.",
+      "tipo": "texto",
+      "dificuldade": "média",
+      "ordem": 1
+    },
+    {
+      "id": "RLM026",
+      "topicoId": "RLM14",
+      "disciplinaId": "RLM",
+      "frente": "Qual a fórmula de juros compostos?",
+      "verso": "M = C(1 + i)^t, onde M = montante, C = capital, i = taxa (decimal), t = tempo.",
+      "tipo": "texto",
+      "dificuldade": "média",
+      "ordem": 1
+    },
+    {
+      "id": "RLM027",
+      "topicoId": "RLM15",
+      "disciplinaId": "RLM",
+      "frente": "O que é uma proposição?",
+      "verso": "Sentença que pode ser verdadeira (V) ou falsa (F), mas não ambas.",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 1
+    },
+    {
+      "id": "RLM028",
+      "topicoId": "RLM16",
+      "disciplinaId": "RLM",
+      "frente": "O que é conjunção lógica?",
+      "verso": "Conectivo 'e' (∧). p∧q é verdadeiro apenas se ambos p e q forem verdadeiros.",
+      "tipo": "texto",
+      "dificuldade": "média",
+      "ordem": 1
+    },
+    {
+      "id": "RLM029",
+      "topicoId": "RLM16",
+      "disciplinaId": "RLM",
+      "frente": "O que é disjunção lógica?",
+      "verso": "Conectivo 'ou' (∨). p∨q é falso apenas se ambos p e q forem falsos.",
+      "tipo": "texto",
+      "dificuldade": "média",
+      "ordem": 2
+    },
+    {
+      "id": "RLM030",
+      "topicoId": "RLM17",
+      "disciplinaId": "RLM",
+      "frente": "O que são leis de De Morgan?",
+      "verso": "Negação de conjunção: ~(p∧q) ≡ ~p∨~q. Negação de disjunção: ~(p∨q) ≡ ~p∧~q.",
+      "tipo": "texto",
+      "dificuldade": "difícil",
+      "ordem": 1
+    },
+    {
+      "id": "RLM031",
+      "topicoId": "RLM18",
+      "disciplinaId": "RLM",
+      "frente": "O que é um argumento válido?",
+      "verso": "Argumento onde, se as premissas são verdadeiras, a conclusão é necessariamente verdadeira.",
+      "tipo": "texto",
+      "dificuldade": "média",
+      "ordem": 1
+    },
+    {
+      "id": "CE009",
+      "topicoId": "CE1.1",
+      "disciplinaId": "CE",
+      "frente": "O que é CPU?",
+      "verso": "Central Processing Unit - processador, unidade central de processamento do computador.",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 2
+    },
+    {
+      "id": "CE010",
+      "topicoId": "CE1.2",
+      "disciplinaId": "CE",
+      "frente": "Cite três periféricos de saída.",
+      "verso": "Monitor, impressora e caixas de som.",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 2
+    },
+    {
+      "id": "CE011",
+      "topicoId": "CE2.1",
+      "disciplinaId": "CE",
+      "frente": "O que são variáveis em programação?",
+      "verso": "Espaços de memória nomeados que armazenam valores que podem ser alterados durante a execução do programa.",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 1
+    },
+    {
+      "id": "CE012",
+      "topicoId": "CE2.2",
+      "disciplinaId": "CE",
+      "frente": "Quais são os operadores aritméticos básicos?",
+      "verso": "Adição (+), subtração (-), multiplicação (*), divisão (/) e módulo (%).",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 2
+    },
+    {
+      "id": "CE013",
+      "topicoId": "CE3.1",
+      "disciplinaId": "CE",
+      "frente": "Para que serve o CSS?",
+      "verso": "Cascading Style Sheets - estilizar e formatar o conteúdo de uma página web.",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 2
+    },
+    {
+      "id": "CE014",
+      "topicoId": "CE3.1",
+      "disciplinaId": "CE",
+      "frente": "Para que serve o JavaScript?",
+      "verso": "Adicionar interatividade e comportamento dinâmico a páginas web.",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 3
+    },
+    {
+      "id": "CE015",
+      "topicoId": "CE4.1",
+      "disciplinaId": "CE",
+      "frente": "O que é encapsulamento em POO?",
+      "verso": "Princípio que oculta detalhes internos de implementação, expondo apenas interface pública.",
+      "tipo": "texto",
+      "dificuldade": "média",
+      "ordem": 2
+    },
+    {
+      "id": "CE016",
+      "topicoId": "CE4.1",
+      "disciplinaId": "CE",
+      "frente": "O que é herança em POO?",
+      "verso": "Mecanismo que permite uma classe herdar características (atributos e métodos) de outra classe.",
+      "tipo": "texto",
+      "dificuldade": "média",
+      "ordem": 3
+    },
+    {
+      "id": "CE017",
+      "topicoId": "CE5.1",
+      "disciplinaId": "CE",
+      "frente": "O que é SQL?",
+      "verso": "Structured Query Language - linguagem para gerenciar e consultar bancos de dados relacionais.",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 2
+    },
+    {
+      "id": "CE018",
+      "topicoId": "CE5.2",
+      "disciplinaId": "CE",
+      "frente": "O que é DDL?",
+      "verso": "Data Definition Language - comandos SQL para definir estrutura (CREATE, ALTER, DROP).",
+      "tipo": "texto",
+      "dificuldade": "média",
+      "ordem": 1
+    },
+    {
+      "id": "CE019",
+      "topicoId": "CE5.2",
+      "disciplinaId": "CE",
+      "frente": "O que é DML?",
+      "verso": "Data Manipulation Language - comandos SQL para manipular dados (SELECT, INSERT, UPDATE, DELETE).",
+      "tipo": "texto",
+      "dificuldade": "média",
+      "ordem": 2
+    },
+    {
+      "id": "CE020",
+      "topicoId": "CE6.1",
+      "disciplinaId": "CE",
+      "frente": "O que é uma rede WAN?",
+      "verso": "Wide Area Network - rede que cobre uma área geográfica ampla, conectando múltiplas LANs.",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 2
+    },
+    {
+      "id": "CE021",
+      "topicoId": "CE6.1",
+      "disciplinaId": "CE",
+      "frente": "O que é protocolo TCP/IP?",
+      "verso": "Transmission Control Protocol/Internet Protocol - conjunto de protocolos que permite comunicação na internet.",
+      "tipo": "texto",
+      "dificuldade": "média",
+      "ordem": 3
+    },
+    {
+      "id": "CE022",
+      "topicoId": "CE7.1",
+      "disciplinaId": "CE",
+      "frente": "O que é confidencialidade na segurança da informação?",
+      "verso": "Garantia de que informações só são acessíveis por pessoas autorizadas.",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 2
+    },
+    {
+      "id": "CE023",
+      "topicoId": "CE7.1",
+      "disciplinaId": "CE",
+      "frente": "O que é integridade na segurança da informação?",
+      "verso": "Garantia de que informações não foram alteradas de forma não autorizada.",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 3
+    },
+    {
+      "id": "CE024",
+      "topicoId": "CE1.1",
+      "disciplinaId": "CE",
+      "frente": "Quais são os componentes principais de um computador?",
+      "verso": "CPU (processador), RAM (memória), HD/SSD (armazenamento), placa-mãe, fonte de alimentação e placa de vídeo.",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 3
+    },
+    {
+      "id": "CE025",
+      "topicoId": "CE1.3",
+      "disciplinaId": "CE",
+      "frente": "O que são drivers?",
+      "verso": "Software que permite o sistema operacional se comunicar com o hardware, traduzindo comandos do SO para instruções que o hardware entende.",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 1
+    },
+    {
+      "id": "CE026",
+      "topicoId": "CE1.4",
+      "disciplinaId": "CE",
+      "frente": "Qual a diferença entre RAM e HD/SSD?",
+      "verso": "RAM: memória volátil, rápida, temporária (dados se perdem ao desligar). HD/SSD: armazenamento permanente, não volátil, mais lento que RAM.",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 1
+    },
+    {
+      "id": "CE027",
+      "topicoId": "CE1.5",
+      "disciplinaId": "CE",
+      "frente": "O que é o ciclo de instrução da CPU?",
+      "verso": "Processo de 4 etapas: buscar instrução da memória, decodificar instrução, executar operação (ULA), armazenar resultado.",
+      "tipo": "texto",
+      "dificuldade": "média",
+      "ordem": 1
+    },
+    {
+      "id": "CE028",
+      "topicoId": "CE1.6",
+      "disciplinaId": "CE",
+      "frente": "Qual a diferença entre arquitetura RISC e CISC?",
+      "verso": "RISC: poucas instruções simples, execução rápida, hardware simples (ex: ARM). CISC: muitas instruções complexas, uma instrução faz muito, hardware mais complexo (ex: x86).",
+      "tipo": "texto",
+      "dificuldade": "média",
+      "ordem": 1
+    },
+    {
+      "id": "CE029",
+      "topicoId": "CE2.1",
+      "disciplinaId": "CE",
+      "frente": "O que é um algoritmo?",
+      "verso": "Sequência lógica, finita e bem definida de passos para resolver um problema específico.",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 1
+    },
+    {
+      "id": "CE030",
+      "topicoId": "CE2.1",
+      "disciplinaId": "CE",
+      "frente": "Quais são as três estruturas básicas de programação?",
+      "verso": "Sequência (execução linear), seleção (if/else - decisão) e repetição (for/while - loops).",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 2
+    },
+    {
+      "id": "CE031",
+      "topicoId": "CE2.2",
+      "disciplinaId": "CE",
+      "frente": "Quais são os tipos de dados básicos em programação?",
+      "verso": "Inteiro (int), real/float (decimais), string (texto), booleano (true/false) e caractere (char).",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 3
+    },
+    {
+      "id": "CE032",
+      "topicoId": "CE2.3",
+      "disciplinaId": "CE",
+      "frente": "Quais são os modos de abertura de arquivo?",
+      "verso": "Leitura (r), escrita (w - sobrescreve), anexar (a - adiciona ao final) e leitura+escrita (r+).",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 1
+    },
+    {
+      "id": "CE033",
+      "topicoId": "CE2.4",
+      "disciplinaId": "CE",
+      "frente": "O que é polimorfismo em POO?",
+      "verso": "Capacidade de objetos de classes diferentes responderem de forma diferente à mesma mensagem, permitindo que métodos tenham comportamentos diferentes em classes derivadas.",
+      "tipo": "texto",
+      "dificuldade": "média",
+      "ordem": 1
+    },
+    {
+      "id": "CE034",
+      "topicoId": "CE2.4",
+      "disciplinaId": "CE",
+      "frente": "O que é abstração em POO?",
+      "verso": "Princípio que permite focar nos aspectos essenciais de um objeto, ocultando detalhes de implementação desnecessários.",
+      "tipo": "texto",
+      "dificuldade": "média",
+      "ordem": 2
+    },
+    {
+      "id": "CE035",
+      "topicoId": "CE2.5",
+      "disciplinaId": "CE",
+      "frente": "Como Python define blocos de código?",
+      "verso": "Python usa indentação (espaços ou tabs) para definir blocos, ao invés de chaves {} como outras linguagens.",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 1
+    },
+    {
+      "id": "CE036",
+      "topicoId": "CE3.1",
+      "disciplinaId": "CE",
+      "frente": "Qual a função do DOM (Document Object Model)?",
+      "verso": "Representação estruturada do documento HTML que permite manipular elementos da página via JavaScript.",
+      "tipo": "texto",
+      "dificuldade": "média",
+      "ordem": 4
+    },
+    {
+      "id": "CE037",
+      "topicoId": "CE3.2",
+      "disciplinaId": "CE",
+      "frente": "O que é Flexbox?",
+      "verso": "Sistema de layout CSS que organiza itens em linha ou coluna, facilitando alinhamento e distribuição de espaço em containers.",
+      "tipo": "texto",
+      "dificuldade": "média",
+      "ordem": 1
+    },
+    {
+      "id": "CE038",
+      "topicoId": "CE3.2",
+      "disciplinaId": "CE",
+      "frente": "O que é CSS Grid?",
+      "verso": "Sistema de layout CSS bidimensional que permite criar layouts em grade, organizando elementos em linhas e colunas simultaneamente.",
+      "tipo": "texto",
+      "dificuldade": "média",
+      "ordem": 2
+    },
+    {
+      "id": "CE039",
+      "topicoId": "CE3.3",
+      "disciplinaId": "CE",
+      "frente": "Quais são os métodos HTTP para envio de formulários?",
+      "verso": "GET (dados na URL, limitado) e POST (dados no corpo, mais seguro e sem limite de tamanho).",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 1
+    },
+    {
+      "id": "CE040",
+      "topicoId": "CE3.4",
+      "disciplinaId": "CE",
+      "frente": "Qual a diferença entre Bootstrap e Tailwind CSS?",
+      "verso": "Bootstrap: framework com componentes prontos (botões, cards, modais). Tailwind: framework utilitário com classes pequenas e específicas para design customizado.",
+      "tipo": "texto",
+      "dificuldade": "média",
+      "ordem": 1
+    },
+    {
+      "id": "CE041",
+      "topicoId": "CE4.1",
+      "disciplinaId": "CE",
+      "frente": "O que significa o princípio SOLID 'S' (Single Responsibility)?",
+      "verso": "Uma classe deve ter apenas uma razão para mudar, ou seja, uma única responsabilidade ou função.",
+      "tipo": "texto",
+      "dificuldade": "média",
+      "ordem": 1
+    },
+    {
+      "id": "CE042",
+      "topicoId": "CE4.1",
+      "disciplinaId": "CE",
+      "frente": "O que é o padrão de design Singleton?",
+      "verso": "Padrão que garante que uma classe tenha apenas uma instância e fornece um ponto global de acesso a ela.",
+      "tipo": "texto",
+      "dificuldade": "média",
+      "ordem": 1
+    },
+    {
+      "id": "CE043",
+      "topicoId": "CE4.13",
+      "disciplinaId": "CE",
+      "frente": "Quais são os métodos HTTP principais em APIs REST?",
+      "verso": "GET (buscar), POST (criar), PUT (atualizar completo), PATCH (atualizar parcial) e DELETE (remover).",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 1
+    },
+    {
+      "id": "CE044",
+      "topicoId": "CE4.13",
+      "disciplinaId": "CE",
+      "frente": "Quais são os principais status codes HTTP?",
+      "verso": "200 OK (sucesso), 201 Created (criado), 400 Bad Request (erro cliente), 401 Unauthorized (não autenticado), 404 Not Found (não encontrado), 500 Server Error (erro servidor).",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 2
+    },
+    {
+      "id": "CE045",
+      "topicoId": "CE4.14",
+      "disciplinaId": "CE",
+      "frente": "O que é um branch no Git?",
+      "verso": "Ramo independente de desenvolvimento que permite trabalhar em funcionalidades sem afetar o código principal (branch main/master).",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 1
+    },
+    {
+      "id": "CE046",
+      "topicoId": "CE4.14",
+      "disciplinaId": "CE",
+      "frente": "Qual a diferença entre 'git merge' e 'git rebase'?",
+      "verso": "Merge: combina branches criando um commit de merge. Rebase: reaplica commits de uma branch sobre outra, criando histórico linear.",
+      "tipo": "texto",
+      "dificuldade": "média",
+      "ordem": 2
+    },
+    {
+      "id": "CE047",
+      "topicoId": "CE4.15",
+      "disciplinaId": "CE",
+      "frente": "O que é CI (Continuous Integration)?",
+      "verso": "Prática de integrar código automaticamente, executando testes e verificações de qualidade sempre que há um commit, garantindo que o código funcione corretamente.",
+      "tipo": "texto",
+      "dificuldade": "média",
+      "ordem": 1
+    },
+    {
+      "id": "CE048",
+      "topicoId": "CE4.15",
+      "disciplinaId": "CE",
+      "frente": "O que é CD (Continuous Deployment)?",
+      "verso": "Prática de fazer deploy automático do código em produção após os testes de CI passarem, automatizando todo o processo de entrega.",
+      "tipo": "texto",
+      "dificuldade": "média",
+      "ordem": 2
+    },
+    {
+      "id": "CE049",
+      "topicoId": "CE5.1",
+      "disciplinaId": "CE",
+      "frente": "Quais são os tipos principais de bancos de dados?",
+      "verso": "Relacional (tabelas, SQL - MySQL, PostgreSQL), NoSQL (documentos, chave-valor - MongoDB, Redis) e orientado a objetos.",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 1
+    },
+    {
+      "id": "CE050",
+      "topicoId": "CE5.2",
+      "disciplinaId": "CE",
+      "frente": "O que é uma chave primária (Primary Key)?",
+      "verso": "Campo ou conjunto de campos que identifica unicamente cada registro em uma tabela, não pode ser NULL nem repetir.",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 1
+    },
+    {
+      "id": "CE051",
+      "topicoId": "CE5.2",
+      "disciplinaId": "CE",
+      "frente": "O que é uma chave estrangeira (Foreign Key)?",
+      "verso": "Campo que referencia a chave primária de outra tabela, estabelecendo relacionamento e garantindo integridade referencial.",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 2
+    },
+    {
+      "id": "CE052",
+      "topicoId": "CE5.5",
+      "disciplinaId": "CE",
+      "frente": "O que é DCL (Data Control Language)?",
+      "verso": "Linguagem de controle de dados SQL que gerencia permissões e acesso, usando comandos GRANT (conceder) e REVOKE (revogar).",
+      "tipo": "texto",
+      "dificuldade": "média",
+      "ordem": 1
+    },
+    {
+      "id": "CE053",
+      "topicoId": "CE5.6",
+      "disciplinaId": "CE",
+      "frente": "Para que serve a cláusula WHERE no SQL?",
+      "verso": "Filtra registros que atendem a uma condição específica, permitindo selecionar apenas os dados desejados de uma tabela.",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 1
+    },
+    {
+      "id": "CE054",
+      "topicoId": "CE5.10",
+      "disciplinaId": "CE",
+      "frente": "Qual a diferença entre INNER JOIN e LEFT JOIN?",
+      "verso": "INNER JOIN: retorna apenas registros com correspondência em ambas tabelas. LEFT JOIN: retorna todos da tabela esquerda e correspondências da direita (NULL se não houver).",
+      "tipo": "texto",
+      "dificuldade": "média",
+      "ordem": 1
+    },
+    {
+      "id": "CE055",
+      "topicoId": "CE6.1",
+      "disciplinaId": "CE",
+      "frente": "O que é uma rede MAN?",
+      "verso": "Metropolitan Area Network - rede que cobre uma área metropolitana (cidade), conectando múltiplas LANs em uma região geográfica maior.",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 1
+    },
+    {
+      "id": "CE056",
+      "topicoId": "CE6.2",
+      "disciplinaId": "CE",
+      "frente": "Qual a diferença entre cabo direto e crossover?",
+      "verso": "Direto: mesmo padrão (T568B) nas duas pontas, conecta dispositivos diferentes (PC-Switch). Crossover: padrões diferentes, conecta dispositivos iguais (PC-PC), hoje raro devido ao auto-MDIX.",
+      "tipo": "texto",
+      "dificuldade": "média",
+      "ordem": 1
+    },
+    {
+      "id": "CE057",
+      "topicoId": "CE6.3",
+      "disciplinaId": "CE",
+      "frente": "Qual é a topologia de rede mais comum atualmente?",
+      "verso": "Topologia estrela, onde todos os dispositivos se conectam a um switch/hub central, facilitando manutenção e isolamento de falhas.",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 1
+    },
+    {
+      "id": "CE058",
+      "topicoId": "CE6.4",
+      "disciplinaId": "CE",
+      "frente": "Qual a diferença entre switch e hub?",
+      "verso": "Hub: repete sinal para todos os portos (obsoleto, desperdiça banda). Switch: encaminha apenas para o destino correto (mais eficiente, camada 2).",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 1
+    },
+    {
+      "id": "CE059",
+      "topicoId": "CE6.4",
+      "disciplinaId": "CE",
+      "frente": "O que é um roteador?",
+      "verso": "Dispositivo de camada 3 que conecta redes diferentes, roteando pacotes entre elas usando endereços IP e tabelas de roteamento.",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 2
+    },
+    {
+      "id": "CE060",
+      "topicoId": "CE6.5",
+      "disciplinaId": "CE",
+      "frente": "Quantas camadas tem o modelo OSI?",
+      "verso": "7 camadas: Aplicação, Apresentação, Sessão, Transporte, Rede, Enlace e Física.",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 1
+    },
+    {
+      "id": "CE061",
+      "topicoId": "CE6.5",
+      "disciplinaId": "CE",
+      "frente": "Qual a diferença entre TCP e UDP?",
+      "verso": "TCP: confiável, orientado a conexão, garante entrega ordenada (HTTP, FTP). UDP: rápido, sem conexão, não garante entrega (DNS, streaming).",
+      "tipo": "texto",
+      "dificuldade": "média",
+      "ordem": 1
+    },
+    {
+      "id": "CE062",
+      "topicoId": "CE6.6",
+      "disciplinaId": "CE",
+      "frente": "O que é DHCP?",
+      "verso": "Dynamic Host Configuration Protocol - protocolo que atribui automaticamente endereços IP e configurações de rede (gateway, DNS) para dispositivos na rede.",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 1
+    },
+    {
+      "id": "CE063",
+      "topicoId": "CE6.6",
+      "disciplinaId": "CE",
+      "frente": "O que é DNS?",
+      "verso": "Domain Name System - sistema que traduz nomes de domínio (google.com) para endereços IP (8.8.8.8), permitindo acesso por nomes ao invés de números.",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 1
+    },
+    {
+      "id": "CE064",
+      "topicoId": "CE6.7",
+      "disciplinaId": "CE",
+      "frente": "O que significa /24 em notação CIDR?",
+      "verso": "Máscara de sub-rede com 24 bits para rede e 8 bits para hosts, equivalente a 255.255.255.0, permitindo 254 hosts endereçáveis.",
+      "tipo": "texto",
+      "dificuldade": "média",
+      "ordem": 1
+    },
+    {
+      "id": "CE065",
+      "topicoId": "CE6.7",
+      "disciplinaId": "CE",
+      "frente": "Quais são os IPs privados segundo RFC 1918?",
+      "verso": "10.0.0.0/8, 172.16.0.0/12 e 192.168.0.0/16 - endereços não roteáveis na internet, usados em redes locais.",
+      "tipo": "texto",
+      "dificuldade": "média",
+      "ordem": 2
+    },
+    {
+      "id": "CE066",
+      "topicoId": "CE6.8",
+      "disciplinaId": "CE",
+      "frente": "Qual a diferença entre POP3 e IMAP?",
+      "verso": "POP3: baixa emails do servidor e remove (offline). IMAP: sincroniza emails mantendo no servidor (online, múltiplos dispositivos).",
+      "tipo": "texto",
+      "dificuldade": "média",
+      "ordem": 1
+    },
+    {
+      "id": "CE067",
+      "topicoId": "CE6.9",
+      "disciplinaId": "CE",
+      "frente": "Qual o padrão WiFi mais seguro atualmente?",
+      "verso": "WPA3 é o mais seguro, seguido por WPA2. WEP é inseguro e não deve ser usado.",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 1
+    },
+    {
+      "id": "CE068",
+      "topicoId": "CE6.9",
+      "disciplinaId": "CE",
+      "frente": "Qual a diferença entre frequências 2.4 GHz e 5 GHz no WiFi?",
+      "verso": "2.4 GHz: maior alcance, mais interferência, mais lento. 5 GHz: menor alcance, menos interferência, mais rápido.",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 2
+    },
+    {
+      "id": "CE069",
+      "topicoId": "CE7.1",
+      "disciplinaId": "CE",
+      "frente": "O que é disponibilidade na segurança da informação?",
+      "verso": "Garantia de que informações e sistemas estejam acessíveis e utilizáveis quando necessário, evitando interrupções não autorizadas.",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 4
+    },
+    {
+      "id": "CE070",
+      "topicoId": "CE7.2",
+      "disciplinaId": "CE",
+      "frente": "O que é ransomware?",
+      "verso": "Tipo de malware que criptografa dados do usuário e exige pagamento (resgate) para descriptografar, bloqueando acesso aos arquivos.",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 1
+    },
+    {
+      "id": "CE071",
+      "topicoId": "CE7.2",
+      "disciplinaId": "CE",
+      "frente": "O que é phishing?",
+      "verso": "Técnica de engenharia social que usa emails ou sites falsos para enganar usuários e roubar informações pessoais, senhas ou dados financeiros.",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 1
+    },
+    {
+      "id": "CE072",
+      "topicoId": "CE7.6",
+      "disciplinaId": "CE",
+      "frente": "Qual a diferença entre IDS e IPS?",
+      "verso": "IDS (Intrusion Detection System): detecta intrusões e alerta. IPS (Intrusion Prevention System): detecta e bloqueia automaticamente intrusões.",
+      "tipo": "texto",
+      "dificuldade": "média",
+      "ordem": 1
+    },
+    {
+      "id": "CE073",
+      "topicoId": "CE7.7",
+      "disciplinaId": "CE",
+      "frente": "Como calcular risco em segurança?",
+      "verso": "Risco = Ameaça × Vulnerabilidade × Impacto. Avalia probabilidade e consequências de um evento de segurança.",
+      "tipo": "texto",
+      "dificuldade": "média",
+      "ordem": 1
+    },
+    {
+      "id": "CE074",
+      "topicoId": "CE7.8",
+      "disciplinaId": "CE",
+      "frente": "O que é o princípio do menor privilégio?",
+      "verso": "Princípio de segurança que determina que usuários e processos devem ter apenas os privilégios mínimos necessários para realizar suas funções.",
+      "tipo": "texto",
+      "dificuldade": "média",
+      "ordem": 1
+    },
+    {
+      "id": "CE075",
+      "topicoId": "CE7.9",
+      "disciplinaId": "CE",
+      "frente": "O que é LGPD?",
+      "verso": "Lei Geral de Proteção de Dados Pessoais (Lei 13.709/2018) que regula o tratamento de dados pessoais no Brasil, garantindo privacidade e segurança.",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 1
+    },
+    {
+      "id": "CE076",
+      "topicoId": "CE7.10",
+      "disciplinaId": "CE",
+      "frente": "O que é criptografia assimétrica?",
+      "verso": "Sistema de criptografia que usa par de chaves: pública (criptografa) e privada (descriptografa), permitindo comunicação segura sem compartilhar chave secreta.",
+      "tipo": "texto",
+      "dificuldade": "média",
+      "ordem": 1
+    },
+    {
+      "id": "CE077",
+      "topicoId": "CE7.11",
+      "disciplinaId": "CE",
+      "frente": "O que é SQL Injection?",
+      "verso": "Vulnerabilidade que permite inserir código SQL malicioso através de entrada não validada, podendo acessar, modificar ou excluir dados do banco.",
+      "tipo": "texto",
+      "dificuldade": "média",
+      "ordem": 1
+    },
+    {
+      "id": "CE078",
+      "topicoId": "CE7.11",
+      "disciplinaId": "CE",
+      "frente": "Como prevenir SQL Injection?",
+      "verso": "Usar prepared statements/parameterized queries, validar e sanitizar toda entrada do usuário, usar princípio do menor privilégio no banco de dados.",
+      "tipo": "texto",
+      "dificuldade": "média",
+      "ordem": 2
+    },
+    {
+      "id": "CE079",
+      "topicoId": "CE7.12",
+      "disciplinaId": "CE",
+      "frente": "O que é VPN?",
+      "verso": "Virtual Private Network - rede privada virtual que cria túnel criptografado sobre internet pública, permitindo acesso remoto seguro a recursos da rede.",
+      "tipo": "texto",
+      "dificuldade": "fácil",
+      "ordem": 1
+    },
+    {
+      "id": "CE080",
+      "topicoId": "CE7.12",
+      "disciplinaId": "CE",
+      "frente": "O que é segmentação de rede?",
+      "verso": "Divisão da rede em zonas separadas (DMZ, rede interna, gestão) para isolar recursos, limitar impacto de ataques e melhorar segurança.",
+      "tipo": "texto",
+      "dificuldade": "média",
+      "ordem": 1
+    }
+  ]
+}
