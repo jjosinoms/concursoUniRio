@@ -1587,7 +1587,7 @@
         },
         {
           "id": "tecnico-ti-6.4-passo-2",
-          "ordem": 2",
+          "ordem": 2,
           "titulo": "Usar modems e access points",
           "descricao": "Modem: converte sinal digital/analógico (ADSL, cabo). Gateway: porta de entrada/saída de rede. Access Point: cria rede WiFi, conecta dispositivos sem fio à rede cabeada.",
           "situacao": "Essencial para conexão e WiFi."
